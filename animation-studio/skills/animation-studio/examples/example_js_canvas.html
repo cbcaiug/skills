@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>JS canvas animation (exportable)</title>
+<style>html,body{margin:0;background:#0f0c08}canvas{display:block;width:540px;height:675px}</style></head>
+<body><canvas id="c" width="1080" height="1350"></canvas>
+<script>
+// JS-driven animation that CAN be exported to video: draw(t) is a pure function of time in ms,
+// and window.__seek(ms) draws that frame. No setTimeout/requestAnimationFrame state is needed for export.
+// For live viewing, the rAF loop at the bottom just calls draw() with the clock.
+const c = document.getElementById('c'), g = c.getContext('2d'), DUR = 4000;
+function draw(t) {
+  t = t % DUR; const e = Math.min(1, t / 1500), k = 1 - Math.pow(1 - e, 3);
+  g.fillStyle = '#0f0c08'; g.fillRect(0, 0, 1080, 1350);
+  g.fillStyle = '#efe3cf'; g.font = '900 96px sans-serif'; g.fillText('Canvas + JS', 80, 300);   // visible at t=0
+  for (let i = 0; i < 5; i++) {
+    const h = (180 + i * 90) * k;
+    g.fillStyle = '#f5a623'; g.fillRect(100 + i * 170, 1150 - h, 120, h);
+  }
+}
+window.__seek = ms => draw(ms);
+draw(0);
+(function loop(now) { draw(now); requestAnimationFrame(loop); })(0);
+</script></body></html>

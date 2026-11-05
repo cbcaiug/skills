@@ -1,0 +1,13 @@
+# Pitfalls already seen
+- Rendering the video before approval wastes a long render.
+- Tall 9:16 posted to WhatsApp channels/groups: top cut off, narrow when forwarded. Use 4:5.
+- Black thumbnail: scene 1 faded in from nothing. Use `tl.still` for the headline and run `frame_check.py`.
+- Black hair/logo invisible on a dark background: add a coloured backdrop shape.
+- Stretching one layout to another ratio: rebuild the layout per ratio from the safe box.
+- Slower default speed by only changing playback: scale all timings (`tl.init(..., speed=)`) and render `--duration tl.D`.
+- `fill-mode: both` pulse/ring is visible during its delay; use `forwards` (`tl.pulse_ring` does).
+- Hiding animation under `prefers-reduced-motion` leaves phones with a static page; keep ads animating (the player shows a poster with a Play button instead).
+- Horizontal scroll on phones is almost always unbreakable text; let rows wrap.
+- Text widths shift with fonts: keep 30+ px of right margin.
+- `--fonts` downloads from npm; with no network it fails and the video uses a system font. Warn the user.
+- CDN libraries do not load in the render sandbox.
