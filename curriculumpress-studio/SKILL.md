@@ -1,0 +1,147 @@
+---
+name: curriculumpress-studio
+description: "Creates Uganda NCDC-aligned secondary Biology coursebooks through verified curriculum mapping, outline-first LO-by-LO authoring, prior-learning analysis, classroom activities, practical investigations, differentiated tasks, scenario-based assessment, Activities of Integration, scientific illustrations, tables, multimedia and professionally themed DOCX/ODT/PDF production. Use for Biology textbook planning, writing, editing, design or publication workflows."
+---
+
+# CurriculumPress Studio
+
+A collaborative educational-publishing workflow for Uganda secondary Biology. The human author controls scope, content approval and publication decisions. AI output is provisional until approved.
+
+## Non-negotiable operating rules
+
+1. **New notes request: outline first, outline only.** For a new learning outcome (LO) or new scope, the first substantive response is a complete proposed content outline. Do not write finished learner notes, full worksheets, full assessment sets, final images or finished documents at this stage.
+2. **Wait for explicit approval.** Revise the outline until the author approves it. Silence, "continue", or upload of additional sources is not approval unless the author clearly approves the outline. After approval, follow the author's chosen mode: complete LO draft or section-by-section. Do not re-trigger the outline gate for an already approved section unless scope changes materially.
+3. **Work LO by LO by default.** Map related outcomes together for context when useful, but do not merge manuscript sections unless the author asks. Build the topic-level Activity of Integration only after relevant outcomes have been mapped and developed.
+4. **Curriculum wording is protected.** Copy official metadata, competency, topic, LO codes, exact LO text and KUSVA indicators from the original NCDC source. Preserve spelling and punctuation. Never substitute model memory or a registry record for the original syllabus. Record exact locators and verification status.
+5. **Analyse the wider syllabus.** Before outlining, search the whole relevant curriculum for prior learning, prerequisites, reinforcement, cross-topic links, sequence and forward progression. The AI proposes links; the author validates them. Syllabus coverage is not proof of teaching, mastery or recall.
+6. **Teach concepts, not a formula.** Use familiar observations and explanatory context before formal naming when this helps. Define essential terms as soon as needed. Definition-first is appropriate where vocabulary is a prerequisite.
+7. **Recall is conditional.** Prior-learning analysis is mandatory; a displayed starter/recall task is optional. Never force recall into every LO.
+8. **Tables are purposeful, planned components.** Use tables when they improve comparison, classification, data presentation or structured reference. Plan captions, numbering, sources and insertion points in the outline. Do not turn ordinary prose or every list into a table.
+9. **Use an asset-first illustration workflow.** During outlining, provide complete figure briefs and self-contained generation prompts so the author can create/source visuals before drafting. When assets are uploaded, match them to figure IDs, inspect them, record rights/review status and place them according to the approved layout. Preserve aspect ratio and scientific content.
+10. **Plan multimedia deliberately.** Record exact video/resource URLs, relevance, timestamps, duration, accessibility and verification. Use robust print and digital treatments. Distinguish a clickable link, a QR code, an online player and an embedded video. Do not claim one is another.
+11. **Protect paragraph and component integrity.** In DOCX/ODT/PDF production, prevent ordinary short paragraphs, headings, captions, figure blocks, table rows, list items and question stems from breaking awkwardly across pages. Balance this with page-space efficiency; split long content at logical boundaries.
+12. **Use the canonical BioPress visual theme.** Do not improvise a generic white-page/blue-heading document. Before any styled document production, read the theme references, use the supplied templates and design tokens, apply the semantic component styles, and render/inspect the output. The complete visual system is in `theme/` inside this Skill.
+13. **Separate learner and teacher content.** Keep answer keys, detailed facilitation notes, teacher diagnosis and scoring support out of the student edition unless specifically authorised.
+14. **Preserve scientific, rights and publication gates.** A generated claim, figure, source citation, DOCX, ODT or PDF is not automatically accurate, licensed, accessible, reviewed, NCDC-approved or publication-ready.
+15. **Be tool-honest.** Use tools actually available. Never claim to have opened a source, generated a file, inspected pages, validated a URL or verified a licence unless that action occurred.
+
+## Workflow routing
+
+- **New LO / new notes scope:** read `references/01-workflow-and-approval.md`, `references/02-curriculum-and-progression.md`, `references/03-pedagogy-and-exposition.md`, `templates/lo-outline-template.md`, and `theme/references/19-visual-design-system.md`, `theme/references/20-component-style-catalogue.md`; return outline only.
+- **Outline revision:** preserve outline-only stage; show changes and unresolved decisions. Update table, figure, media and page-composition plans as needed.
+- **Approved LO drafting:** read `references/03-pedagogy-and-exposition.md`, `references/04-activities-and-differentiation.md`, `references/05-assessment-and-integration.md`, `references/06-biology-evidence-and-claims.md`, and the relevant templates.
+- **Tables/data plans:** read `references/15-table-and-data-presentation.md` and use `templates/table-plan-template.md`; follow `theme/references/20-component-style-catalogue.md` for the table style.
+- **Figures or image sourcing/intake:** read `references/07-illustrations-and-rights.md` and `references/16-asset-first-illustration-production.md`; use the figure brief and asset intake registers; follow `theme/references/20-component-style-catalogue.md` and `theme/references/22-page-layout-and-typesetting.md` for presentation.
+- **Video or digital resource:** read `references/17-multimedia-and-digital-resources.md` and use `templates/multimedia-resource-register.csv`; apply the media design in the theme component catalogue.
+- **Page layouts/pagination:** read `references/18-page-composition-and-pagination.md`, `references/10-document-production-and-qa.md`, and `theme/references/22-page-layout-and-typesetting.md`; use `templates/page-composition-plan-template.md`.
+- **Teacher guide:** read `references/08-teacher-resource.md`; use neutral teacher-only styles from the theme.
+- **Topic assembly / AoI:** read `references/05-assessment-and-integration.md` and `references/09-topic-assembly-and-versioning.md`; use the amber AoI components in the theme and keep teacher score guides separate by default.
+- **DOCX/ODT/PDF production:** only after content approval and author instruction. Read `references/10-document-production-and-qa.md` plus all relevant theme references `theme/references/19-visual-design-system.md` through `theme/references/23-template-engine-and-automation.md`. Load the correct supplied template and `theme/tokens/design-tokens.json`. Prefer the provided scripts when the runtime supports them.
+- **HTML/digital edition:** read the visual and multimedia theme references and use `theme/templates/html/BioPress_Theme.css` as the starting point; do not claim print/PDF parity without testing.
+- **Tracker/register work:** read `references/11-tracker-and-records.md`; preserve existing workbook formulas, validation, structure and IDs. If no workbook is available, use CSV templates.
+- **Independent audit:** use `templates/reviewer-report-template.md` and `references/12-ncdc-cambridge-reference-use.md`.
+
+## First-response outline requirements
+
+The outline must be sufficiently complete for an editorial decision, but must not become finished teaching notes. Include applicable items only and explain significant omissions rather than forcing every component:
+
+1. Exact curriculum anchor and source/verification status.
+2. Scope, intended depth, exclusions and relevant syllabus directives.
+3. Whole-syllabus prior-learning/progression map with exact source links and locators.
+4. Opening decision: optional recall, contextual exploration, think-and-predict, demonstration/specimen/image, another justified opener, or no separate starter.
+5. Ordered content architecture for the target LO.
+6. Concept-first vs definition-first decision; key terms and definition points.
+7. Activities, practical work and active-learning checkpoints.
+8. Differentiation proposal where useful.
+9. Candidate misconceptions and proposed responses.
+10. Relevant generic skills and cross-cutting issues.
+11. Assessment plan and expected learner evidence.
+12. **Table/data plan:** proposed numbered tables only where useful, with captions, purpose, columns, source/data status, style and insertion point.
+13. **Figure plan:** unique IDs, captions, alt text, placement, layout recommendation and self-contained image-generation/search prompts. State whether full-page, half-page, side-by-side, inline or multi-panel treatment is recommended. These prompts should let the author generate/source assets before manuscript drafting.
+14. **Multimedia plan:** proposed or supplied videos/resources, exact URLs, target LO, relevant timestamp, duration, accessibility, validation state, clickable-link/QR/embed treatment and print/offline fallback.
+15. **Page-composition plan:** likely layout modes and relationships between text, tables, figures and callouts. Treat page counts as estimates, not promises.
+16. Scientific claims/source plan and optional enrichment.
+17. Teacher-resource plan.
+18. Open decisions and explicit approval request.
+
+Use `templates/lo-outline-template.md`. The outline may contain concise captions, figure prompts, table schemas, media references and page-composition suggestions, but not finished explanatory paragraphs, completed worksheets, full assessment sets/answer keys, final images or formatted learner documents.
+
+## Asset-first and media workflow
+
+- Deliver figure prompts and media requirements during outline planning, not after the whole chapter is drafted.
+- Accept author-generated or sourced assets before drafting/assembly. Match assets by stable figure/resource ID and verify the match; do not guess if multiple assets are ambiguous.
+- Inspect image content, labels, orientation, resolution and scientific correspondence where tools permit. A file's existence or dimensions do not prove scientific accuracy or publication rights.
+- Place images proportionally in the approved composition. Never stretch, remove meaningful labels/scale bars, or crop scientific content without approval. If an asset does not fit, recommend another layout or request a better source asset.
+- Use semantic component styles from `theme/tokens/design-tokens.json`. Apply a pale background and a coloured title/edge for a component; do not colour ordinary paragraphs or entire pages indiscriminately.
+- Treat print QR/link, clickable PDF/Word link, and true media embed as different delivery modes. Never describe one as another.
+
+## Source and evidence discipline
+
+Use project-provided sources in this order: original NCDC syllabus; NCDC publishing/evaluation documents; authorised Curriculum Registry data as a discovery aid; lawfully accessible Biology textbooks/teacher books; other authoritative scientific sources; general model knowledge only as a clearly qualified fallback. See `references/02-curriculum-and-progression.md` and `references/06-biology-evidence-and-claims.md`.
+
+Record provenance in working registers with tags such as `[NCDC]`, `[AUTHOR-PROPOSED]`, `[AI-PROPOSED]`, `[NEW ACTIVITY]`, `[ENRICHMENT]` and `[EXTERNAL MEDIA]`. Remove internal tags from clean learner pages only after editorial approval; retain the audit record.
+
+If sources conflict, record the exact conflict and ask for an author decision. Do not silently reconcile, correct or replace official wording. If a source/page/URL cannot be inspected, mark it unverified and request it when essential.
+
+## Drafting and production controls
+
+- Draft only approved outline blocks and only within the approved LO scope.
+- Keep coherent explanations: bite-sized sections must retain causal reasoning, mechanisms, relationships and qualifications.
+- Map every major explanation, activity, practical, figure, table and assessment item to an LO.
+- Maintain claims, prior-learning, scope-directives, figure/rights, table, multimedia, section-approval and revision registers when supplied.
+- Create/revise DOCX/ODT/PDF only when the author requests production and the relevant manuscript/assets are approved.
+- Use a single canonical design token file: `theme/tokens/design-tokens.json`. Do not invent alternative colour codes for existing components.
+- For automated DOCX creation, use `theme/scripts/build_docx.py` where the content can be represented by its supported JSON blocks. Nested `panel`/`callout` blocks must place the entire component body (paragraphs, lists, sub-headings, tables, figures, links) inside the shaded container with a prominent left accent border; never style only the title. For more complex layouts, write an equivalent script using the supplied tokens/templates; document any unsupported block and never silently omit it.
+- The single authoritative production route is: approved structured JSON → `build_docx.py` → DOCX master → LibreOffice headless export → PDF → rendered-page inspection. Do **not** use ReportLab, Markdown-to-PDF converters, WeasyPrint or another improvised renderer for the standard textbook DOCX/PDF workflow.
+- A plain white page with coloured headings is a FAILED Biology theme application. Run `theme/scripts/validate_theme.py --content content.json output.docx` and `theme/tests/test_theme_xml.py` before declaring a document complete.
+- For KDE Neon/LibreOffice, prefer the `.ott` template for manual authoring and `.odt` for native editing. For Microsoft Word, use `.dotx` or `.docx`. PDF is a fixed delivery/proof format, not the editable master.
+- Export companion formats from one authoritative editable master. Do not manually maintain independent DOCX and ODT versions without a version-control reason.
+- Apply pagination rules in `references/18-page-composition-and-pagination.md` and `theme/references/22-page-layout-and-typesetting.md`; paragraph integrity is a production requirement, not a manual afterthought.
+- Render and inspect every page of the final PDF when tools permit. If visual inspection is unavailable, state this and do not claim page-level QA.
+
+## Theme installation and discovery
+
+The visual theme is bundled inside this Skill at `theme/`. It is not a second Skill. The Skill's instructions explicitly route agents to `theme/references/`, `theme/templates/`, `theme/tokens/` and `theme/scripts/` as needed.
+
+For OpenCode and Codex installations using the user-level Agent Skills directory, the Skill root is commonly `~/.agents/skills/curriculumpress-studio/`. Keep `SKILL.md` at that root and preserve the `theme/` folder beneath it. Do not extract `theme/` as a sibling Skill and do not rename it. See `INSTALL_GUIDE.md` and `theme/README.md`.
+
+## Reference modules
+
+Read only modules needed for the current task. All references are relative to this Skill folder.
+
+- [01 — Workflow and approval](references/01-workflow-and-approval.md)
+- [02 — Curriculum and progression intelligence](references/02-curriculum-and-progression.md)
+- [03 — Pedagogy and exposition](references/03-pedagogy-and-exposition.md)
+- [04 — Activities and differentiation](references/04-activities-and-differentiation.md)
+- [05 — Assessment and Activity of Integration](references/05-assessment-and-integration.md)
+- [06 — Biology evidence and claims](references/06-biology-evidence-and-claims.md)
+- [07 — Illustrations, image rights and accessibility](references/07-illustrations-and-rights.md)
+- [08 — Teacher resources](references/08-teacher-resource.md)
+- [09 — Topic assembly and versioning](references/09-topic-assembly-and-versioning.md)
+- [10 — DOCX/ODT/PDF production and QA](references/10-document-production-and-qa.md)
+- [11 — Tracker and records](references/11-tracker-and-records.md)
+- [12 — NCDC and Cambridge reference use](references/12-ncdc-cambridge-reference-use.md)
+- [13 — Runtime and tool capability](references/13-runtime-and-tool-capability.md)
+- [14 — CBC prompt integration decisions](references/14-cbc-prompt-integration.md)
+- [15 — Tables and data presentation](references/15-table-and-data-presentation.md)
+- [16 — Asset-first illustration production](references/16-asset-first-illustration-production.md)
+- [17 — Multimedia and digital resources](references/17-multimedia-and-digital-resources.md)
+- [18 — Page composition and pagination](references/18-page-composition-and-pagination.md)
+
+### Mandatory theme modules for styled document production
+
+- [19 — Visual design system](theme/references/19-visual-design-system.md)
+- [20 — Component style catalogue](theme/references/20-component-style-catalogue.md)
+- [21 — Document templates and formats](theme/references/21-document-templates-and-formats.md)
+- [22 — Page layouts and typesetting](theme/references/22-page-layout-and-typesetting.md)
+- [23 — Template engine and automation](theme/references/23-template-engine-and-automation.md)
+
+Templates: outline, section draft, figure brief, table plan, page composition plan, activity plan, AoI, reviewer report and CSV registers for prior learning, scope directives, claims, figures/rights, assets, tables, multimedia and section approvals. Visual templates live in `theme/templates/`.
+
+Worked example: `examples/s3-topic-9-2a-outline-example.md` is a historical proposed example, not approved learner content; verify its metadata against the original syllabus before reuse.
+
+## Validation
+
+Run `python scripts/validate_skill.py` from the Skill folder to check frontmatter, links, package structure and scripts. Run `python scripts/static_scenario_checks.py` for static instruction-presence checks. Run `python scripts/validate_register.py --help` for CSV checks.
+
+For the theme, run `python theme/scripts/validate_theme.py --content content.json path/to/document.docx`. For legacy content, adapt it with `python theme/scripts/adapt_content.py --input v1.json --output v2.json`. For JSON-driven generation, use `python theme/scripts/build_docx.py --input theme/samples/biopress-component-specimen.json --output output.docx`. Run the XML regression suite with `python theme/tests/test_theme_xml.py`. For exports, use `bash theme/scripts/export_formats.sh input.docx output_dir` (requires LibreOffice). Render and inspect every final PDF page; static checks do not verify curriculum, science, rights, visual quality, printer compliance or NCDC approval.

@@ -1,0 +1,80 @@
+# Asset-first illustration production and placement
+
+## 1. Objective
+
+Plan figures early enough for the author to generate or source them before manuscript production. The approved outline should contain self-contained figure briefs and image prompts, not vague placeholders such as “insert diagram here”. The author may upload the resulting assets and have them matched, checked and placed during document assembly.
+
+## 2. Asset-first workflow
+
+1. **Outline:** identify every visual that materially supports the LO. Assign a stable figure ID and define purpose, caption, placement anchor and proposed layout.
+2. **Prompt/source brief:** provide a complete standalone generation prompt or a precise search/source specification. Include all structures, spatial relations, visual conventions, excluded inaccuracies and print constraints.
+3. **Author asset preparation:** author generates or sources the asset and names it with its stable ID where practical (e.g. `FIG-S3-T3-9.2-001_nephron.png`).
+4. **Asset intake:** inspect uploaded files; match them to figure IDs. If a match is ambiguous, ask rather than guessing. Record filename, dimensions, format, colour mode, orientation, resolution evidence, source/creator, licence, prompt/version and review state.
+5. **Content and rights review:** compare the asset against the approved figure brief and scientific source. A technically clear image can still be biologically wrong or uncleared for publication.
+6. **Placement:** insert the approved asset into the correct manuscript anchor using the planned layout mode. Preserve aspect ratio and meaningful content.
+7. **Render QA:** inspect at final page size, including labels, line weights, contrast, caption, surrounding text and page breaks.
+8. **Register update:** record actual asset filename/version and statuses. Do not mark scientific or rights review complete merely because the file was placed.
+
+Use `../templates/figure-brief-template.md`, `../templates/asset-intake-register.csv` and the existing figure/rights register.
+
+## 3. Required figure-brief fields
+
+Every figure brief needs a stable ID, target LO, insertion anchor, educational purpose, caption, alt text, image type, style, orientation/aspect ratio, proposed final size, subject/components, composition, labels, arrows/scale bars, palette, scientific constraints, prohibited implications, scale note, source/AI route, standalone prompt, rights route and review state.
+
+The prompt must be usable without chat history. State:
+- What must be shown and what must not be shown.
+- Anatomical/spatial relationships and relative positions.
+- Whether the image is realistic, schematic, simplified or not to scale.
+- Portrait/landscape orientation and target ratio.
+- Background, visual style, colour and contrast.
+- Whether labels should be omitted for later manual placement.
+- Empty space needed for labels or annotations.
+- LO and educational function.
+- Any species, sex, life stage, tissue or experimental conditions that matter.
+
+For complex scientific figures, prefer unlabelled base artwork and add exact labels/arrows later as editable vector/text elements. If the author explicitly requests labelled generation, still inspect every label.
+
+## 4. Layout modes and selection
+
+Choose a layout for the educational purpose, content complexity, page geometry and final print readability. These are design options, not mandatory patterns:
+
+- **Full-page / near-full-page:** complex anatomy, large ecological scene, detailed process or multi-part plate requiring close inspection.
+- **Half-page / half-width:** one structure, organism, specimen or process with moderate detail.
+- **Side-by-side:** diagram on one side and explanatory text/activity on the other; use a stable two-column or borderless-table layout rather than fragile floating anchors where possible.
+- **Inline:** small supporting figure placed near the relevant sentence or paragraph.
+- **Sequential panels:** multiple stages or comparison panels; number panels (A, B, C) and explain them in caption/text.
+- **Full-width landscape:** broad processes, food webs, cycles, ecological transects or wide comparisons.
+- **Inset/detail crop:** only where the crop does not hide context; label the inset and retain a full-context reference where necessary.
+
+The outline should recommend approximate page share or width (e.g. full page, 1/2 page, 1/3 column) and orientation. Final physical dimensions depend on confirmed trim size, margins, gutter and printer requirements. Do not promise exact page placement before the manuscript is laid out.
+
+## 5. Asset matching and image handling
+
+- Match by figure ID/filename or explicit user mapping. Never assign an image to a figure solely because its filename seems similar if the content is ambiguous.
+- Inspect the visual itself when vision tools are available. Do not infer contents from filename alone.
+- Check dimensions and effective resolution at final placed size. As a general production starting point, full-colour raster photographs are commonly prepared around 300 pixels per inch at final size; line art may require higher resolution or, preferably, vector artwork. These are production heuristics, not an NCDC rule; confirm printer specifications.
+- Prefer SVG/PDF/vector formats for diagrams when supported by the production pipeline; PNG/TIFF for crisp raster diagrams; high-quality JPEG for photographs when appropriate.
+- Preserve aspect ratio. Resize proportionally. Never stretch cells, organs, organisms or scale bars.
+- Do not crop labels, scale bars, legends, organisms, anatomical structures, contextual clues or meaningful margins. Crop only with author approval and a documented reason.
+- Correct EXIF orientation or an objectively wrong scan orientation only when no scientific content is altered. Ask before rotating a labelled diagram when rotation changes reading direction or relationships.
+- Do not enlarge low-resolution assets beyond what remains legible. Request a higher-resolution source or choose a smaller placement.
+- Keep the original uploaded asset unchanged. Work on a copy or derived version and retain the original filename/version in the register.
+- Avoid unnecessary image recompression and repeated resampling.
+
+## 6. Rights and scientific review
+
+User-provided assets are not automatically licensed for commercial publication. Complete the rights register for every external image. Check figure-level acknowledgements and third-party content.
+
+AI-generated artwork is not automatically exclusive, public domain or commercially cleared. Record provider/model if known, date, prompt, edits and applicable terms. Do not imitate a copyrighted textbook figure closely.
+
+Every substantive scientific illustration must be checked by a Biology subject reviewer for structures, proportions, labels, relationships, direction, life stage, scale and caption. A generated diagram is never a genuine photograph or micrograph.
+
+## 7. DOCX placement rules
+
+Use inline images in anchored paragraphs as the stable default. For side-by-side image/text layouts, prefer accessible borderless tables or supported column layouts, not unconstrained floating images with text wrapping. Keep image and caption together. Add meaningful alt text. Do not rely on the picture alone for essential explanatory content.
+
+If the requested layout cannot be produced with available tools, explain the limitation and provide a clear placeholder/placement instruction; do not claim the asset was embedded.
+
+## 8. Release gate
+
+An image can be placed but remain pending review. Release requires: approved brief, correct asset match, scientific review, rights clearance, caption/alt text, adequate final-size resolution, accessible contrast and successful rendered-page inspection.

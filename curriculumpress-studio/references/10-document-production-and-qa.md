@@ -1,0 +1,111 @@
+# DOCX/PDF production and publication QA
+
+## 1. Production is a separate approval gate
+
+Create finished Word/PDF files only after the author has approved the relevant manuscript content and explicitly requested production. The outline stage must not produce a finished learner document.
+
+## 2. Use a reusable template and semantic styles
+
+Use the approved project template and named Word styles for chapter title, Heading 1–3, body, caption, figure, table header, activity, definition, callout and teacher-only content. Preserve editable text/tables where practical. Use modular page layouts; do not force every subject concept into one fixed page arrangement.
+
+Before locking page size, margins, typography or binding, inspect the current NCDC specifications and obtain printer requirements. Older NCDC values in project examples are provisional until confirmed. Record any contradictions in the source document rather than silently choosing one.
+
+## 3. Document content controls
+
+- Ensure title/edition, subject/class, topic/LO, author/editor credits and rights statements are correct.
+- Preserve source IDs in the editorial register, but keep internal metadata out of learner display where it is not useful.
+- Use automatic or stable figure/table numbering and captions; see `15-table-and-data-presentation.md`.
+- Plan tables before drafting and generate captions/cross-references from a single numbering register.
+- Keep tables readable, avoid splitting rows, repeat header rows for long tables and allow page breaks between rows.
+- Keep figures with captions and relevant explanation; match uploaded assets to stable figure IDs before placement.
+- Apply asset-first placement and media link rules in `16-asset-first-illustration-production.md` and `17-multimedia-and-digital-resources.md`.
+- Apply paragraph integrity, heading attachment and page-balance rules in `18-page-composition-and-pagination.md`.
+- Add alt text to images and meaningful headings for navigation.
+- Keep equation, chemical notation and units accurate and consistently formatted.
+- Check cross-references, contents and page numbers after final pagination.
+
+## 4. PDF export and rendering
+
+1. Export from the approved final DOCX using a controlled renderer.
+2. Confirm intended page size, orientation, fonts and searchable text.
+3. Render every PDF page to an image.
+4. Inspect every page at normal reading size and 100% zoom where feasible.
+5. Check clipping, overlap, unexpected blank pages, split sentences/paragraphs, widows/orphans, headings detached from content, captions separated from figures/tables, split table rows, repeated headers, figure-label correspondence, image distortion/crop/resolution, video links/QR targets, contrast, page sequence, footer/header consistency and reading order.
+6. Fix defects in the DOCX/template and re-render. Do not patch only the PDF unless the author expressly directs that route and the editable source is also reconciled.
+7. Run accessibility checks for heading hierarchy, alt text, table headers, links, searchable text and reading order.
+8. Record renderer/version, inspection date, pages inspected, reviewer and unresolved defects.
+
+A successful export is not proof of quality. If visual inspection tools are unavailable, say so and do not claim full page QA.
+
+## 5. Production metadata and rights
+
+Confirm image rights and attribution before release. Remove internal review notes, hidden comments, tracked changes, temporary provenance tags and teacher-only content from the learner release file. Retain a separate editorial master and audit trail. Do not remove legally required attributions or accessibility metadata.
+
+## 6. Publication and printer confirmation
+
+Before production lock, verify the applicable NCDC evaluation category/process, current textbook specs, trim size, body type size, margins, binding allowance, bleed/crop marks, paper stock, raster resolution, colour profile, PDF requirements and printer proof requirements. Do not imply an NCDC certificate or approval without documentary evidence.
+
+
+## 7. Media references in output files
+
+Use descriptive clickable hyperlinks in DOCX and PDF. Printed editions should use a tested QR code and readable fallback URL where appropriate. Do not embed full video files in ordinary PDF/DOCX by default; use a supported digital player only in a controlled interactive edition. Record link verification date and provide an offline alternative for essential content. See `17-multimedia-and-digital-resources.md`.
+
+## 8. Mandatory CurriculumPress Biology visual theme
+
+For every styled Biology document, use the integrated theme at `theme/`. Do not improvise a generic template or apply only blue heading colours.
+
+Before producing a styled document, read:
+- `theme/references/19-visual-design-system.md`
+- `theme/references/20-component-style-catalogue.md`
+- `theme/references/21-document-templates-and-formats.md`
+- `theme/references/22-page-layout-and-typesetting.md`
+- `theme/references/23-template-engine-and-automation.md`
+
+Use `theme/tokens/design-tokens.json` as the single source of truth for component colours, fonts and page profiles. Use the supplied `.ott`/`.odt` assets for LibreOffice or `.dotx`/`.docx` assets for Microsoft Word. The PDF design specimen is a fixed visual reference, not an editable master.
+
+The component catalogue covers chapter openers, competency and LO panels, core explanatory text, key definitions, optional recall/Getting Started, Explore, Think and Predict, pair/group/individual activities, practical investigations, safety, low-cost alternatives, worked examples, misconceptions, Biology in Context, differentiation pathways, Stop and Think, formative checks, scenario assessment, self-assessment, reflection, topic summaries, Activities of Integration, teacher-only resources, multimedia, tables, figures, glossary and references.
+
+The reading surface remains white. Use semantic pale panels and coloured labels/edge bars for identified learning components. Do not put every paragraph inside a coloured box. Colour must not be the only indicator of a component type.
+
+For automated output, prefer `theme/scripts/build_docx.py` for supported structured content and `theme/scripts/export_formats.sh` for companion formats. If a complex layout exceeds the builder's supported block types, implement it using the same theme tokens and supplied templates. Do not silently downgrade to plain black text and blue headings.
+
+### 8.1 Mandatory panel semantics
+
+A semantic component is a **whole-body panel**, not a coloured heading. For full-panel components the builder must:
+
+1. Put every body paragraph, list item, sub-heading, nested table, figure and link inside the shaded container cell.
+2. Apply the token background to the body cell.
+3. Apply a prominent left accent border of approximately 2.5 pt (Word `w:sz` = 20 eighths of a point); other borders remain subtle.
+4. Use the token accent for the uppercase title and dark `ink` for body text.
+5. Apply internal padding and keep short panels together (`w:cantSplit`).
+
+White reading-surface components (core explanation, Think and Predict, Stop and Think, individual activity) keep a white body with a teal left rule and no full tint. Practical investigations use a teal title band over a white procedure surface. Never place every explanatory paragraph inside a coloured box.
+
+### 8.2 Single authoritative pipeline
+
+The only approved production route is:
+
+```
+approved structured JSON  →  theme/scripts/build_docx.py  →  DOCX master
+  →  LibreOffice (soffice --headless --convert-to pdf)  →  PDF
+  →  rendered page inspection
+```
+
+- **ReportLab, Markdown-to-PDF converters, WeasyPrint and other improvised renderers must not be used** for the standard textbook DOCX/PDF workflow. They bypass the theme and are a release blocker.
+- The PDF must be a faithful export of the DOCX master. Do not maintain a separate PDF layout by hand.
+- Keep the editable DOCX master; export ODT as a companion when required.
+
+### 8.3 Mandatory validation gate
+
+Before declaring a document complete:
+
+```bash
+python3 theme/scripts/validate_theme.py --content content.json output.docx
+python3 theme/tests/test_theme_xml.py
+```
+
+Validation inspects DOCX XML, not only the JSON. It fails when a full-panel component has only a coloured heading and its body sits outside the panel, when shading or the 2.5 pt left border is missing, when captions are unstyled, when table headers/row protection are wrong, when images are distorted/missing, or when short paragraphs and headings lack keep/keepNext protection.
+
+A plain white page with coloured headings is a **FAILED** Biology theme application. Do not claim visual QA without rendering and inspecting every PDF page.
+
+For the user's KDE Neon workflow, prefer ODT/OTT for native LibreOffice editing and export PDF for review/delivery. DOCX/DOTX are included for Microsoft Word compatibility. Export companion formats from one authoritative editable master and inspect the final rendered pages.

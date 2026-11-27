@@ -1,0 +1,11 @@
+{
+  "metadata": {"title":"Biology","class_level":"S3","chapter":"9","topic":"Development in Plants and Animals","page_profile":"provisional_ncdc_metric_crown"},
+  "blocks": [
+    {"type":"heading","level":1,"text":"Cell differentiation"},
+    {"type":"paragraph","text":"Start with a familiar observation, then introduce the biological explanation."},
+    {"type":"callout","kind":"recall","title":"Optional recall","body":"Use only when earlier relevant knowledge has been verified."},
+    {"type":"table","caption":"Table 9.2-1. Example comparison","style":"comparison","headers":["Cell","Adaptation","Function"],"rows":[["Root hair cell","Long projection","Absorption"]]},
+    {"type":"figure_placeholder","figure_id":"FIGURE-9.2-1","caption":"Approved scientific illustration.","layout":"half_page","aspect_ratio":"4:3"},
+    {"type":"page_break"}
+  ]
+}
