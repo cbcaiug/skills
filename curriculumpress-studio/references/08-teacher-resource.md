@@ -35,3 +35,24 @@ Draft learner and teacher components from the same approved LO outline and evide
 ## 4. Teacher-facing caution
 
 Do not state that a teaching method is officially required by NCDC unless the source establishes it. Label suggested facilitation as editorial guidance. Do not turn hypothetical misconceptions into claims about all learners. Include sensitivity and safeguarding guidance for health, puberty, reproduction and other personal topics where relevant.
+
+
+## 5. Practical investigations and worked report responses
+
+For every substantial learner practical, the teacher resource must provide a corresponding teacher-facing protocol and model response using the same investigation/report framework as the learner edition. Follow `19-investigation-design-and-reporting.md` and `templates/investigation-exemplar-template.md`.
+
+Include, where applicable:
+- the same title and aim/purpose;
+- hypothesis/prediction with an expected outcome and biological reason;
+- independent, dependent and controlled variables, with any control setup distinguished from controlled variables;
+- complete materials/apparatus/reagents with quantities, concentrations and units;
+- a complete, sequential, safe procedure, including setup, measurements, timings, conditions, repeats, teacher-only operations and disposal;
+- expected observations/results with appropriate units and an explicit data-provenance label;
+- analysis and biological explanation, including checked calculations;
+- discussion/evaluation, limitations, likely errors and improvements;
+- an evidence-based conclusion and recommendation when the task calls for a decision;
+- diagrams, risk controls, troubleshooting and low-resource adaptations where relevant.
+
+The teacher response must match the learner activity's method and conditions. A learner task may be guided, structured or open, but an unfamiliar or safety-sensitive method must not be left for novice learners to invent. A complete teacher protocol is required even when learners design selected parts.
+
+Exemplar data may be actual teacher-trial/pilot data, sourced data or simulated/modelled data. Label provenance conspicuously. Simulated data are acceptable when biologically and experimentally plausible, internally consistent, appropriately scaled and sufficiently close to the expected pattern for the stated method. Recalculate derived values; do not fabricate precise numbers when no defensible range exists. Use qualitative expected results or require a teacher pilot where numerical expectations cannot be supported. Never present simulated data as observations actually collected by learners.
