@@ -62,3 +62,12 @@ Use brief strategies when they give actionable evidence: exit ticket, one-minute
 ## 8. Output separation
 
 Student material contains learner instructions and accessible support prompts. Teacher material contains facilitation detail, suggested responses, misconceptions, answer support, scaffolding strategies and adaptation notes. Do not leak teacher answers into the student file unless the author explicitly requests a combined edition.
+
+
+## 9. Investigation scaffolding and scientific reporting
+
+For every substantial practical investigation, classify the learner-independence level as **guided**, **structured** or **open**, and state what learners are given, what they must decide, what the teacher demonstrates/prepares/approves, and why this level suits prior experience and the LO.
+
+Use the shared standard in `19-investigation-design-and-reporting.md` and the relevant report/activity templates. Plan the applicable report elements: title; aim/purpose; hypothesis/prediction; independent, dependent and controlled variables plus any separate control setup; materials and quantities; procedure; observations/results; analysis/explanation; discussion/evaluation; conclusion; recommendation when a practical decision is required; and diagram/record where applicable.
+
+A learner-designed activity may intentionally leave method decisions to learners, but the teacher resource must still contain the complete approved procedure and safety arrangements. Do not hide safety-critical instructions from learners. Make clear whether the activity generates actual learner data, teacher-trial data, sourced data or simulated/modelled data. Simulated data must be labelled and scientifically/methodologically plausible; see the shared standard.
