@@ -18,7 +18,14 @@
 ## 4. Detailed findings
 Use `finding-template.md` for each finding.
 
-## 5. Numbering and illustration-to-text audit coverage
+## 5. Practical investigation and exemplar-data audit
+
+| Investigation ID / LO | Guided / structured / open | Report stages checked / applicable | Teacher protocol supplied and checked | Data provenance | Biological/method plausibility | Calculations and interpretation | Findings / limitations |
+|---|---|---|---|---|---|---|---|
+
+Distinguish learner-collected, teacher-trial/pilot, sourced and simulated/modelled data. For simulated data, report whether the expected pattern/range, controls, units, variability, measurement limits and derived calculations were checked. Do not imply simulated values were measured.
+
+## 6. Numbering and illustration-to-text audit coverage
 | Audit area | In-scope total | Individually checked | Issues | Not checked / limitation | Register or evidence |
 |---|---:|---:|---:|---|---|
 | Activities/practicals/questions/tables/figures/AoI numbering and references | | | | | |
