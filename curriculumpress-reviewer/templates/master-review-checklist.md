@@ -57,6 +57,15 @@ Use this as a coverage checklist. Mark `Pass`, `Issue`, `Not applicable` or `Not
 - [ ] Observation tables, units and analysis questions are suitable
 - [ ] Differentiation is useful and does not fix learners into ability labels
 - [ ] Activity answers/expected results are checked
+- [ ] Practical is classified as guided, structured or open, with learner decisions and teacher support appropriate to prior experience
+- [ ] Applicable report stages are checked: aim/purpose, hypothesis/prediction, variables, materials/quantities, procedure, observations/results, analysis, discussion/evaluation, conclusion and recommendation where the task requires a decision
+- [ ] Control setup is distinguished from controlled variables
+- [ ] Teacher resource contains a complete safe protocol for substantial practical work
+- [ ] Teacher exemplar matches the learner procedure, materials, conditions and assessment demand
+- [ ] Actual, teacher-trial, sourced and simulated/modelled data are clearly distinguished
+- [ ] Simulated/modelled results are checked for biological plausibility, approximate magnitude/pattern, units, control behaviour, variability and measurement limits
+- [ ] Calculations and data-to-analysis-to-conclusion links are independently checked
+- [ ] Recommendations, where required, are justified by the conclusion and results
 - [ ] Group tasks include individual evidence where needed
 - [ ] No task asks learners to observe an unavailable specimen or personal experience
 
