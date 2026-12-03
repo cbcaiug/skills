@@ -127,7 +127,8 @@ Read only modules needed for the current task. All references are relative to th
 - [15 — Tables and data presentation](references/15-table-and-data-presentation.md)
 - [16 — Asset-first illustration production](references/16-asset-first-illustration-production.md)
 - [17 — Multimedia and digital resources](references/17-multimedia-and-digital-resources.md)
-- [18 — Page composition and pagination](references/18-page-composition-and-pagination.md)\n- [19 — Investigation design and scientific reporting](references/19-investigation-design-and-reporting.md)
+- [18 — Page composition and pagination](references/18-page-composition-and-pagination.md)
+- [19 — Investigation design and scientific reporting](references/19-investigation-design-and-reporting.md)
 
 ### Mandatory theme modules for styled document production
 
