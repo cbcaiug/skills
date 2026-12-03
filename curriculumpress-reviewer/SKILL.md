@@ -17,7 +17,7 @@ This Skill is a **reviewer**, not the authoring Skill. Its default job is to ins
 2. **Use the current project rules.** Before reviewing style or curriculum workflow, discover and read the current project's `AGENTS.md`, project instructions, local `curriculumpress-studio/SKILL.md`, relevant references, current theme tokens, templates and design specimen where available. Also inspect the active global Skill at `~/.agents/skills/curriculumpress-studio/` when accessible. Do not enforce an older version's font, palette, wording convention or layout if the current approved project standard differs.
 3. **NCDC governs curriculum alignment.** Original NCDC syllabus documents control official curriculum wording, codes, competencies, scope, period allocations, notes, exclusions and guidance. Registry JSON/Markdown helps discover and map content; verify exact official wording against the original syllabus where available.
 4. **Scientific claims need evidence.** Use relevant supplied Biology references first. When a material claim remains uncertain and research tools are available, consult authoritative sources. Distinguish verified fact, inference, uncertainty and unsupported assertion.
-5. **Review for the intended audience.** Evaluate level, class, learner age, prior learning, available materials, class size, teaching time and local context.
+5. **Review for the intended audience.** Evaluate level, class, learner age, prior learning, available materials, class size, teaching time and local context. For substantial practical investigations, assess the learner-independence level, complete teacher protocol, report structure and scientific/methodological plausibility of exemplar and simulated results using `references/14-investigation-report-and-results-review.md`.
 6. **Do not equate polish with correctness.** A beautiful document can be scientifically or pedagogically wrong. A plain but correct draft may need design work, not wholesale rewriting.
 7. **No unnecessary redesign.** Respect the current approved design system, including fonts and colours that the author has chosen. Recommend changes only when inconsistent, unreadable, inaccessible, technically fragile or contrary to an applicable requirement.
 8. **Every finding needs evidence.** Identify the file, page, section, LO, activity, question, table or figure, quote/paraphrase the relevant evidence briefly, explain the impact and recommend a proportionate fix.
@@ -58,7 +58,7 @@ Read `templates/master-review-checklist.md` and use it as a coverage guide, not 
 2. Curriculum fidelity and progression.
 3. Scientific content and conceptual accuracy.
 4. Exposition, pedagogy and learner level.
-5. Activities, practicals and classroom feasibility.
+5. Activities, practicals and classroom feasibility. For every substantial investigation, read `references/14-investigation-report-and-results-review.md` and check the report stages, guided/structured/open scaffolding, teacher protocol and exemplar data.
 6. Assessment, answers and score guides.
 7. Figures, tables, multimedia and rights. For any in-scope URLs, follow `references/13-url-and-online-resource-verification.md` and use `templates/url-resource-audit-register.csv`.
 8. Numbering, cross-reference and illustration-to-text consistency. Read `references/12-numbering-and-illustration-to-text-consistency.md`; use the relevant numbering and figure-audit registers.
@@ -67,6 +67,7 @@ Read `templates/master-review-checklist.md` and use it as a coverage guide, not 
 11. DOCX/PDF production, visual design and pagination.
 12. Publication readiness and human-review handoff.
 13. Use the resource-aware cadence in `references/11-efficient-review-and-token-budget.md` to avoid needless re-reading and over-engineering.
+14. For practical result examples, independently verify actual/pilot/sourced/simulated provenance, biological plausibility, approximate expected pattern and magnitude, units, controls, measurement resolution, variability, calculations, analysis, conclusions and recommendations. Do not require exact identity with a hypothetical dataset; do not accept unsupported precision.
 
 ## Mandatory numbering and illustration consistency behaviour
 
@@ -75,6 +76,10 @@ For every in-scope review, actively check numbered objects and their references 
 For every figure within a figure review or publication-gate scope, compare the actual image against the latest approved figure brief/specification, caption, surrounding explanatory text, labels/annotations and alt text. Inspect the original asset and its rendered use in the document where both are available. Do not treat a caption, filename, prompt, OCR result, contact sheet or another reviewer's description as proof that the image matches. Record each figure/variant and its inspection status in `templates/figure-to-text-audit-register.csv`. If a source asset, brief or rendered page is inaccessible, state precisely which comparison could not be completed.
 
 A publication-gate review must account for every in-scope figure individually. A contact sheet may help locate and triage figures, but it does not replace full-size inspection of each figure. Do not claim complete visual or illustration-to-text verification when any in-scope figure remains uninspected or when only extracted text/XML was available.
+
+## Practical investigation and exemplar-data review
+
+For the detailed method, read `references/14-investigation-report-and-results-review.md`. Review the presence and quality of applicable investigation stages, not merely whether headings exist. Check that learner-designed work provides meaningful, scaffolded decisions; unfamiliar or safety-critical methods are not left for novices to invent; and the teacher resource supplies a complete safe protocol. Independently assess exemplar and simulated results against the stated method, Biology, units, approximate scale/pattern, controls, variability and measurement precision. Recalculate derived values and verify the analysis, conclusion and recommendations. Clearly distinguish model data from actual learner or teacher-trial observations.
 
 ## Evidence and finding format
 
@@ -124,7 +129,8 @@ Unless the user requests another format, provide:
 2. Files/sources actually inspected and not inspected.
 3. Priority findings table.
 4. Detailed findings with evidence and recommended fixes.
-5. Numbering and illustration-to-text audit coverage, including inspected totals and explicit limitations.
+5. Practical investigation audit: scaffold level, report components checked, teacher protocol/exemplar alignment, data provenance and simulated-results plausibility.
+6. Numbering and illustration-to-text audit coverage, including inspected totals and explicit limitations.
 6. URL/resource audit summary where URLs are in scope: URL occurrences discovered, unique destinations, destinations opened, content actually inspected, citation-support checks, redirects, restrictions, broken/unavailable and untested links. Link the full `templates/url-resource-audit-register.csv`.
 7. Areas checked and found sound (briefly, to avoid needless changes).
 8. Unverified items and missing evidence.
