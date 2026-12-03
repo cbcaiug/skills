@@ -46,3 +46,8 @@
 - Revision history:
 
 **Approval:** [not reviewed / author review / author approved / subject editor approved]
+
+
+## Practical investigation block (use when this section contains a substantial practical)
+
+Follow `references/19-investigation-design-and-reporting.md`. Identify whether the investigation is guided, structured or open, what learners are given, what they design, and the safety/procedure support supplied. Use the applicable learner investigation report scaffold. Keep the teacher's complete approved protocol, exemplar response and model data in the separate teacher resource. Label data provenance and never present simulated/modelled data as actual learner observations.
