@@ -34,7 +34,7 @@ Distinguish learner-collected, teacher-trial/pilot, sourced and simulated/modell
 | Figure surrounding-prose matching | | | | | |
 | Labels/arrows/legends/alt text and assessment variants | | | | | |
 
-## 6. URL and online-resource audit (where applicable)
+## 7. URL and online-resource audit (where applicable)
 | URL audit measure | Total | Notes / limitations |
 |---|---:|---|
 | URL occurrences discovered | | |
@@ -47,18 +47,18 @@ Distinguish learner-collected, teacher-trial/pilot, sourced and simulated/modell
 
 Attach or reference `url-resource-audit-register.csv`. URL extraction is not verification; distinguish reachability from content inspection and suitability.
 
-## 7. Areas checked and found sound
+## 8. Areas checked and found sound
 List only material areas actually checked. Avoid generic praise.
 
-## 8. Unverified matters and missing evidence
+## 9. Unverified matters and missing evidence
 | Item | Why not verified | What is needed | Impact |
 |---|---|---|---|
 
-## 9. Recommended correction order
+## 10. Recommended correction order
 Prioritise blockers/critical, then major, then moderate/minor. Group dependent fixes.
 
-## 10. Human reviewer handoff
+## 11. Human reviewer handoff
 Identify which findings require a Biology subject editor, curriculum reviewer, language/pedagogy editor, production editor or rights/legal reviewer.
 
-## 11. Review boundary
+## 12. Review boundary
 This is an independent review of the supplied scope, not NCDC approval, UNEB endorsement, legal clearance or a guarantee of publication acceptance.
