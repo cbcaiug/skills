@@ -64,10 +64,16 @@ Choose one: optional recall / Getting Started; contextual exploration; think-and
 
 ## H. Activities and practical investigations
 
-| Activity ID | Placement / LO | Format and purpose | Time / grouping | Resources | Expected evidence/product | Safety / ethics | Low-resource alternative and limits |
-|---|---|---|---|---|---|---|---|
+For every substantial practical, identify its learner-independence level: **guided**, **structured** or **open**. State what learners are given, what they must decide/justify, what the teacher demonstrates or approves, and why that level is suitable for learners' prior experience and the LO.
 
-State clearly whether evidence comes from actual observation, photograph/micrograph, diagram, demonstration, simulation or research.
+| Activity ID | Placement / LO | Format and purpose | Independence level | Learners are given | Learner decisions | Teacher protocol / preparation | Time / grouping | Resources | Report/evidence expected | Safety / low-resource limits |
+|---|---|---|---|---|---|---|---|---|---|---|
+
+For each investigation, plan the applicable scientific-report components: title; aim/purpose; hypothesis/prediction; independent, dependent and controlled variables; separate control setup where applicable; materials with quantities/units; procedure; observations/results with units; analysis/explanation; discussion/evaluation; conclusion; recommendation when a practical decision is required; and diagram/record where useful. Explain which components learners design, which are scaffolded and which are supplied for a new or safety-sensitive method.
+
+Identify the teacher-facing complete approved procedure and matching exemplar response. State whether expected data are learner-collected, teacher-trial/pilot, sourced or simulated/modelled. For exemplar data, record the scientific basis, approximate expected pattern/range, units, controls, variability and whether a teacher pilot is required. See `references/19-investigation-design-and-reporting.md`, `templates/investigation-report-template.md` and `templates/investigation-exemplar-template.md`.
+
+State clearly whether evidence comes from actual observation, photograph/micrograph, diagram, demonstration, simulation, prepared data or research. Do not describe secondary evidence as direct observation.
 
 ## I. Differentiation proposal (only where useful)
 
