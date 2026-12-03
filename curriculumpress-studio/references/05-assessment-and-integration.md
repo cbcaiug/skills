@@ -74,3 +74,14 @@ Check the overall topic period allocation and activity burden. Avoid designing a
 ## 7. Topic assessment balance
 
 Across the topic, ensure adequate evidence for relevant knowledge, practical/scientific skills and application. Do not assume every LO can be assessed through one shared scenario. Maintain an outcome-to-assessment map and check for over-assessment or uncovered outcomes.
+
+
+## 8. Practical investigation assessment
+
+For a practical investigation, assess the quality of the evidence and reasoning at the stages relevant to the task: aim/purpose; hypothesis/prediction; variables and control; materials/quantities; procedure; observations/results; analysis/explanation; discussion/evaluation; conclusion; and recommendation where a practical decision is required. A diagram or labelled setup should be assessed where it is useful or required.
+
+Use current NCDC/UNEB documents appropriate to the class, term and assessment context. UNEB's S3 Term 3 Biology observation checklist provides indicators for aim, independent/dependent/controlled variables, hypothesis, coherent procedure, diagram where applicable, carrying out the method, observation, data recording, analysis and conclusion. Its use here is an illustrative lower-secondary assessment reference; it is not automatically the current checklist for every term. UNEB's 24 February 2026 circular states that revised S3/S4 Subject Observation Checklists are available through eRegistration. Do not assume older checklist versions remain current.
+
+Do not invent official UNEB mark allocations or call a local CurriculumPress rubric an official UNEB scoring guide. Use task-specific criteria and marks only when supported by the supplied assessment instrument or clearly label them as author-designed.
+
+A recommendation is expected when the investigation is framed as solving a problem, choosing an option or advising a stakeholder. It should be traceable to the conclusion and results, not appended as a generic final sentence. For a simple descriptive practical with no decision/action, a formal recommendation may be unnecessary.
