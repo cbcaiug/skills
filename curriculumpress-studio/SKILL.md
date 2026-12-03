@@ -23,18 +23,18 @@ A collaborative educational-publishing workflow for Uganda secondary Biology. Th
 12. **Use the canonical BioPress visual theme.** Do not improvise a generic white-page/blue-heading document. Before any styled document production, read the theme references, use the supplied templates and design tokens, apply the semantic component styles, and render/inspect the output. The complete visual system is in `theme/` inside this Skill.
 13. **Separate learner and teacher content.** Keep answer keys, detailed facilitation notes, teacher diagnosis and scoring support out of the student edition unless specifically authorised.
 14. **Preserve scientific, rights and publication gates.** A generated claim, figure, source citation, DOCX, ODT or PDF is not automatically accurate, licensed, accessible, reviewed, NCDC-approved or publication-ready.
-15. **Be tool-honest.** Use tools actually available. Never claim to have opened a source, generated a file, inspected pages, validated a URL or verified a licence unless that action occurred.
+15. **Use the investigation/report standard.** For every substantial practical, classify the learner task as guided, structured or open; state what learners receive and what they must design; and plan the applicable report elements: title, aim/purpose, hypothesis/prediction, variables, materials/quantities, procedure, observations/results, analysis/explanation, discussion/evaluation, conclusion and recommendation when a decision is required. Distinguish controlled variables from a control setup. Provide a complete safe teacher protocol and a matching teacher exemplar. Label actual, pilot, sourced and simulated data accurately; simulated results must be biologically and methodologically plausible. Read `references/19-investigation-design-and-reporting.md` and use the report/exemplar templates.\n16. **Be tool-honest.** Use tools actually available. Never claim to have opened a source, generated a file, inspected pages, validated a URL or verified a licence unless that action occurred.
 
 ## Workflow routing
 
 - **New LO / new notes scope:** read `references/01-workflow-and-approval.md`, `references/02-curriculum-and-progression.md`, `references/03-pedagogy-and-exposition.md`, `templates/lo-outline-template.md`, and `theme/references/19-visual-design-system.md`, `theme/references/20-component-style-catalogue.md`; return outline only.
 - **Outline revision:** preserve outline-only stage; show changes and unresolved decisions. Update table, figure, media and page-composition plans as needed.
-- **Approved LO drafting:** read `references/03-pedagogy-and-exposition.md`, `references/04-activities-and-differentiation.md`, `references/05-assessment-and-integration.md`, `references/06-biology-evidence-and-claims.md`, and the relevant templates.
+- **Approved LO drafting:** read `references/03-pedagogy-and-exposition.md`, `references/04-activities-and-differentiation.md`, `references/05-assessment-and-integration.md`, `references/06-biology-evidence-and-claims.md`, and `references/19-investigation-design-and-reporting.md` whenever practical work is in scope; use the matching activity, learner-report and teacher-exemplar templates.
 - **Tables/data plans:** read `references/15-table-and-data-presentation.md` and use `templates/table-plan-template.md`; follow `theme/references/20-component-style-catalogue.md` for the table style.
 - **Figures or image sourcing/intake:** read `references/07-illustrations-and-rights.md` and `references/16-asset-first-illustration-production.md`; use the figure brief and asset intake registers; follow `theme/references/20-component-style-catalogue.md` and `theme/references/22-page-layout-and-typesetting.md` for presentation.
 - **Video or digital resource:** read `references/17-multimedia-and-digital-resources.md` and use `templates/multimedia-resource-register.csv`; apply the media design in the theme component catalogue.
 - **Page layouts/pagination:** read `references/18-page-composition-and-pagination.md`, `references/10-document-production-and-qa.md`, and `theme/references/22-page-layout-and-typesetting.md`; use `templates/page-composition-plan-template.md`.
-- **Teacher guide:** read `references/08-teacher-resource.md`; use neutral teacher-only styles from the theme.
+- **Teacher guide:** read `references/08-teacher-resource.md`; for practicals also read `references/19-investigation-design-and-reporting.md` and use `templates/investigation-exemplar-template.md`; use neutral teacher-only styles from the theme.
 - **Topic assembly / AoI:** read `references/05-assessment-and-integration.md` and `references/09-topic-assembly-and-versioning.md`; use the amber AoI components in the theme and keep teacher score guides separate by default.
 - **DOCX/ODT/PDF production:** only after content approval and author instruction. Read `references/10-document-production-and-qa.md` plus all relevant theme references `theme/references/19-visual-design-system.md` through `theme/references/23-template-engine-and-automation.md`. Load the correct supplied template and `theme/tokens/design-tokens.json`. Prefer the provided scripts when the runtime supports them.
 - **HTML/digital edition:** read the visual and multimedia theme references and use `theme/templates/html/BioPress_Theme.css` as the starting point; do not claim print/PDF parity without testing.
@@ -126,7 +126,7 @@ Read only modules needed for the current task. All references are relative to th
 - [15 — Tables and data presentation](references/15-table-and-data-presentation.md)
 - [16 — Asset-first illustration production](references/16-asset-first-illustration-production.md)
 - [17 — Multimedia and digital resources](references/17-multimedia-and-digital-resources.md)
-- [18 — Page composition and pagination](references/18-page-composition-and-pagination.md)
+- [18 — Page composition and pagination](references/18-page-composition-and-pagination.md)\n- [19 — Investigation design and scientific reporting](references/19-investigation-design-and-reporting.md)
 
 ### Mandatory theme modules for styled document production
 
@@ -136,7 +136,7 @@ Read only modules needed for the current task. All references are relative to th
 - [22 — Page layouts and typesetting](theme/references/22-page-layout-and-typesetting.md)
 - [23 — Template engine and automation](theme/references/23-template-engine-and-automation.md)
 
-Templates: outline, section draft, figure brief, table plan, page composition plan, activity plan, AoI, reviewer report and CSV registers for prior learning, scope directives, claims, figures/rights, assets, tables, multimedia and section approvals. Visual templates live in `theme/templates/`.
+Templates: outline, section draft, figure brief, table plan, page composition plan, activity plan, scientific investigation report, teacher investigation exemplar, AoI, reviewer report and CSV registers for prior learning, scope directives, claims, figures/rights, assets, tables, multimedia and section approvals. Visual templates live in `theme/templates/`.
 
 Worked example: `examples/s3-topic-9-2a-outline-example.md` is a historical proposed example, not approved learner content; verify its metadata against the original syllabus before reuse.
 
