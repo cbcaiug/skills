@@ -48,4 +48,4 @@
 - **Recommendation required? Why/why not?:**
 - **Safety, disposal and teacher-only operations:**
 - **Teacher exemplar and data provenance:**
-- **Teacher pilot required before classroom use?:
+- **Teacher pilot required before classroom use?:**
