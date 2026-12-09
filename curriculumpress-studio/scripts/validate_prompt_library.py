@@ -43,7 +43,8 @@ for filename, source_path, expected_sha, scope in entries:
         continue
 
     data = path.read_bytes()
-    actual_sha = sha1(f"blob {len(data)}\\0".encode("ascii") + data).hexdigest()
+    git_header = b"blob " + str(len(data)).encode("ascii") + bytes([0])
+    actual_sha = sha1(git_header + data).hexdigest()
     if actual_sha != expected_sha:
         errors.append(f"{filename}: expected {expected_sha}, got {actual_sha}")
     else:
