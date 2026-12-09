@@ -109,3 +109,10 @@ Validation inspects DOCX XML, not only the JSON. It fails when a full-panel comp
 A plain white page with coloured headings is a **FAILED** Biology theme application. Do not claim visual QA without rendering and inspecting every PDF page.
 
 For the user's KDE Neon workflow, prefer ODT/OTT for native LibreOffice editing and export PDF for review/delivery. DOCX/DOTX are included for Microsoft Word compatibility. Export companion formats from one authoritative editable master and inspect the final rendered pages.
+
+
+## 9. Rule 24 and current template alignment
+
+Every styled coursebook file must conform to references/24-coursebook-house-rules.md and the canonical tokens/templates. The current target design uses Caladea 12 pt, 189 × 248 mm page geometry, approved margins, fixed topic banner/LO subtitle, green/orange identity, semantic panels, continuous topic numbering and a 147 mm maximum printable table width. Check Caladea availability in the actual runtime; disclose an approved serif fallback rather than silently substituting a sans-serif. Do not bundle font binaries.
+
+The shared theme renderer is being consolidated in Phase 2: house_style_builder.py is the canonical Book interface; the JSON interface must adapt to that renderer rather than maintain a competing palette/page system. Do not treat older Arial/blue templates as aligned until regenerated and passed the current visual tests.

@@ -153,3 +153,14 @@ When reconciling reviews:
 ## Editing boundary
 
 If asked only to review, do not edit. If the user asks to implement corrections, first produce or confirm an agreed correction list, work on copies/new versions, preserve originals, and report exactly what changed. Never silently alter curriculum wording, scientific meaning, diagrams, assessment demands or approved design tokens.
+
+
+## Current Studio house rules are authoritative
+
+Before reviewing an opening, assessment, figure, table, Watch it panel, template or project-space decision, consume the sibling Studio references `../curriculumpress-studio/references/24-coursebook-house-rules.md` and `../curriculumpress-studio/references/25-project-space-and-file-governance.md`, plus the current Studio theme tokens/templates. Do not duplicate those reusable rules in Reviewer. They are part of the review criteria.
+
+An opening is adaptive: a puzzle is not compulsory. A real-world scenario with tasks, Item-Writer-style scenario, video, demonstration, specimen, investigation, data/prediction or direct exposition may be appropriate if it serves the LO and 5E flow. Do not report absence of a literal puzzle as a defect.
+
+Mandatory figure checks include: never accept code-drawn living organisms/apparatus; the agent itself must not generate figure bases with its image-generation tool; inspect author-provided unlabelled base and any labelled reference separately; compare to figure brief, caption, labels and science; check baked-in titles/captions, leader-line geometry, small filled round dots, one inset maximum, alt text, colour conventions, rights and rendered size.
+
+Check Rule 24 Caladea 12 pt design, fixed topic banner, 189 × 248 mm page geometry/margins, semantic panels, Watch it treatment, A–E sequence, Item C four-column guide, whole-number scores, 147 mm table width, continuous topic numbering and upload round-trip. Keep Item C analytical scoring distinct from the AoI holistic RACE grid.

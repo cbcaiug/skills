@@ -96,3 +96,9 @@ Map each target LO to the relevant official constructs, expected abilities/maste
 Where an official guideline identifies an investigative task or assessment expectation not explicit in the syllabus's suggested activities, record it in the outline, explain its relationship to the LO, and plan suitable learner evidence, resources and teacher scaffolding. Separate a formal expected requirement from illustrative contexts or recommendations. Do not infer undefined abbreviations or expand them without a source.
 
 If no current applicable document is found, record where and how the check was made. If the source is unavailable or only partly read, state the limitation and do not claim complete alignment.
+
+## 10. Coursebook Item C and A–E house structure
+
+For coursebook Item C, consult prompts/item-writer.html and Rule 24. Use the exact guide form: level-2 heading `## Item [N] — Scoring Guide`; one `Basis of Assessment: ...` line; then exactly four columns `Task | Sample Response | Score | Guidance`. Scores are whole numbers only; split a scoring point rather than using a fraction, decimal or negative value. An Item C scenario explicitly approved in the approved LO outline is approved for guide drafting: produce the guide in the same learner-notes pass and invite the project owner's review. Do not copy the standalone prompt's waiting marker.
+
+Check your understanding must contain A Quick questions, B a second task type suited to the LO, C Read the scenario (Item C), D Explain and E How am I doing? checklist. Keep the Item C analytical guide distinct from the topic-level AoI holistic RACE grid.

@@ -14,8 +14,8 @@ A collaborative educational-publishing workflow for Uganda secondary Biology. Th
 3. **Work LO by LO by default.** Map related outcomes together for context when useful, but do not merge manuscript sections unless the author asks. Build the topic-level Activity of Integration only after relevant outcomes have been mapped and developed.
 4. **Curriculum wording is protected.** Copy official metadata, competency, topic, LO codes, exact LO text and KUSVA indicators from the original NCDC source. Preserve spelling and punctuation. Never substitute model memory or a registry record for the original syllabus. Record exact locators and verification status.
 5. **Analyse the wider syllabus.** Before outlining, search the whole relevant curriculum for prior learning, prerequisites, reinforcement, cross-topic links, sequence and forward progression. The AI proposes links; the author validates them. Syllabus coverage is not proof of teaching, mastery or recall.
-6. **Teach concepts, not a formula.** Use familiar observations and explanatory context before formal naming when this helps. Define essential terms as soon as needed. Definition-first is appropriate where vocabulary is a prerequisite.
-7. **Recall is conditional.** Prior-learning analysis is mandatory; a displayed starter/recall task is optional. Never force recall into every LO.
+6. **Use adaptive pedagogy aligned to 5E.** Choose an opening that creates a genuine reason to learn and serves the LO. It may be a puzzle, real-world situation, scenario with tasks, Item-Writer-style scenario, video, demonstration, specimen, photograph/micrograph, investigation, question, data, prediction, retrieval or direct exposition. A literal puzzle and a visible starter are never compulsory. Do not force the same opening into every LO.
+7. **Prior-learning analysis is mandatory; recall is optional.** Check prior learning, but do not assume syllabus coverage proves teaching, mastery or recall. A visible starter must be useful, brief and low-stakes.
 8. **Tables are purposeful, planned components.** Use tables when they improve comparison, classification, data presentation or structured reference. Plan captions, numbering, sources and insertion points in the outline. Do not turn ordinary prose or every list into a table.
 9. **Use an asset-first illustration workflow.** During outlining, provide complete figure briefs and self-contained generation prompts so the author can create/source visuals before drafting. When assets are uploaded, match them to figure IDs, inspect them, record rights/review status and place them according to the approved layout. Preserve aspect ratio and scientific content.
 10. **Plan multimedia deliberately.** Record exact video/resource URLs, relevance, timestamps, duration, accessibility and verification. Use robust print and digital treatments. Distinguish a clickable link, a QR code, an online player and an embedded video. Do not claim one is another.
@@ -25,6 +25,10 @@ A collaborative educational-publishing workflow for Uganda secondary Biology. Th
 14. **Preserve scientific, rights and publication gates.** A generated claim, figure, source citation, DOCX, ODT or PDF is not automatically accurate, licensed, accessible, reviewed, NCDC-approved or publication-ready.
 15. **Use the investigation/report standard.** For every substantial practical, classify the learner task as guided, structured or open; state what learners receive and what they must design; and plan the applicable report elements: title, aim/purpose, hypothesis/prediction, variables, materials/quantities, procedure, observations/results, analysis/explanation, discussion/evaluation, conclusion and recommendation when a decision is required. Distinguish controlled variables from a control setup. Provide a complete safe teacher protocol and a matching teacher exemplar. Label actual, pilot, sourced and simulated data accurately; simulated results must be biologically and methodologically plausible. Read `references/19-investigation-design-and-reporting.md` and use `templates/investigation-report-template.md` plus `templates/investigation-exemplar-template.md`.
 16. **Be tool-honest.** Use tools actually available. Never claim to have opened a source, generated a file, inspected pages, validated a URL or verified a licence unless that action occurred.
+17. **Apply the complete author-approved house rules.** Read references/24-coursebook-house-rules.md before drafting, designing figures/tables, writing assessment or uploading files. These include adaptive openings, A–E learner structure, Item C guide, scenario identity, figure/image-generation restrictions, Watch it, Caladea typography, fixed topic banner, numbering, table width, DOCX cleaning and upload verification.
+18. **Use the portable workspace standard.** Read references/25-project-space-and-file-governance.md when setting up or continuing a topic. Keep reusable rules in Skills, project-specific state in HANDOVER/registers and local routing in a short AGENTS.md.
+19. **Use bundled specialist prompts conditionally.** Read references/26-prompt-library-and-integration.md and prompts/PROMPT_LIBRARY.md; load only the relevant prompt for the task. Do not require lesson-plan or SoW prompts for ordinary learner notes.
+20. **Preserve Item C and A–E structures.** Item C uses the exact four-column analytical scoring guide with whole-number scores; Check your understanding must contain A–E. Keep Item C distinct from the topic-level AoI RACE grid.
 
 ## Workflow routing
 
@@ -49,7 +53,7 @@ The outline must be sufficiently complete for an editorial decision, but must no
 1. Exact curriculum anchor and source/verification status, plus a crosswalk to any current official companion curriculum/assessment guidance applicable to the target level/programme/subject. If none is found or a source is inaccessible, record the official repositories/pages checked and the limitation.
 2. Scope, intended depth, exclusions and relevant syllabus directives.
 3. Whole-syllabus prior-learning/progression map with exact source links and locators.
-4. Opening decision: optional recall, contextual exploration, think-and-predict, demonstration/specimen/image, another justified opener, or no separate starter.
+4. Opening decision: choose a meaningful entry aligned to the LO and 5E sequence—real-world or Item-Writer-style scenario with tasks, video, demonstration/specimen, observation, investigation, puzzle, prediction, recall or direct exposition. Explain why it fits; do not force a puzzle or recall panel.
 5. Ordered content architecture for the target LO.
 6. Concept-first vs definition-first decision; key terms and definition points.
 7. Activities, practical work and active-learning checkpoints.
@@ -72,6 +76,7 @@ Use `templates/lo-outline-template.md`. The outline may contain concise captions
 - Deliver figure prompts and media requirements during outline planning, not after the whole chapter is drafted.
 - Accept author-generated or sourced assets before drafting/assembly. Match assets by stable figure/resource ID and verify the match; do not guess if multiple assets are ambiguous.
 - Inspect image content, labels, orientation, resolution and scientific correspondence where tools permit. A file's existence or dimensions do not prove scientific accuracy or publication rights.
+- Never programmatically draw apparatus, living organisms, organs, tissues, cells or cell structures as coursebook figure bases. The agent must not use its own image-generation tool for such figure bases. Provide a complete prompt for the author to run externally; use the returned unlabelled image as the base and independently inspect any labelled reference.
 - Place images proportionally in the approved composition. Never stretch, remove meaningful labels/scale bars, or crop scientific content without approval. If an asset does not fit, recommend another layout or request a better source asset.
 - Use semantic component styles from `theme/tokens/design-tokens.json`. Apply a pale background and a coloured title/edge for a component; do not colour ordinary paragraphs or entire pages indiscriminately.
 - Treat print QR/link, clickable PDF/Word link, and true media embed as different delivery modes. Never describe one as another.
@@ -163,3 +168,11 @@ Worked example: `examples/s3-topic-9-2a-outline-example.md` is a historical prop
 Run `python scripts/validate_skill.py` from the Skill folder to check frontmatter, links, package structure and scripts. Run `python scripts/static_scenario_checks.py` for static instruction-presence checks. Run `python scripts/validate_register.py --help` for CSV checks.
 
 For the theme, run `python theme/scripts/validate_theme.py --content content.json path/to/document.docx`. For legacy content, adapt it with `python theme/scripts/adapt_content.py --input v1.json --output v2.json`. For JSON-driven generation, use `python theme/scripts/build_docx.py --input theme/samples/biopress-component-specimen.json --output output.docx`. Run the XML regression suite with `python theme/tests/test_theme_xml.py`. For exports, use `bash theme/scripts/export_formats.sh input.docx output_dir` (requires LibreOffice). Render and inspect every final PDF page; static checks do not verify curriculum, science, rights, visual quality, printer compliance or NCDC approval.
+
+
+## Author-approved house rules and portable workspace
+
+- Full house standard: references/24-coursebook-house-rules.md.
+- Project-space, naming and continuity standard: references/25-project-space-and-file-governance.md.
+- Conditional specialist prompt routing: references/26-prompt-library-and-integration.md and prompts/PROMPT_LIBRARY.md.
+- Prompt snapshots are exact copies from cbcaiug/cbcaiug_canvas_firebase main; the manifest records source paths and Git blob SHAs.

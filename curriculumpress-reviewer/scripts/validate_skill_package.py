@@ -113,3 +113,17 @@ if errors:
         print("-", item)
     sys.exit(1)
 print("PASS: required files, Skill frontmatter, name and relative references")
+
+
+# Cross-skill dependencies: Reviewer consumes Studio rules rather than copying them.
+studio_root = ROOT.parent / "curriculumpress-studio"
+for rel in (
+    "SKILL.md",
+    "references/24-coursebook-house-rules.md",
+    "references/25-project-space-and-file-governance.md",
+    "references/26-prompt-library-and-integration.md",
+    "theme/tokens/design-tokens.json",
+):
+    if not (studio_root / rel).is_file():
+        errors.append(f"Missing sibling Studio dependency: {rel}")
+

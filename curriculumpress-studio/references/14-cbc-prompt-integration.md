@@ -47,3 +47,8 @@ Do not import:
 ## Design principle
 
 Keep useful instructional methods. Remove tool-specific restrictions that would obstruct an author-led publishing workflow. NCDC sources and the author's approved decisions remain controlling.
+
+
+## 6. Bundled specialist prompt snapshots
+
+Four exact source prompts are bundled in prompts/ and mapped in prompts/PROMPT_LIBRARY.md. The upstream source of truth is cbcaiug/cbcaiug_canvas_firebase/backend/GAS/. They are conditional references: load only the prompt matching the requested work. The correct cross-level Scheme of Work file is uace-sow-no-bv.html; do not use the obsolete sow-no-bv.html alias. UCE and UACE lesson plans use separate files. Do not import standalone scope-lock/refusal/portfolio/UI rules or [CBC_END]/:::WAITING_FOR_APPROVAL::: markers into coursebook documents.

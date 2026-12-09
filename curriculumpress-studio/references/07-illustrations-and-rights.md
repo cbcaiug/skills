@@ -65,3 +65,10 @@ If either is pending, exclude from the release build or use a cleared replacemen
 ## 8. Advance asset preparation
 
 Figure prompts should be supplied during the approved-outline planning stage so the author can generate or source visuals before final notes assembly. Use stable figure IDs in filenames and registers. Do not wait until document production to discover that important diagrams are missing. Follow `16-asset-first-illustration-production.md`.
+
+
+## 9. Author-generated image bases and code-drawing restriction
+
+The agent must not use its own image-generation tool for coursebook figure bases. Write a complete, self-contained prompt for the author to run externally; use the returned unlabelled version as the figure base. A labelled/reference version is only for interpretation and must itself be checked against the science.
+
+Never programmatically draw laboratory apparatus or living organisms, organs, tissues, cells or cell structures as a coursebook figure base (including matplotlib, PIL or SVG). Use a rights-cleared source image or an author-generated AI image as the base. Code may add labels, leader lines, filled circular markers, crop masks and callouts only. Abstract flowcharts, graphs and non-representational diagrams are permitted.

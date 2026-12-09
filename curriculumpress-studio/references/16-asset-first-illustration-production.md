@@ -78,3 +78,10 @@ If the requested layout cannot be produced with available tools, explain the lim
 ## 8. Release gate
 
 An image can be placed but remain pending review. Release requires: approved brief, correct asset match, scientific review, rights clearance, caption/alt text, adequate final-size resolution, accessible contrast and successful rendered-page inspection.
+
+
+## 9. Author-side AI image generation and code restrictions
+
+Do not call the agent runtime's own image-generation tool to create a coursebook base image of laboratory apparatus, organisms, organs, tissues, cells or cell structures. Instead provide a standalone science-accurate prompt for the author to run in their chosen image tool. The prompt must request an unlabelled image with no embedded text, arrows, numbers or annotations and high-contrast print-safe rendering. The unlabelled result is the only base asset; labelled/reference alternatives are interpretive aids only and must be scientifically inspected before use.
+
+Never substitute a programmatically drawn matplotlib/PIL/SVG depiction for real apparatus or a living thing. Programmatic overlays may add labels, leader lines, small filled round dots, crop masks and borders to an approved image base. Abstract/non-representational diagrams, graphs and flowcharts remain permitted. Ask about borderline cases rather than assuming.

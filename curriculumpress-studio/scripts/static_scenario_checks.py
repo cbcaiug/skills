@@ -1,7 +1,5 @@
 #!/usr/bin/env python3
-"""Static presence checks for CurriculumPress operating and theme instructions.
-Not a live LLM behaviour test or a visual QA test.
-"""
+"""Static presence checks for the consolidated CurriculumPress Studio rules."""
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -10,34 +8,29 @@ all_text = "\n".join(p.read_text(encoding="utf-8").lower() for p in files)
 all_text += "\n" + (ROOT / "SKILL.md").read_text(encoding="utf-8").lower()
 
 checks = {
-    "outline-only first response and approval": ["outline first, outline only", "wait for explicit approval"],
-    "lo-by-lo drafting default": ["work lo by lo by default", "do not merge manuscript sections"],
-    "prior-learning and progression intelligence": ["analyse the wider syllabus", "forward progression", "syllabus coverage is not proof"],
-    "optional recall, mandatory analysis": ["recall is conditional", "displayed starter/recall task is optional"],
-    "concept-first and definition-first flexibility": ["concepts, not a formula", "definition-first"],
-    "differentiation without fixed learner labels": ["support", "core", "extension", "permanent learner labels"],
-    "purposeful table planning": ["tables are purposeful", "table/data plan"],
-    "asset-first illustration workflow": ["asset-first illustration workflow", "self-contained generation prompts", "preserve aspect ratio"],
-    "multimedia validation and offline fallback": ["exact video/resource urls", "offline fallback", "do not claim one is another"],
-    "paragraph/page integrity": ["ordinary short paragraphs", "split long content at logical boundaries", "keep a figure and caption together"],
-    "learner/teacher separation": ["separate learner and teacher content", "teacher-only"],
-    "visual theme is mandatory": ["use the canonical biopress visual theme", "do not improvise a generic"],
-    "semantic palette exists": ["biology green", "learning teal", "application amber", "assessment blue", "safety red", "enrichment purple"],
-    "all key components styled": ["getting started", "practical investigation", "activity of integration", "teacher-only", "video resource"],
-    "multiple page composition modes": ["full-page", "half-page", "side-by-side", "inline", "multi-panel"],
-    "templates for Word and LibreOffice": ["dotx", "ott", "odt", "docx", "pdf"],
-    "production scripts referenced": ["build_docx.py", "export_formats.sh", "render_and_inspect.sh"],
+    "outline-first approval gate": ["outline first", "explicit approval"],
+    "adaptive 5E opening choices": ["item-writer-style scenario", "video", "specimen", "direct exposition", "never compulsory"],
+    "concept-first and definition-first flexibility": ["concept-first", "definition-first"],
+    "purposeful table and width rules": ["147 mm", "column widths"],
+    "asset-first prompts and rights": ["self-contained", "rights clearance"],
+    "no programmatic living organism/apparatus drawings": ["never programmatically draw", "living organisms", "apparatus"],
+    "author-side image generation": ["agent must not use its own image-generation tool", "author to run externally"],
+    "Watch it media": ["watch it", "clickable thumbnail", "qr"],
+    "Item C exact scoring guide": ["task | sample response | score | guidance", "whole-number scores"],
+    "A-E learner sequence": ["a quick questions", "c read the scenario", "e how am i doing"],
+    "complete house and workspace rules": ["references/24-coursebook-house-rules.md", "references/25-project-space-and-file-governance.md"],
+    "conditional specialist prompt library": ["prompts/prompt_library.md", "uace-sow-no-bv.html"],
+    "current Caladea theme": ["caladea", "147 mm"],
+    "shared renderer direction": ["house_style_builder.py", "json interface"],
 }
-
 failed = []
-for name, needles in checks.items():
+for label, needles in checks.items():
     missing = [needle for needle in needles if needle.lower() not in all_text]
     if missing:
-        failed.append((name, missing))
-        print(f"FAIL: {name}: missing cues {missing}")
+        failed.append((label, missing))
+        print(f"FAIL: {label}: {missing}")
     else:
-        print(f"PASS: {name}")
-
-print(f"\nStatic instruction checks: {len(checks) - len(failed)}/{len(checks)} passed.")
-print("These checks test presence of instructions and files, not runtime model behaviour or page-render quality.")
+        print(f"PASS: {label}")
+print(f"\nStatic instruction checks: {len(checks)-len(failed)}/{len(checks)} passed.")
+print("This is a presence check, not a live model behaviour or rendered-page test.")
 raise SystemExit(1 if failed else 0)

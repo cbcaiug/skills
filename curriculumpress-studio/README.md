@@ -1,36 +1,20 @@
-# CurriculumPress Studio Skill v3
+# CurriculumPress Studio Skill
 
-A reusable Agent Skill for collaborative Uganda NCDC-aligned secondary Biology textbook development.
+A reusable authoring and production Skill for Uganda NCDC-aligned secondary Biology coursebooks (S1–S6).
 
-## What's included
+## Included
+- Outline-first, author-approved LO-by-LO authoring workflow with adaptive 5E openings.
+- Curriculum/progression, pedagogy, activities, assessment, practical science, evidence, illustrations, rights, multimedia, pagination and publishing references.
+- Complete author-approved house rules and portable project-space/file-governance standards.
+- Four exact CBC AI Tool prompt copies with upstream paths/Git blob SHAs; conditional use only.
+- Caladea design tokens, shared rendering engine, templates, validators and regression tests.
+- Separate independent Reviewer Skill; it never edits manuscripts.
 
-- Canonical `SKILL.md` with outline-first, author-approved, LO-by-LO workflow.
-- 18 editorial/curriculum/assessment/illustration/multimedia references.
-- Reusable Markdown and CSV planning templates/registers.
-- `theme/`: complete Biology visual design system with semantic colour tokens, component catalogue, Word and LibreOffice templates, PDF design specimen, HTML/CSS theme, JSON-to-DOCX generator, export/render scripts and QA guidance.
-- Static validators and worked outline example.
+## Installation
+Keep the Skill as one folder named curriculumpress-studio with SKILL.md at the root. theme/, prompts/, references/, templates/, scripts/ and tests/ remain inside it.
 
-## Install globally for Codex/OpenCode-compatible agents
+## Typography and page profile
+Caladea 12 pt is the canonical body and figure-label face. Page geometry, banner, panels, tables, footer and figure rules are in Rule 24 and theme/tokens/design-tokens.json. Check Caladea in the active runtime; disclose an approved serif fallback rather than silently substituting a sans-serif. Do not bundle font binaries.
 
-The global location used by the author is:
-
-`~/.agents/skills/curriculumpress-studio/`
-
-The Skill must remain one folder. `SKILL.md` belongs at the Skill root; `theme/` is a subfolder inside that same directory. Do not install the theme as a separate Skill.
-
-For the simplest update, back up/rename the previous `curriculumpress-studio` folder and extract the complete v3 ZIP into `~/.agents/skills/`. See `INSTALL_GUIDE.md`.
-
-## KDE Neon document production
-
-- LibreOffice template: `theme/templates/libreoffice/BioPress_Authoring_Master.ott`
-- Editable ODT: `theme/templates/libreoffice/BioPress_Authoring_Master.odt`
-- Word template: `theme/templates/word/BioPress_Authoring_Master.dotx`
-- Editable DOCX: `theme/templates/word/BioPress_Authoring_Master.docx`
-- A4 working variants are provided alongside the provisional trim variants.
-- Visual reference: `theme/templates/pdf/BioPress_Design_Specimen.pdf`
-
-The 189 x 248 mm page profile is provisional until current NCDC and printer requirements are confirmed. Use the A4 working profile where trim size has not been confirmed.
-
-## Important
-
-The example content and design specimen demonstrate layout components. They are not approved NCDC learner content. The generator is a practical starter engine, not a full desktop-publishing application. Every final manuscript still requires subject, rights, editorial, rendering and publication checks.
+## Quick/AWS package size
+Keep reusable rules, prompt sources, templates, builder and tests. A slim upload ZIP may omit generated sample renders/outputs, caches and bytecode only. Never remove Rule 24, source prompts, authoring templates or validators.
