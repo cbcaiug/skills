@@ -85,3 +85,14 @@ Use current NCDC/UNEB documents appropriate to the class, term and assessment co
 Do not invent official UNEB mark allocations or call a local CurriculumPress rubric an official UNEB scoring guide. Use task-specific criteria and marks only when supported by the supplied assessment instrument or clearly label them as author-designed.
 
 A recommendation is expected when the investigation is framed as solving a problem, choosing an option or advising a stakeholder. It should be traceable to the conclusion and results, not appended as a generic final sentence. For a simple descriptive practical with no decision/action, a formal recommendation may be unnecessary.
+
+
+## 9. Current official assessment-guidance alignment
+
+Before finalising an LO outline or its assessment plan, check the current official subject-specific assessment guidance and any applicable overarching assessment framework for the same education level/programme. Also check for formal circulars, revised checklists or clarifications that change the assessment context. Verify the issuing authority, official location, version/date, applicability and whether an earlier instrument has been superseded.
+
+Map each target LO to the relevant official constructs, expected abilities/mastery indicators, stated complexity, practical/investigative expectations, assessment modes and learner evidence. Preserve the official terminology and exact locators. The syllabus remains the authority for exact LO wording and content scope; assessment guidance clarifies what learners may be expected to demonstrate and how mastery is evidenced. Do not silently rewrite the LO or extend core content because an assessment example mentions a related concept.
+
+Where an official guideline identifies an investigative task or assessment expectation not explicit in the syllabus's suggested activities, record it in the outline, explain its relationship to the LO, and plan suitable learner evidence, resources and teacher scaffolding. Separate a formal expected requirement from illustrative contexts or recommendations. Do not infer undefined abbreviations or expand them without a source.
+
+If no current applicable document is found, record where and how the check was made. If the source is unavailable or only partly read, state the limitation and do not claim complete alignment.

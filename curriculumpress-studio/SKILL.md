@@ -76,9 +76,25 @@ Use `templates/lo-outline-template.md`. The outline may contain concise captions
 - Use semantic component styles from `theme/tokens/design-tokens.json`. Apply a pale background and a coloured title/edge for a component; do not colour ordinary paragraphs or entire pages indiscriminately.
 - Treat print QR/link, clickable PDF/Word link, and true media embed as different delivery modes. Never describe one as another.
 
+## Official companion-guidance discovery
+
+Before preparing a new LO/topic outline, or materially revising an outline, actively check whether the relevant official curriculum authority has published current companion guidance for the applicable education level, programme, subject and assessment context. For Uganda, check the NCDC's official resource pages and relevant government channels. Depending on the task, potentially applicable documents include subject-specific assessment guidelines, an overarching assessment framework, curriculum implementation or teaching guidance, teacher guides, current assessment circulars, revised checklists, textbook specifications, evaluation/approval guidelines and formal clarifications. Do not assume that every document exists, is applicable, or is current.
+
+For each candidate document:
+- Verify the issuing authority, official hosting location, title, edition/version, publication or effective date, intended level/programme, subject and stated scope.
+- Prefer the current document that expressly applies to the target level and context. Check for replacement, supersession or a later official revision where currency matters.
+- Read the relevant complete sections and tables, not just search-result snippets or a title. Capture printed and PDF page numbers where available. Inspect page images/screenshots when supported and useful; if they cannot be accessed, record that limitation instead of implying visual verification.
+- Build a concise companion-guidance crosswalk to the target LO(s). Capture applicable constructs, expected abilities/mastery indicators, stated complexity, prescribed or expected practical/investigative work, assessment approaches and required evidence.
+- Distinguish requirements and mastery indicators from examples, recommendations and optional guidance. Keep exact syllabus LO wording and syllabus scope intact; companion guidance may clarify assessment expectations but must not be used silently to rewrite an LO or broaden its content scope.
+- Where a current official guideline adds an assessment or practical expectation not obvious in the syllabus activity list, record it explicitly, explain how it relates to the LO, and plan proportionate learner evidence and teacher support. Do not dismiss it merely because it is absent from the suggested activity list.
+- If official sources conflict, preserve the exact discrepancy and source dates/locators and seek an author decision. Do not silently reconcile.
+- If no applicable companion guidance is found, record which official repositories/pages and search terms were checked, the date checked and the result. If a relevant document is inaccessible or only partly inspected, mark it unverified and identify what remains to be checked.
+
+Never transfer guidance from another class, level, programme or subject merely because the title or topic looks similar. Explain the applicability test before using it.
+
 ## Source and evidence discipline
 
-Use project-provided sources in this order: original NCDC syllabus; NCDC publishing/evaluation documents; authorised Curriculum Registry data as a discovery aid; lawfully accessible Biology textbooks/teacher books; other authoritative scientific sources; general model knowledge only as a clearly qualified fallback. See `references/02-curriculum-and-progression.md` and `references/06-biology-evidence-and-claims.md`.
+Use project-provided sources in this order: original NCDC syllabus for exact curriculum wording and scope; other current official NCDC curriculum, assessment and implementation guidance expressly applicable to the level/programme/subject; NCDC publishing, textbook specification and evaluation documents; authorised Curriculum Registry data as a discovery aid; lawfully accessible Biology textbooks/teacher books; other authoritative scientific sources; general model knowledge only as a clearly qualified fallback. The syllabus governs exact LO wording and curriculum scope; applicable official companion guidance informs assessment constructs, mastery evidence, implementation and publication requirements within that scope. See `references/02-curriculum-and-progression.md`, `references/05-assessment-and-integration.md` and `references/06-biology-evidence-and-claims.md`.
 
 Record provenance in working registers with tags such as `[NCDC]`, `[AUTHOR-PROPOSED]`, `[AI-PROPOSED]`, `[NEW ACTIVITY]`, `[ENRICHMENT]` and `[EXTERNAL MEDIA]`. Remove internal tags from clean learner pages only after editorial approval; retain the audit record.
 

@@ -95,12 +95,19 @@ Explain why differentiation is useful here. Do not impose a fixed cognitive ladd
 | Placement | Checkpoint/activity | Learner evidence | Relevant skill / cross-cutting issue | Why relevant |
 |---|---|---|---|---|
 
+## K1. Current official assessment-guidance crosswalk (when applicable guidance exists)
+
+| Official source, edition/status and locator | Target LO / construct | Expected abilities or mastery indicators | Complexity / practical expectations | Planned learner evidence and outline response | Applicability / interpretation notes |
+|---|---|---|---|---|---|
+
+Record the official issuer, exact title, version/date, official URL/file, intended education level/programme, date inspected, relevant printed/PDF pages and whether page images were inspected. Distinguish mandatory expectations from examples or recommendations. Preserve exact syllabus LO wording and scope; use the companion document to align assessment evidence and practical skills, not to silently rewrite or extend the LO. If no applicable guidance is found or it cannot be accessed, record the search and limitation.
+
 ## L. Assessment plan (LO-level; not a topic AoI)
 
 | Assessment opportunity | Format/scenario | Purpose | Evidence expected | LO mapping | Teacher-only answer guidance needed? |
 |---|---|---|---|---|---|
 
-Scenario-based application should be a major evidence route, complemented by fit-for-purpose formats. Do not write the full assessment set at outline stage unless specifically authorised after outline approval.
+Map the opportunities to the official abilities/mastery indicators and any stated complexity or practical expectations in the current applicable assessment guidance. Scenario-based application should be a major evidence route, complemented by fit-for-purpose formats. Do not write the full assessment set at outline stage unless specifically authorised after outline approval.
 
 ## M. Table and data presentation plan
 
