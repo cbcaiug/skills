@@ -11,6 +11,10 @@ entries = re.findall(
     manifest,
     re.MULTILINE,
 )
+    r"^\|\s*`?([a-z0-9_-]+\.html)`?\s*\|\s*`?([^|]+?)`?\s*\|\s*`?([0-9a-f]{40})`?\s*\|",
+    manifest,
+    re.MULTILINE,
+)
 errors = []
 if len(entries) != 4:
     errors.append(f"Expected four prompt entries; found {len(entries)}")

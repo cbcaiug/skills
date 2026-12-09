@@ -51,6 +51,17 @@ jobs:
       - name: Install compact canonical theme and generate templates
         run: python3 curriculumpress-studio/scripts/install_theme_bundle.py
 
+      - name: Confirm 3 pt semantic panel border enforcement
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          validator = Path("curriculumpress-studio/theme/scripts/validate_theme.py").read_text(encoding="utf-8")
+          tests = Path("curriculumpress-studio/theme/tests/test_theme_xml.py").read_text(encoding="utf-8")
+          assert "BORDER_ACCENT_MIN = 24" in validator, "Theme validator must enforce a 3 pt (24/8 pt) accent border"
+          assert ">= 24" in tests, "XML regression test must enforce the 3 pt (24/8 pt) accent border"
+          print("PASS: 3 pt panel border is enforced in the validator and XML regression suite.")
+          PY
+
       - name: Validate Studio Skill and prompt snapshots
         run: |
           python3 curriculumpress-studio/scripts/validate_skill.py
