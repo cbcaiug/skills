@@ -46,7 +46,7 @@ A collaborative educational-publishing workflow for Uganda secondary Biology. Th
 
 The outline must be sufficiently complete for an editorial decision, but must not become finished teaching notes. Include applicable items only and explain significant omissions rather than forcing every component:
 
-1. Exact curriculum anchor and source/verification status.
+1. Exact curriculum anchor and source/verification status, plus a crosswalk to any current official companion curriculum/assessment guidance applicable to the target level/programme/subject. If none is found or a source is inaccessible, record the official repositories/pages checked and the limitation.
 2. Scope, intended depth, exclusions and relevant syllabus directives.
 3. Whole-syllabus prior-learning/progression map with exact source links and locators.
 4. Opening decision: optional recall, contextual exploration, think-and-predict, demonstration/specimen/image, another justified opener, or no separate starter.
