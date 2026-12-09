@@ -107,14 +107,6 @@ if "extract_url_inventory.py" not in skill:
 if "URL occurrences discovered" not in skill:
     errors.append("SKILL.md output instructions do not require URL discovery/verification coverage")
 
-if errors:
-    print("FAIL")
-    for item in errors:
-        print("-", item)
-    sys.exit(1)
-print("PASS: required files, Skill frontmatter, name and relative references")
-
-
 # Cross-skill dependencies: Reviewer consumes Studio rules rather than copying them.
 studio_root = ROOT.parent / "curriculumpress-studio"
 for rel in (
@@ -123,7 +115,15 @@ for rel in (
     "references/25-project-space-and-file-governance.md",
     "references/26-prompt-library-and-integration.md",
     "theme/tokens/design-tokens.json",
+    "theme/references/19-visual-design-system.md",
+    "theme/references/20-component-style-catalogue.md",
 ):
     if not (studio_root / rel).is_file():
         errors.append(f"Missing sibling Studio dependency: {rel}")
 
+if errors:
+    print("FAIL")
+    for item in errors:
+        print("-", item)
+    sys.exit(1)
+print("PASS: required Reviewer files, frontmatter, relative references and sibling Studio dependencies")

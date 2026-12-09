@@ -1,75 +1,42 @@
-# CurriculumPress Biology Theme v1.0
+# CurriculumPress Biology Theme v2.2
 
-This is the visual-design and document-production subsystem for the `curriculumpress-studio` Skill. It is a folder inside the Skill, not a second Skill.
+The theme is a subfolder of curriculumpress-studio, not a separate Skill. It implements the author-approved Rule 24 Caladea/green-orange Biology coursebook design.
+
+## Canonical design
+- Caladea 12 pt body and figure labels; an approved serif fallback only when Caladea is unavailable, with the substitution recorded.
+- 189 × 248 mm coursebook profile, Rule 24 margins, fixed topic banner and italic LO subtitle, orange bottom rule.
+- H1 16 pt, H2/panel title 13 pt; semantic whole-body panels with 3 pt left accent; white reading surface for ordinary prose.
+- Green/white table headers, alternating rows, explicit fixed column widths, 146.8 mm preferred builder width and 147 mm absolute maximum.
+- Figure alt text, unlabelled image-base workflow, no code-drawn living organisms/apparatus, no distortion, caption integrity, clickable Watch it thumbnail/QR/link.
+
+Canonical values live in tokens/design-tokens.json. Complete editorial rules live in ../references/24-coursebook-house-rules.md.
 
 ## Contents
-- `tokens/design-tokens.json`: canonical colours, typography, page profiles and semantic components.
-- `references/`: design system, component catalogue, template formats, page layout and automation procedures.
-- `templates/word/`: Word-compatible `.docx` and `.dotx` authoring templates in provisional-trim and A4-working variants.
-- `templates/libreoffice/`: native `.odt` and `.ott` templates in provisional-trim and A4-working variants.
-- `templates/pdf/`: editable DOCX and fixed PDF design specimen.
-- `templates/html/`: HTML/CSS theme for a future digital edition.
-- `scripts/`: JSON-to-DOCX builder, legacy content adapter, export, render, validation and QR-code utilities.
-- `samples/`: structured JSON examples, including the full component specimen.
-- `tests/`: DOCX XML regression tests (panel shading, left borders, detachment, pagination, image ratios).
-- `requirements.txt`: required Python dependencies (`python-docx`, `Pillow`).
-- `requirements-optional.txt`: optional QR-code dependency.
+- tokens/: palette, typography, page profiles, semantic components and table constraints.
+- references/19–23: visual design, component catalogue, formats, page composition and renderer/automation.
+- templates/word/: learner and teacher DOCX/DOTX authoring masters.
+- templates/libreoffice/: learner and teacher ODT/OTT authoring masters.
+- templates/pdf/: editable DOCX and fixed PDF component specimen.
+- templates/html/: sample digital page and CSS theme; print parity is not implied without testing.
+- scripts/house_style_builder.py: the single canonical Book renderer.
+- scripts/build_docx.py: structured JSON adapter over the same renderer; no separate palette or page engine.
+- scripts/create_templates.py: reproducible learner/teacher master and format generation.
+- scripts/validate_theme.py and tests/: XML/design validation and regression tests.
+- samples/: structured specimen JSON and synthetic test assets.
 
-## Recommended use on KDE Neon
-Use the LibreOffice `.ott` template for manual authoring or the `.odt` master for native editing. For automated generation, use the JSON-to-DOCX builder, then convert to ODT/PDF with LibreOffice. Python 3, `python-docx`, `Pillow` and LibreOffice are required for the automated document-production route.
+## Build and validate
+From the Skill root, run:
+    python3 theme/scripts/build_docx.py --input theme/samples/biopress-component-specimen.json --output /tmp/biopress-specimen.docx
+    python3 theme/scripts/validate_theme.py --content theme/samples/biopress-component-specimen.json /tmp/biopress-specimen.docx
+    python3 theme/tests/test_theme_xml.py
 
-Example (single authoritative pipeline):
-```bash
-python3 scripts/adapt_content.py --input content-v1.json --output content-v2.json --images-dir images
-python3 scripts/build_docx.py --input content-v2.json --output /tmp/biopress-sample.docx
-python3 scripts/validate_theme.py --content content-v2.json /tmp/biopress-sample.docx
-python3 tests/test_theme_xml.py
-bash scripts/export_formats.sh /tmp/biopress-sample.docx /tmp/biopress-exports
-```
+To regenerate templates and design specimen:
+    python3 theme/scripts/create_templates.py
 
-The sample JSON is illustrative. Replace it with approved content; never treat its example wording or values as verified curriculum content.
+This creates DOCX/DOTX, available ODT/OTT and a fixed PDF design specimen from the canonical renderer. Caladea must be installed in the active runtime; do not bundle font binaries.
 
-## Nested semantic panels
+## A4 proof profile
+A4 is an optional JSON-generated proof profile only. No separate A4 authoring master is shipped. It must not replace the Rule 24 189 × 248 mm book master. Both profiles retain the 146.8 mm text column and 147 mm absolute table-width maximum.
 
-A `panel` block (legacy alias `callout`) receives the full component treatment: tinted body, 2.5 pt left accent border, coloured title and internal padding. The body supports nested `blocks`:
-
-```json
-{
-  "type": "panel",
-  "kind": "getting_started",
-  "title": "GETTING STARTED",
-  "keep_together": true,
-  "blocks": [
-    {"type": "paragraph", "text": "You have already studied specialised cells."},
-    {"type": "list", "items": ["Identify two specialised cells.", "State one adaptation of each."]},
-    {"type": "table", "caption": "Table 1. Comparison", "headers": ["Cell", "Adaptation"], "rows": [["Root hair", "Long projection"]]},
-    {"type": "figure", "image_path": "images/F-01.jpeg", "caption": "Figure 1. Example."}
-  ]
-}
-```
-
-Supported nested types: `paragraph`, `heading`, `list`, `table`, `figure`, `link`. The whole body is rendered inside the shaded cell. A white reading surface is used for `core_explanation`, `think_predict`, `stop_think` and `individual_activity`.
-
-## Validation
-
-`validate_theme.py` inspects DOCX XML and cross-checks it against the structured content. It fails if a full-panel component has only a coloured heading, if the left border is below 2 pt, if shading is missing, if panel body text is detached, if table headers/rows or figure captions are unstyled, if images are distorted/missing, or if pagination protection is absent. `tests/test_theme_xml.py` additionally proves that a deliberately detached panel is rejected.
-
-A plain white page with coloured headings is a **FAILED** theme application. Do not generate the PDF with ReportLab, Markdown converters or another improvised renderer; export the DOCX master with LibreOffice and inspect every rendered page.
-
-## Optional QR code support
-Install `python3 -m pip install -r requirements-optional.txt`, then use `scripts/generate_qr.py` only for verified HTTPS resource URLs. QR codes do not replace readable URLs or offline alternatives.
-
-## Important print note
-The 189 x 248 mm page profile is provisional. Confirm the currently applicable NCDC specification and printer requirements before final production. The A4 profile is for working proofs. Do not assume PDF export alone proves print readiness.
-
-## Installation options
-
-### Recommended: complete Skill replacement
-
-Install the complete `CurriculumPress_Studio_Skill_v3.zip` so `SKILL.md`, the editorial references and this entire `theme/` directory are version-aligned. Extract the `curriculumpress-studio/` folder into `~/.agents/skills/` after backing up the existing folder.
-
-### Theme-only update to an existing Skill folder
-
-The standalone theme ZIP has a top-level `theme/` folder. Extract it **into the existing Skill root** (for example `~/.agents/skills/curriculumpress-studio/`). The final path must be `~/.agents/skills/curriculumpress-studio/theme/`. Do not extract it into a sibling directory and do not install it as a separate Skill.
-
-After adding the theme-only folder, replace the existing root `SKILL.md` with the supplied v3 `SKILL.md` and replace `references/10-document-production-and-qa.md` with the v3 copy. The root Skill instructions explicitly direct agents to load theme references, tokens, templates and scripts. The complete Skill ZIP is safer because it keeps every file version-aligned.
+## Quick/AWS slim distribution
+Keep reusable rules, prompts, tokens, semantic components, authoring templates, builders, tests and validators. After the source bundle has been installed and generated masters have been verified, exclude only reproducible generated output/caches and (if needed) the bootstrap installer/base64 bundle. See ../INSTALL_GUIDE.md and ../PACKAGE_MANIFEST.md.
