@@ -21,7 +21,13 @@ required = [
     "references/11-efficient-review-and-token-budget.md",
     "references/12-numbering-and-illustration-to-text-consistency.md",
     "references/13-url-and-online-resource-verification.md",
+    "references/14-investigation-report-and-results-review.md",
     "templates/master-review-checklist.md",
+    "templates/review-intake-template.md",
+    "templates/human-review-handoff.md",
+    "templates/review-cycle.md",
+    "templates/visual-review-checklist.md",
+    "templates/cross-document-consistency.csv",
     "templates/finding-template.md",
     "templates/review-report-template.md",
     "templates/findings-register.csv",
@@ -114,12 +120,26 @@ for rel in (
     "references/24-coursebook-house-rules.md",
     "references/25-project-space-and-file-governance.md",
     "references/26-prompt-library-and-integration.md",
+    "prompts/PROMPT_LIBRARY.md",
+    "prompts/item-writer.html",
+    "prompts/lesson-plans-no-bv.html",
+    "prompts/uace_lessonplans_ncdc.html",
+    "prompts/uace-sow-no-bv.html",
     "theme/tokens/design-tokens.json",
     "theme/references/19-visual-design-system.md",
     "theme/references/20-component-style-catalogue.md",
 ):
     if not (studio_root / rel).is_file():
         errors.append(f"Missing sibling Studio dependency: {rel}")
+
+if "14-investigation-report-and-results-review.md" not in skill:
+    errors.append("SKILL.md does not route practical-result review to reference 14")
+if "Shared Studio standards (authoritative source)" not in skill:
+    errors.append("SKILL.md does not identify the sibling Studio rules as authoritative")
+if "Caladea 12 pt" in skill or "189 × 248 mm" in skill or "146.8 mm" in skill:
+    errors.append("SKILL.md duplicates theme tokens/house-style values; route to current Studio theme instead")
+if "Do not report absence of a literal puzzle as a defect" not in skill:
+    errors.append("SKILL.md does not recognise adaptive openings")
 
 if errors:
     print("FAIL")
