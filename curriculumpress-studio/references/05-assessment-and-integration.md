@@ -82,7 +82,7 @@ For a practical investigation, assess the quality of the evidence and reasoning 
 
 Use current NCDC/UNEB documents appropriate to the class, term and assessment context. UNEB's S3 Term 3 Biology observation checklist provides indicators for aim, independent/dependent/controlled variables, hypothesis, coherent procedure, diagram where applicable, carrying out the method, observation, data recording, analysis and conclusion. Its use here is an illustrative lower-secondary assessment reference; it is not automatically the current checklist for every term. UNEB's 24 February 2026 circular states that revised S3/S4 Subject Observation Checklists are available through eRegistration. Do not assume older checklist versions remain current.
 
-Do not invent official UNEB mark allocations or call a local CurriculumPress rubric an official UNEB scoring guide. Use task-specific criteria and marks only when supported by the supplied assessment instrument or clearly label them as author-designed.
+Do not invent official UNEB score allocations or call a local CurriculumPress rubric an official UNEB scoring guide. In coursebook learner and teacher materials, use “scores”, never “marks”, even when describing a locally designed scoring guide. When analysing an official external assessment source, preserve its original terminology in the internal evidence record, but do not copy “marks” wording into the coursebook.
 
 A recommendation is expected when the investigation is framed as solving a problem, choosing an option or advising a stakeholder. It should be traceable to the conclusion and results, not appended as a generic final sentence. For a simple descriptive practical with no decision/action, a formal recommendation may be unnecessary.
 
