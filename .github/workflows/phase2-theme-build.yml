@@ -1,0 +1,116 @@
+name: Phase 2 theme build and regression gate
+
+on:
+  push:
+    branches:
+      - feat/curriculumpress-skill-consolidation
+    paths:
+      - "tools/phase2_payload/**"
+      - ".github/workflows/phase2-theme-build.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out consolidation branch
+        uses: actions/checkout@v4
+        with:
+          ref: feat/curriculumpress-skill-consolidation
+          fetch-depth: 0
+      - name: Install LibreOffice and Caladea
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libreoffice-writer fonts-crosextra-caladea poppler-utils zip
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r curriculumpress-studio/theme/requirements.txt
+      - name: Verify and unpack the prepared source payload
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat tools/phase2_payload/*.b64 | base64 --decode > /tmp/phase2-theme-payload.tar.xz
+          echo "912befbc59a78e65fc6924145861ebd9bbe05866ca43bf51a4c9b296f816bd54  /tmp/phase2-theme-payload.tar.xz" | sha256sum --check
+          xz --test /tmp/phase2-theme-payload.tar.xz
+          tar -xJf /tmp/phase2-theme-payload.tar.xz
+          rm -rf tools/phase2_payload
+          rm -f .github/workflows/phase2-theme-build.yml
+      - name: Confirm Caladea availability
+        run: |
+          fc-match Caladea | tee /tmp/caladea-font-check.txt
+          grep -qi "Caladea" /tmp/caladea-font-check.txt
+      - name: Regenerate Word, LibreOffice and PDF templates
+        run: |
+          python3 curriculumpress-studio/theme/scripts/create_templates.py
+      - name: Run Studio package and instruction checks
+        run: |
+          python3 curriculumpress-studio/scripts/validate_skill.py
+          python3 curriculumpress-studio/scripts/static_scenario_checks.py
+          python3 curriculumpress-studio/scripts/validate_prompt_library.py
+      - name: Run theme XML and document validation
+        run: |
+          python3 curriculumpress-studio/theme/tests/test_theme_xml.py
+          python3 curriculumpress-studio/theme/scripts/validate_theme.py \
+            curriculumpress-studio/theme/templates/word/BioPress_Authoring_Master.docx \
+            curriculumpress-studio/theme/templates/word/BioPress_Teacher_Resource_Master.docx \
+            curriculumpress-studio/theme/templates/pdf/BioPress_Design_Specimen.docx
+      - name: Run Reviewer package checks
+        run: |
+          python3 curriculumpress-reviewer/scripts/validate_skill_package.py
+      - name: Syntax, format and archive integrity checks
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m py_compile curriculumpress-studio/scripts/*.py curriculumpress-studio/theme/scripts/*.py curriculumpress-reviewer/scripts/*.py
+          python3 - <<'PY'
+          from pathlib import Path
+          import zipfile
+          root = Path("curriculumpress-studio/theme/templates")
+          required = [
+              "word/BioPress_Authoring_Master.docx",
+              "word/BioPress_Authoring_Master.dotx",
+              "word/BioPress_Teacher_Resource_Master.docx",
+              "word/BioPress_Teacher_Resource_Master.dotx",
+              "libreoffice/BioPress_Authoring_Master.odt",
+              "libreoffice/BioPress_Authoring_Master.ott",
+              "libreoffice/BioPress_Teacher_Resource_Master.odt",
+              "libreoffice/BioPress_Teacher_Resource_Master.ott",
+              "pdf/BioPress_Design_Specimen.docx",
+              "pdf/BioPress_Design_Specimen.pdf",
+          ]
+          for rel in required:
+              path = root / rel
+              assert path.is_file() and path.stat().st_size > 1000, f"Missing or empty: {path}"
+              with zipfile.ZipFile(path) as archive:
+                  assert archive.testzip() is None, f"Corrupt archive: {path}"
+              print("PASS", path)
+          for directory in ("word", "libreoffice"):
+              assert not list((root / directory).glob("*_A4.*")), f"Unapproved A4 master shipped in {directory}"
+          PY
+      - name: Remove only reproducible outputs and caches
+        run: |
+          find . -type d -name __pycache__ -prune -exec rm -rf {} +
+          find . -type f \( -name "*.pyc" -o -name "*.pyo" \) -delete
+          rm -rf curriculumpress-studio/theme/samples/output
+      - name: Create Quick/AWS package size report
+        run: |
+          rm -f /tmp/curriculumpress-studio.zip /tmp/curriculumpress-reviewer.zip
+          (cd curriculumpress-studio && zip -qr /tmp/curriculumpress-studio.zip .)
+          (cd curriculumpress-reviewer && zip -qr /tmp/curriculumpress-reviewer.zip .)
+          STUDIO_BYTES=$(stat -c %s /tmp/curriculumpress-studio.zip)
+          REVIEWER_BYTES=$(stat -c %s /tmp/curriculumpress-reviewer.zip)
+          TOTAL_BYTES=$((STUDIO_BYTES + REVIEWER_BYTES))
+          printf '# Quick/AWS package size report\n\nGenerated by the Phase 2 build workflow.\n\n- Studio standalone ZIP: %s bytes\n- Reviewer standalone ZIP: %s bytes\n- Combined standalone ZIP payload: %s bytes\n\nIncluded: reusable instructions, rules, references, templates, prompts, tokens, builders, validators and tests.\nExcluded: generated sample renders/output, Python bytecode and caches.\nNo house-rule references, specialist prompts, editable authoring templates or regression tools were excluded.\n' "$STUDIO_BYTES" "$REVIEWER_BYTES" "$TOTAL_BYTES" > curriculumpress-studio/tests/QUICK_AWS_PACKAGE_SIZE_REPORT.md
+      - name: Commit Phase 2 theme and template changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "Phase 2: align Caladea theme, templates and shared renderer"
+          git push origin HEAD:feat/curriculumpress-skill-consolidation
