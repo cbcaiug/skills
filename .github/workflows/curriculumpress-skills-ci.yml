@@ -68,6 +68,9 @@ jobs:
           python3 curriculumpress-studio/scripts/validate_prompt_library.py
           python3 curriculumpress-studio/scripts/static_scenario_checks.py
 
+      - name: Test figure effective-PPI calculator
+        run: python3 -m unittest discover -s curriculumpress-studio/tests -p 'test_figure_resolution.py' -v
+
       - name: Validate theme and generated authoring masters
         run: |
           python3 curriculumpress-studio/theme/scripts/validate_theme.py \

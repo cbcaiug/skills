@@ -60,7 +60,7 @@ Read `templates/master-review-checklist.md` and use it as a coverage guide, not 
 4. Exposition, pedagogy and learner level.
 5. Activities, practicals and classroom feasibility. For every substantial investigation, read `references/14-investigation-report-and-results-review.md` and check the report stages, guided/structured/open scaffolding, teacher protocol and exemplar data.
 6. Assessment, answers and score guides.
-7. Figures, tables, multimedia and rights. For any in-scope URLs, follow `references/13-url-and-online-resource-verification.md` and use `templates/url-resource-audit-register.csv`.
+7. Figures, tables, multimedia and rights. Read `references/07-figures-tables-media-and-rights-review.md` and `references/15-figure-legibility-and-output-qa.md`; independently assess every in-scope figure and record it in `templates/figure-to-text-audit-register.csv`. For URLs follow `references/13-url-and-online-resource-verification.md` and use `templates/url-resource-audit-register.csv`.
 8. Numbering, cross-reference and illustration-to-text consistency. Read `references/12-numbering-and-illustration-to-text-consistency.md`; use the relevant numbering and figure-audit registers.
 9. Cross-document consistency and teacher-resource alignment.
 10. Language, accessibility and editorial quality.
@@ -130,7 +130,7 @@ Unless the user requests another format, provide:
 3. Priority findings table.
 4. Detailed findings with evidence and recommended fixes.
 5. Practical investigation audit: scaffold level, report components checked, teacher protocol/exemplar alignment, data provenance and simulated-results plausibility.
-6. Numbering and illustration-to-text audit coverage, including inspected totals and explicit limitations.
+6. Numbering and illustration-to-text audit coverage, including each figure's effective-PPI gate, print-size/zoom/grayscale results and limitations.
 7. URL/resource audit summary where URLs are in scope: URL occurrences discovered, unique destinations, destinations opened, content actually inspected, citation-support checks, redirects, restrictions, broken/unavailable and untested links. Link the full `templates/url-resource-audit-register.csv`.
 8. Areas checked and found sound (briefly, to avoid needless changes).
 9. Unverified items and missing evidence.
@@ -156,10 +156,10 @@ If asked only to review, do not edit. If the user asks to implement corrections,
 
 ## Shared Studio standards (authoritative source)
 
-Before assessing a coursebook opening, assessment, figure, table, Watch it panel, template or project-space decision, read the sibling Studio Skill's current `../curriculumpress-studio/references/24-coursebook-house-rules.md`, `../curriculumpress-studio/references/25-project-space-and-file-governance.md`, `../curriculumpress-studio/references/26-prompt-library-and-integration.md`, and the applicable theme tokens, references and templates. These are the authoritative authoring standards. Do not reproduce them here or enforce remembered/older versions.
+Before assessing a coursebook opening, assessment, figure, table, Watch it panel, template or project-space decision, read the sibling Studio Skill's current `../curriculumpress-studio/references/24-coursebook-house-rules.md`, `../curriculumpress-studio/references/25-project-space-and-file-governance.md`, `../curriculumpress-studio/references/26-prompt-library-and-integration.md`, `../curriculumpress-studio/references/20-figure-legibility-and-output-qa.md`, and the applicable theme tokens, references and templates. These are the authoritative authoring standards. Do not reproduce them here or enforce remembered/older versions.
 
 Review adaptively and proportionately. A puzzle, visible starter, table, diagram, video, practical, scenario, differentiation route or coloured panel is not compulsory merely because it exists in the component catalogue. Judge whether the author-selected approach serves the LO, learner context and 5E progression. Do not report absence of a literal puzzle as a defect.
 
-Reviewer-specific inspection remains mandatory where in scope: inspect each figure against its approved brief, caption, prose, labels, alt text and rendered placement; check numbered-object continuity and cross-references; evaluate Watch it content and links; verify table geometry, pagination and theme compliance. Use the detailed Reviewer procedures and registers for evidence. The underlying visual/production requirements are read from current Studio sources rather than copied into this Skill.
+Reviewer-specific inspection remains mandatory where in scope: inspect each figure against its approved brief, caption, prose, labels, alt text and rendered placement; independently calculate effective PPI at final placed size, verify 12 pt labels and vector preservation, and inspect final PDF at print size, 100%, 200% and grayscale (400% diagnostic only). Check numbering, links, tables and pagination. Use `references/15-figure-legibility-and-output-qa.md` and detailed registers. The underlying visual/production requirements are read from current Studio sources rather than copied into this Skill.
 
 For figure-source and production review, apply the current Studio image-base rules exactly: coursebook figure bases must not be programmatically drawn depictions of living organisms, organs, tissues, cells, cell structures or laboratory apparatus; the agent must provide complete illustration prompts for the author and must not use its own image-generation tool to create coursebook figure bases. Abstract diagrams, graphs and non-representational icons remain governed by the Studio rules.

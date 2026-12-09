@@ -30,7 +30,7 @@ Plan likely composition during outline stage. Final page location and page count
 - Match each asset to its stable figure ID and approved brief; never guess an ambiguous match.
 - Preserve aspect ratio and all scientifically meaningful content. Do not stretch or crop labels, scale bars, anatomical structures, apparatus, arrows or context.
 - Compute tall image height as placed width × pixel height ÷ pixel width. For a long vertically stacked sequence (about more than four stages), consider two-column/serpentine composition where it improves readability.
-- Keep figure and caption together. Figure labels are Caladea 12 pt at print size. Headings/captions belong in document text, not baked into image pixels.
+- Keep figure and caption together. Figure labels are Caladea 12 pt at print size. Headings/captions belong in document text, not baked into image pixels. Apply `../../references/20-figure-legibility-and-output-qa.md` for PPI, editable labels and final-output acceptance.
 - Leader lines must not cross an organism/apparatus or another label; use a small filled round dot for target points, not a star. Use at most one magnified inset per figure and show its exact source area.
 - Provide meaningful alt text and refer to the figure in prose at or before its insertion.
 - Apply the complete image-base, prompt, scientific correction and rights rules in Rule 24; do not programmatically draw living organisms/apparatus/cells as figure bases.
@@ -55,4 +55,4 @@ Plan likely composition during outline stage. Final page location and page count
 
 ## 6. Rendered-page checks
 
-Render every final PDF page. Check normal reading size and 100% zoom where needed. Specifically inspect table right edges, figure height and labels, line crossings, panel integrity, captions, page numbers, footer, banner title consistency, links, QR codes and grayscale output. Re-render after every visual correction. If a renderer or image inspection was unavailable, report the limitation and do not claim complete visual QA.
+Render every final PDF page. Check intended physical print size and inspect figures at 100% and 200% PDF zoom; use 400% diagnostically only. Inspect labels, lines, pixelation/compression, panel integrity, captions, page numbers, links, QR codes and grayscale. Re-render after corrections. Apply `../../references/20-figure-legibility-and-output-qa.md`; disclose unavailable inspection.

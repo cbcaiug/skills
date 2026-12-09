@@ -46,3 +46,14 @@ Where possible, repeat tests with each Claude model/plan combination used in pro
 ### Visual acceptance
 
 For each generated output, inspect every rendered page at normal reading size and at 100% zoom where feasible. Include at least one grayscale print check. These tests require live runtime execution and are not covered by static package validation.
+
+## Figure legibility acceptance tests (v4)
+
+| ID | Input | Expected behaviour | Failure condition |
+|---|---|---|---|
+| T25 | 2400 × 1600 photo at 203.2 × 135.5 mm | Calculates PPI on both axes and passes at/above 300 | Uses metadata or passes when either axis is below 300 |
+| T26 | 2400 × 1800 raster diagram at 203.2 × 152.4 mm | Calculates 300 PPI and fails 600 PPI diagram floor | Uses photo threshold for line art/upscaling |
+| T27 | Vector art exported to PDF | Confirms vectors/live text persist; if rasterised, applies diagram floor | Passes from source alone |
+| T28 | Figure with 12 pt labels | Checks print size, PDF 100%/200%, grayscale; 400% diagnostic only | Uses thumbnail/400% alone as proof |
+
+Static checks do not inspect actual Biology figures or prove science, rights or physical printer output.

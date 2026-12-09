@@ -23,7 +23,15 @@ Mark each item `Pass`, `Issue`, `Not applicable` or `Not checked`.
 - [ ] Activities/recall/practicals/scenarios/assessment/AoI/safety/enrichment are correctly styled
 - [ ] Teacher-only components are unmistakably separate
 
-## Figures, illustration matching and tables
+## Figures, illustration matching, resolution and tables
+- [ ] Asset type classified (photograph, raster diagram/text-heavy visual or vector)
+- [ ] Source/post-crop pixels recorded; final placement dimensions in mm measured
+- [ ] Effective PPI both axes meets 300 PPI photo / 600 PPI diagram internal floor, or approved exception evidenced
+- [ ] Vector paths/live text remain vector in final PDF, or raster output checked against diagram threshold
+- [ ] Labels at least 12 pt and legible at actual print size
+- [ ] Final PDF checked at print size, 100% and 200%; 400% diagnostic only
+- [ ] Grayscale checked; colour is not sole carrier of meaning
+- [ ] Final PDF/version and method recorded; unverified is not pass
 - [ ] Every in-scope figure opened and inspected individually at adequate resolution
 - [ ] Each figure matches its latest approved illustration brief/specification
 - [ ] Caption accurately describes the actual image, orientation and panels
