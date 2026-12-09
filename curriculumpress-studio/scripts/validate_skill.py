@@ -81,7 +81,7 @@ def main() -> int:
         "scripts/validate_prompt_library.py",
         "scripts/static_scenario_checks.py",
         "INSTALL_GUIDE.md",
-        "PACKAGE_MANIFEST_v5.md",
+        "PACKAGE_MANIFEST.md",
         "templates/lo-outline-template.md",
         "templates/table-plan-template.md",
         "templates/page-composition-plan-template.md",
