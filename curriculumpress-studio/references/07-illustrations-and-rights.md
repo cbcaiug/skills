@@ -35,7 +35,7 @@ Use `../templates/figure-brief-template.md`. For advance prompt generation, uplo
 
 ## 3. AI illustration prompts
 
-Make prompts self-contained; do not depend on chat history. Specify exact structures, arrangement, orientation, relationships, visible detail, prohibited implications, educational purpose and print requirements. For complex diagrams, prefer unlabelled base artwork and add labels, arrows and callouts later as editable vector/text elements. Independently verify labels and biological structure.
+Make prompts self-contained; do not depend on chat history. Specify exact structures, arrangement, orientation, relationships, visible detail, prohibited implications, educational purpose and print requirements. For coursebook AI bases, follow Rule 24: request no embedded text, labels, annotations, arrows, letters or numbers; use the unlabelled result as the only base and add verified labels later as editable vector/text elements. Inspect any labelled/reference version independently for scientific errors. Independently verify every label and biological structure.
 
 AI image models can produce attractive but anatomically incorrect images. A Biology subject reviewer must inspect every substantive scientific figure before publication.
 

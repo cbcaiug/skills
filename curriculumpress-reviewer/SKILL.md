@@ -131,11 +131,11 @@ Unless the user requests another format, provide:
 4. Detailed findings with evidence and recommended fixes.
 5. Practical investigation audit: scaffold level, report components checked, teacher protocol/exemplar alignment, data provenance and simulated-results plausibility.
 6. Numbering and illustration-to-text audit coverage, including inspected totals and explicit limitations.
-6. URL/resource audit summary where URLs are in scope: URL occurrences discovered, unique destinations, destinations opened, content actually inspected, citation-support checks, redirects, restrictions, broken/unavailable and untested links. Link the full `templates/url-resource-audit-register.csv`.
-7. Areas checked and found sound (briefly, to avoid needless changes).
-8. Unverified items and missing evidence.
-9. Recommended correction order.
-10. Human reviewer handoff checklist.
+7. URL/resource audit summary where URLs are in scope: URL occurrences discovered, unique destinations, destinations opened, content actually inspected, citation-support checks, redirects, restrictions, broken/unavailable and untested links. Link the full `templates/url-resource-audit-register.csv`.
+8. Areas checked and found sound (briefly, to avoid needless changes).
+9. Unverified items and missing evidence.
+10. Recommended correction order.
+11. Human reviewer handoff checklist.
 
 If asked to save files, create a new review folder or separate output bundle. Never overwrite the manuscript. Use `templates/findings-register.csv`, `templates/source-evidence-register.csv` and `templates/cross-document-consistency.csv` as appropriate. For systematic sequence/cross-reference checks, use `templates/object-numbering-register.csv`; for visual comparison, use `templates/figure-to-text-audit-register.csv`; for any in-scope web links or citations, use `templates/url-resource-audit-register.csv` and the procedure in `references/13-url-and-online-resource-verification.md`. Include a human handoff using `templates/human-review-handoff.md` where relevant. Add page/image contact sheets only when they help navigation. Do not create empty registers merely to make a package look complete.
 
@@ -156,7 +156,7 @@ If asked only to review, do not edit. If the user asks to implement corrections,
 
 ## Shared Studio standards (authoritative source)
 
-Before assessing a coursebook opening, assessment, figure, table, Watch it panel, template or project-space decision, read the sibling Studio Skill's current `references/24-coursebook-house-rules.md`, `references/25-project-space-and-file-governance.md`, `references/26-prompt-library-and-integration.md`, and the applicable theme tokens, references and templates. These are the authoritative authoring standards. Do not reproduce them here or enforce remembered/older versions.
+Before assessing a coursebook opening, assessment, figure, table, Watch it panel, template or project-space decision, read the sibling Studio Skill's current `../curriculumpress-studio/references/24-coursebook-house-rules.md`, `../curriculumpress-studio/references/25-project-space-and-file-governance.md`, `../curriculumpress-studio/references/26-prompt-library-and-integration.md`, and the applicable theme tokens, references and templates. These are the authoritative authoring standards. Do not reproduce them here or enforce remembered/older versions.
 
 Review adaptively and proportionately. A puzzle, visible starter, table, diagram, video, practical, scenario, differentiation route or coloured panel is not compulsory merely because it exists in the component catalogue. Judge whether the author-selected approach serves the LO, learner context and 5E progression. Do not report absence of a literal puzzle as a defect.
 

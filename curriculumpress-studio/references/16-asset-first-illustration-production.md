@@ -27,7 +27,7 @@ The prompt must be usable without chat history. State:
 - Whether the image is realistic, schematic, simplified or not to scale.
 - Portrait/landscape orientation and target ratio.
 - Background, visual style, colour and contrast.
-- Whether labels should be omitted for later manual placement.
+- For an AI-generated coursebook base, labels, arrows, numbers and annotations must be omitted; specify the exact label list separately for later verified placement.
 - Empty space needed for labels or annotations.
 - LO and educational function.
 - Any species, sex, life stage, tissue or experimental conditions that matter.

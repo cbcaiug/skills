@@ -25,7 +25,7 @@ For every substantive item record:
 - Learner task and accurate command word.
 - Information/data supplied; do not require hidden assumptions unless research is intended.
 - Expected evidence/response characteristics.
-- Score/mark allocation only where appropriate and explicitly requested or supported by the assessment context.
+- Score allocation only where appropriate and explicitly requested or supported by the assessment context. Use “scores” in learner- and teacher-facing coursebook material, including rubrics and scoring guides; do not label them “marks”.
 - Accessibility, language and bias checks.
 - Suggested answer and rationale in teacher-only material.
 
@@ -33,14 +33,14 @@ Scenarios must be plausible, age-appropriate, locally meaningful where suitable,
 
 ## 3. Varied assessment formats
 
-Use structured questions, diagram tasks, data tasks, short recall, practical checks and oral tasks to support learning and diagnose gaps. Keep the scenario-based tasks central for integrated application. Use assessment terminology consistently with NCDC and the intended publication. Do not impose artificial restrictions on words such as “mark” or “score”; follow the relevant assessment conventions and author's preference.
+Use structured questions, diagram tasks, data tasks, short recall, practical checks and oral tasks to support learning and diagnose gaps. Keep the scenario-based tasks central for integrated application. Use assessment terminology consistently when analysing official NCDC/UNEB source documents. In all CurriculumPress learner/teacher coursebook outputs, apply Rule 24: use “scores”, never “marks”.
 
 ## 4. Rubric construction
 
 For each criterion:
 - Describe observable evidence, not vague traits such as “good work”.
 - Define all performance bands.
-- Allocate explicit, exhaustive and non-overlapping scores/marks to each band.
+- Allocate explicit, exhaustive and non-overlapping whole-number scores to each band.
 - Ensure the band totals match the criterion maximum.
 - Clarify treatment of partial, alternative or scientifically correct responses.
 - Avoid double-counting the same evidence across criteria.

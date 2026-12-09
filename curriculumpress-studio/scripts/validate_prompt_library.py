@@ -6,11 +6,7 @@ import re
 
 ROOT = Path(__file__).resolve().parents[1]
 manifest = (ROOT / "prompts/PROMPT_LIBRARY.md").read_text(encoding="utf-8")
-entries = re.findall(
-    r"^\|\s*`?([a-z0-9_-]+\.html)`?\s*\|\s*`?([^|]+?)`?\s*\|\s*`?([0-9a-f]{40})`?\s*\|",
-    manifest,
-    re.MULTILINE,
-)
+entries = re.findall(r"^\|\s*`?([a-z0-9_-]+\.html)`?\s*\|\s*`?([^|]+?)`?\s*\|\s*`?([0-9a-f]{40})`?\s*\|", manifest)
 errors = []
 if len(entries) != 4:
     errors.append(f"Expected four prompt entries; found {len(entries)}")
