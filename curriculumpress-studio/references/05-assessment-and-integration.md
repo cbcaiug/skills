@@ -25,7 +25,7 @@ For every substantive item record:
 - Learner task and accurate command word.
 - Information/data supplied; do not require hidden assumptions unless research is intended.
 - Expected evidence/response characteristics.
-- Score/mark allocation only where appropriate and explicitly requested or supported by the assessment context.
+- Score allocation only where appropriate and explicitly requested or supported by the assessment context. Use “scores” in learner- and teacher-facing coursebook material, including rubrics and scoring guides; do not label them “marks”.
 - Accessibility, language and bias checks.
 - Suggested answer and rationale in teacher-only material.
 
@@ -33,14 +33,14 @@ Scenarios must be plausible, age-appropriate, locally meaningful where suitable,
 
 ## 3. Varied assessment formats
 
-Use structured questions, diagram tasks, data tasks, short recall, practical checks and oral tasks to support learning and diagnose gaps. Keep the scenario-based tasks central for integrated application. Use assessment terminology consistently with NCDC and the intended publication. Do not impose artificial restrictions on words such as “mark” or “score”; follow the relevant assessment conventions and author's preference.
+Use structured questions, diagram tasks, data tasks, short recall, practical checks and oral tasks to support learning and diagnose gaps. Keep the scenario-based tasks central for integrated application. Use assessment terminology consistently when analysing official NCDC/UNEB source documents. In all CurriculumPress learner/teacher coursebook outputs, apply Rule 24: use “scores”, never “marks”.
 
 ## 4. Rubric construction
 
 For each criterion:
 - Describe observable evidence, not vague traits such as “good work”.
 - Define all performance bands.
-- Allocate explicit, exhaustive and non-overlapping scores/marks to each band.
+- Allocate explicit, exhaustive and non-overlapping whole-number scores to each band.
 - Ensure the band totals match the criterion maximum.
 - Clarify treatment of partial, alternative or scientifically correct responses.
 - Avoid double-counting the same evidence across criteria.
@@ -82,7 +82,7 @@ For a practical investigation, assess the quality of the evidence and reasoning 
 
 Use current NCDC/UNEB documents appropriate to the class, term and assessment context. UNEB's S3 Term 3 Biology observation checklist provides indicators for aim, independent/dependent/controlled variables, hypothesis, coherent procedure, diagram where applicable, carrying out the method, observation, data recording, analysis and conclusion. Its use here is an illustrative lower-secondary assessment reference; it is not automatically the current checklist for every term. UNEB's 24 February 2026 circular states that revised S3/S4 Subject Observation Checklists are available through eRegistration. Do not assume older checklist versions remain current.
 
-Do not invent official UNEB mark allocations or call a local CurriculumPress rubric an official UNEB scoring guide. Use task-specific criteria and marks only when supported by the supplied assessment instrument or clearly label them as author-designed.
+Do not invent official UNEB score allocations or call a local CurriculumPress rubric an official UNEB scoring guide. In coursebook learner and teacher materials, use “scores”, never “marks”, even when describing a locally designed scoring guide. When analysing an official external assessment source, preserve its original terminology in the internal evidence record, but do not copy “marks” wording into the coursebook.
 
 A recommendation is expected when the investigation is framed as solving a problem, choosing an option or advising a stakeholder. It should be traceable to the conclusion and results, not appended as a generic final sentence. For a simple descriptive practical with no decision/action, a formal recommendation may be unnecessary.
 
@@ -96,3 +96,9 @@ Map each target LO to the relevant official constructs, expected abilities/maste
 Where an official guideline identifies an investigative task or assessment expectation not explicit in the syllabus's suggested activities, record it in the outline, explain its relationship to the LO, and plan suitable learner evidence, resources and teacher scaffolding. Separate a formal expected requirement from illustrative contexts or recommendations. Do not infer undefined abbreviations or expand them without a source.
 
 If no current applicable document is found, record where and how the check was made. If the source is unavailable or only partly read, state the limitation and do not claim complete alignment.
+
+## 10. Coursebook Item C and A–E house structure
+
+For coursebook Item C, consult prompts/item-writer.html and Rule 24. Use the exact guide form: level-2 heading `## Item [N] — Scoring Guide`; one `Basis of Assessment: ...` line; then exactly four columns `Task | Sample Response | Score | Guidance`. Scores are whole numbers only; split a scoring point rather than using a fraction, decimal or negative value. An Item C scenario explicitly approved in the approved LO outline is approved for guide drafting: produce the guide in the same learner-notes pass and invite the project owner's review. Do not copy the standalone prompt's waiting marker.
+
+Check your understanding must contain A Quick questions, B a second task type suited to the LO, C Read the scenario (Item C), D Explain and E How am I doing? checklist. Keep the Item C analytical guide distinct from the topic-level AoI holistic RACE grid.

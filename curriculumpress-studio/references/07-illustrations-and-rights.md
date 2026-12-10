@@ -35,7 +35,7 @@ Use `../templates/figure-brief-template.md`. For advance prompt generation, uplo
 
 ## 3. AI illustration prompts
 
-Make prompts self-contained; do not depend on chat history. Specify exact structures, arrangement, orientation, relationships, visible detail, prohibited implications, educational purpose and print requirements. For complex diagrams, prefer unlabelled base artwork and add labels, arrows and callouts later as editable vector/text elements. Independently verify labels and biological structure.
+Make prompts self-contained; do not depend on chat history. Specify exact structures, arrangement, orientation, relationships, visible detail, prohibited implications, educational purpose and print requirements. For coursebook AI bases, follow Rule 24: request no embedded text, labels, annotations, arrows, letters or numbers; use the unlabelled result as the only base and add verified labels later as editable vector/text elements. Inspect any labelled/reference version independently for scientific errors. Independently verify every label and biological structure.
 
 AI image models can produce attractive but anatomically incorrect images. A Biology subject reviewer must inspect every substantive scientific figure before publication.
 
@@ -65,3 +65,10 @@ If either is pending, exclude from the release build or use a cleared replacemen
 ## 8. Advance asset preparation
 
 Figure prompts should be supplied during the approved-outline planning stage so the author can generate or source visuals before final notes assembly. Use stable figure IDs in filenames and registers. Do not wait until document production to discover that important diagrams are missing. Follow `16-asset-first-illustration-production.md`.
+
+
+## 9. Author-generated image bases and code-drawing restriction
+
+The agent must not use its own image-generation tool for coursebook figure bases. Write a complete, self-contained prompt for the author to run externally; use the returned unlabelled version as the figure base. A labelled/reference version is only for interpretation and must itself be checked against the science.
+
+Never programmatically draw laboratory apparatus or living organisms, organs, tissues, cells or cell structures as a coursebook figure base (including matplotlib, PIL or SVG). Use a rights-cleared source image or an author-generated AI image as the base. Code may add labels, leader lines, filled circular markers, crop masks and callouts only. Abstract flowcharts, graphs and non-representational diagrams are permitted.

@@ -1,36 +1,28 @@
-# CurriculumPress Studio Skill v3
+# CurriculumPress Studio Skill
 
-A reusable Agent Skill for collaborative Uganda NCDC-aligned secondary Biology textbook development.
+A reusable authoring and production Skill for Uganda NCDC-aligned secondary Biology coursebooks (S1–S6).
 
-## What's included
+## Included
+- Outline-first, author-approved LO-by-LO authoring workflow with adaptive 5E openings.
+- Curriculum/progression, pedagogy, activities, assessment, practical science, Biology evidence, illustrations, rights, multimedia, pagination and publication references.
+- Complete author-approved Rule 24 house rules and portable project-space/file-governance standards.
+- Four exact CBC AI Tool prompt copies with upstream paths/Git blob SHAs; conditional use only.
+- Caladea Coursebook Theme v2.2 source bundle, semantic components, canonical shared renderer, JSON adapter, Word/LibreOffice/PDF authoring templates, validators and regression tests.
+- Separate independent Reviewer Skill; it consumes shared Studio rules and never edits manuscripts.
 
-- Canonical `SKILL.md` with outline-first, author-approved, LO-by-LO workflow.
-- 18 editorial/curriculum/assessment/illustration/multimedia references.
-- Reusable Markdown and CSV planning templates/registers.
-- `theme/`: complete Biology visual design system with semantic colour tokens, component catalogue, Word and LibreOffice templates, PDF design specimen, HTML/CSS theme, JSON-to-DOCX generator, export/render scripts and QA guidance.
-- Static validators and worked outline example.
+## Installation
+Keep this Skill as a folder named curriculumpress-studio with SKILL.md at its root. The Reviewer folder must remain a sibling because it consumes shared Studio rules.
 
-## Install globally for Codex/OpenCode-compatible agents
+After a fresh clone or pull, run from the repository root:
 
-The global location used by the author is:
+    python3 curriculumpress-studio/scripts/install_theme_bundle.py
 
-`~/.agents/skills/curriculumpress-studio/`
+This verifies the compact 47.8 KB theme archive, expands reusable source and tests, and regenerates learner/teacher DOCX/DOTX, ODT/OTT and the PDF design specimen where LibreOffice is available.
 
-The Skill must remain one folder. `SKILL.md` belongs at the Skill root; `theme/` is a subfolder inside that same directory. Do not install the theme as a separate Skill.
+Caladea 12 pt is the canonical body and figure-label face. Check its availability in the active rendering environment. Liberation Serif is the approved serif fallback; record the substitution if used. Never bundle font binaries.
 
-For the simplest update, back up/rename the previous `curriculumpress-studio` folder and extract the complete v3 ZIP into `~/.agents/skills/`. See `INSTALL_GUIDE.md`.
+## Page profile and design
+The canonical coursebook profile is 189 × 248 mm with Rule 24 margins. The fixed topic banner, variable LO subtitle, green/orange identity, semantic whole-body panels, 146.8 mm preferred/147 mm maximum table width, figure rules and footer are defined by Rule 24 and the canonical theme tokens.
 
-## KDE Neon document production
-
-- LibreOffice template: `theme/templates/libreoffice/BioPress_Authoring_Master.ott`
-- Editable ODT: `theme/templates/libreoffice/BioPress_Authoring_Master.odt`
-- Word template: `theme/templates/word/BioPress_Authoring_Master.dotx`
-- Editable DOCX: `theme/templates/word/BioPress_Authoring_Master.docx`
-- A4 working variants are provided alongside the provisional trim variants.
-- Visual reference: `theme/templates/pdf/BioPress_Design_Specimen.pdf`
-
-The 189 x 248 mm page profile is provisional until current NCDC and printer requirements are confirmed. Use the A4 working profile where trim size has not been confirmed.
-
-## Important
-
-The example content and design specimen demonstrate layout components. They are not approved NCDC learner content. The generator is a practical starter engine, not a full desktop-publishing application. Every final manuscript still requires subject, rights, editorial, rendering and publication checks.
+## Quick/AWS ZIP
+For the first upload, include both Skills, all reusable rules, prompts, theme source, generated authoring templates, builder, adapter, validators and tests. Once the theme installer has succeeded and every template is present, a slim ZIP may omit generated caches/renders and the bootstrap bundle parts/installer. Never remove Rule 24, the four prompt snapshots, authoring templates or validation tools. See INSTALL_GUIDE.md and PACKAGE_MANIFEST.md.

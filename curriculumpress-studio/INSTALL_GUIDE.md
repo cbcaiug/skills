@@ -1,63 +1,68 @@
-# Install / update CurriculumPress Studio v3
+# CurriculumPress Skills — installation and Quick/AWS packaging
 
-## Recommended: replace the old Skill folder with the complete v3 folder
+## 1. Pull the consolidated branch
 
-This keeps the Skill instructions, references, templates, design tokens and scripts together.
+Clone the repository, or fetch and check out the consolidation branch in an existing clone:
 
-1. Close or reload your IDE agents after the update.
-2. Back up the old folder by renaming it:
+    git clone https://github.com/cbcaiug/skills.git
+    cd skills
+    git checkout feat/curriculumpress-skill-consolidation
 
-```bash
-mv ~/.agents/skills/curriculumpress-studio ~/.agents/skills/curriculumpress-studio-v2-backup
-```
+For an existing clone:
 
-3. Extract the complete `CurriculumPress_Studio_Skill_v3.zip` into `~/.agents/skills/`.
-4. Confirm the final structure is:
+    git fetch origin
+    git checkout feat/curriculumpress-skill-consolidation
+    git pull --ff-only
 
-```text
-~/.agents/skills/
-└── curriculumpress-studio/
-    ├── SKILL.md
-    ├── references/
-    ├── templates/
-    ├── scripts/
-    ├── examples/
-    ├── tests/
-    └── theme/
-        ├── README.md
-        ├── tokens/
-        ├── references/
-        ├── templates/
-        └── scripts/
-```
+Keep both folders side by side: curriculumpress-studio/ and curriculumpress-reviewer/. Reviewer consumes shared Studio rules from the sibling folder; do not detach it from Studio.
 
-Do not put `theme/` beside `curriculumpress-studio/`. It belongs inside the Skill folder.
+## 2. Install the compact canonical theme bundle once
 
-## Alternative: add the standalone theme ZIP to an existing v2 folder
+From the repository root, run:
 
-If you intentionally want to keep v2 and add only the visual theme:
+    python3 curriculumpress-studio/scripts/install_theme_bundle.py
 
-1. Extract `CurriculumPress_Biology_Theme_v1.zip` into the existing `~/.agents/skills/curriculumpress-studio/` folder. The result must be `~/.agents/skills/curriculumpress-studio/theme/`.
-2. Replace the existing root `SKILL.md` with the separately supplied v3 `SKILL.md`.
-3. Replace `references/10-document-production-and-qa.md` with the v3 copy included in the full v3 ZIP.
-4. Keep the rest of the existing v2 references/templates/scripts.
+The installer verifies and expands the compact 47.8 KB XZ source archive, installs the canonical Caladea theme source, and regenerates the learner and teacher DOCX/DOTX masters. It also creates ODT/OTT and the PDF design specimen when LibreOffice is installed.
 
-The recommended route remains installing the complete v3 ZIP so all components stay version-aligned.
+The installer runs the theme XML regression test. It does not bundle font files. Caladea should be installed in the active runtime. If Caladea is unavailable, use only the approved serif fallback, Liberation Serif, and record that substitution.
 
-## Verify the installation
+To install source without generating templates, run:
 
-From a terminal:
+    python3 curriculumpress-studio/scripts/install_theme_bundle.py --skip-template-generation
 
-```bash
-python3 ~/.agents/skills/curriculumpress-studio/scripts/validate_skill.py
-python3 ~/.agents/skills/curriculumpress-studio/theme/scripts/validate_theme.py
-```
+## 3. Run package validation
 
-For a document build test:
+From the repository root:
 
-```bash
-cd ~/.agents/skills/curriculumpress-studio
-python3 theme/scripts/build_docx.py --input theme/samples/example-content.json --output /tmp/biopress-theme-test.docx
-```
+    python3 curriculumpress-studio/scripts/validate_skill.py
+    python3 curriculumpress-studio/scripts/validate_prompt_library.py
+    python3 curriculumpress-studio/scripts/static_scenario_checks.py
+    python3 curriculumpress-studio/theme/tests/test_theme_xml.py
+    python3 curriculumpress-reviewer/scripts/validate_skill_package.py
 
-If a command fails because a dependency is missing, the theme's `references/23-template-engine-and-automation.md` explains the required tools. `python-docx` is required for the builder; LibreOffice is required for ODT/OTT/DOTX/PDF export; QR generation has an optional `qrcode[pil]` dependency.
+For an actual generated DOCX, also run the theme validator and render/inspect every page. These checks do not certify curriculum accuracy, scientific correctness, licensing, NCDC approval or publication readiness.
+
+## 4. Create the Quick/AWS ZIP
+
+For the first upload, include both Skill folders, all authoring/review references, four prompt files, templates, builders, validators and tests. Include the expanded theme files and regenerated Office/PDF masters. This first package tests the actual self-contained Skill rather than relying on an unresolved bootstrap.
+
+### Safe exclusions after successful installation
+
+These are reproducible, nonessential outputs:
+
+- curriculumpress-studio/theme/samples/output/ (generated specimen DOCX/PDF/page renders/contact sheets);
+- all __pycache__/ folders, *.pyc and *.pyo;
+- temporary render files, local caches and transient logs;
+- generated test output images where the underlying test definitions/scripts remain;
+- curriculumpress-studio/tests/PHASE2_THEME_TEST_RESULTS.md (historical test result; tests remain);
+- the bootstrap-only theme/distribution/2026-12-09-v2.2.0/part-*.b64 files and curriculumpress-studio/scripts/install_theme_bundle.py, but only after the theme source and all Word/LibreOffice/PDF templates have been successfully expanded and verified in the same checkout.
+
+### Never exclude
+
+Never remove either root SKILL.md, author-approved references 01–19 or 24–26, any Reviewer references/templates/validators, the four specialist prompt copies, coursebook planning/practical/figure/table/media templates, the theme tokens, semantic catalogue, HTML/CSS theme, canonical house_style_builder.py, JSON adapter, template generator, theme validator, XML tests or generated learner/teacher Office masters and PDF specimen.
+
+Large NCDC source PDFs, topic-specific figures, manuscripts, figure banks, project registers and HANDOVER records belong in the project workspace, not the reusable Skill ZIP.
+
+## 5. If Quick/AWS rejects the ZIP size
+
+Do not remove rules, prompts, authoring templates, theme source or validation code. First exclude generated renders/caches from the safe-exclusion list. If still too large, remove the bootstrap bundle parts and installer only after installation has succeeded and all expanded theme files/templates are present. Recalculate the ZIP size after each exclusion and retain the exact exclusion list with the package test results.

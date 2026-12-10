@@ -27,7 +27,7 @@ The prompt must be usable without chat history. State:
 - Whether the image is realistic, schematic, simplified or not to scale.
 - Portrait/landscape orientation and target ratio.
 - Background, visual style, colour and contrast.
-- Whether labels should be omitted for later manual placement.
+- For an AI-generated coursebook base, labels, arrows, numbers and annotations must be omitted; specify the exact label list separately for later verified placement.
 - Empty space needed for labels or annotations.
 - LO and educational function.
 - Any species, sex, life stage, tissue or experimental conditions that matter.
@@ -52,7 +52,7 @@ The outline should recommend approximate page share or width (e.g. full page, 1/
 
 - Match by figure ID/filename or explicit user mapping. Never assign an image to a figure solely because its filename seems similar if the content is ambiguous.
 - Inspect the visual itself when vision tools are available. Do not infer contents from filename alone.
-- Check dimensions and effective resolution at final placed size. As a general production starting point, full-colour raster photographs are commonly prepared around 300 pixels per inch at final size; line art may require higher resolution or, preferably, vector artwork. These are production heuristics, not an NCDC rule; confirm printer specifications.
+- Check dimensions and effective resolution at final placed size. Apply `20-figure-legibility-and-output-qa.md`: 300 effective PPI on both axes for continuous-tone raster photographs; 600 effective PPI on both axes for raster line art, diagrams, charts, maps, screenshots and text-heavy visuals. These are CurriculumPress internal floors, not NCDC or universal printer rules. Vector artwork must remain vector through final PDF export.
 - Prefer SVG/PDF/vector formats for diagrams when supported by the production pipeline; PNG/TIFF for crisp raster diagrams; high-quality JPEG for photographs when appropriate.
 - Preserve aspect ratio. Resize proportionally. Never stretch cells, organs, organisms or scale bars.
 - Do not crop labels, scale bars, legends, organisms, anatomical structures, contextual clues or meaningful margins. Crop only with author approval and a documented reason.
@@ -77,4 +77,11 @@ If the requested layout cannot be produced with available tools, explain the lim
 
 ## 8. Release gate
 
-An image can be placed but remain pending review. Release requires: approved brief, correct asset match, scientific review, rights clearance, caption/alt text, adequate final-size resolution, accessible contrast and successful rendered-page inspection.
+Release requires approved brief/asset match, scientific and rights review, caption/alt text, both PPI axes meeting floor or verified vector preservation, labels/lines legible at print size, final-PDF inspection at 100% and 200%, grayscale check and rendered-page inspection. Apply `20-figure-legibility-and-output-qa.md`; missing measurements/final output are not verified, not pass.
+
+
+## 9. Author-side AI image generation and code restrictions
+
+Do not call the agent runtime's own image-generation tool to create a coursebook base image of laboratory apparatus, organisms, organs, tissues, cells or cell structures. Instead provide a standalone science-accurate prompt for the author to run in their chosen image tool. The prompt must request an unlabelled image with no embedded text, arrows, numbers or annotations and high-contrast print-safe rendering. The unlabelled result is the only base asset; labelled/reference alternatives are interpretive aids only and must be scientifically inspected before use.
+
+Never substitute a programmatically drawn matplotlib/PIL/SVG depiction for real apparatus or a living thing. Programmatic overlays may add labels, leader lines, small filled round dots, crop masks and borders to an approved image base. Abstract/non-representational diagrams, graphs and flowcharts remain permitted. Ask about borderline cases rather than assuming.

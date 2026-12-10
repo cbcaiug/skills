@@ -50,7 +50,7 @@ EXPECTED_STYLES = [
     "BioPress Label - Teacher Only",
 ]
 
-BORDER_ACCENT_MIN = 16  # 2 pt in eighths of a point
+BORDER_ACCENT_MIN = 24  # 3 pt in eighths of a point
 
 
 def cell_shading(cell):

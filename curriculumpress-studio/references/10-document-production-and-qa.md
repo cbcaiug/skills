@@ -75,25 +75,25 @@ A semantic component is a **whole-body panel**, not a coloured heading. For full
 
 1. Put every body paragraph, list item, sub-heading, nested table, figure and link inside the shaded container cell.
 2. Apply the token background to the body cell.
-3. Apply a prominent left accent border of approximately 2.5 pt (Word `w:sz` = 20 eighths of a point); other borders remain subtle.
-4. Use the token accent for the uppercase title and dark `ink` for body text.
+3. Apply the Rule 24 3 pt left accent border (Word `w:sz` = 24 eighths of a point); other borders remain subtle.
+4. Use the token-defined component accent for the title and dark `ink` for body text.
 5. Apply internal padding and keep short panels together (`w:cantSplit`).
 
-White reading-surface components (core explanation, Think and Predict, Stop and Think, individual activity) keep a white body with a teal left rule and no full tint. Practical investigations use a teal title band over a white procedure surface. Never place every explanatory paragraph inside a coloured box.
+White reading-surface and title-band components use their exact token-defined treatment; do not hard-code an older teal/blue palette. Practical investigations use the token-defined learning-blue title band over a white procedure surface. Never place every explanatory paragraph inside a coloured box.
 
 ### 8.2 Single authoritative pipeline
 
 The only approved production route is:
 
 ```
-approved structured JSON  →  theme/scripts/build_docx.py  →  DOCX master
-  →  LibreOffice (soffice --headless --convert-to pdf)  →  PDF
-  →  rendered page inspection
+approved content model (JSON adapter or Book API)  →  theme/scripts/build_docx.py / theme/scripts/house_style_builder.py
+  →  DOCX output  →  LibreOffice export to ODT/OTT or PDF as required
+  →  rendered-page inspection
 ```
 
 - **ReportLab, Markdown-to-PDF converters, WeasyPrint and other improvised renderers must not be used** for the standard textbook DOCX/PDF workflow. They bypass the theme and are a release blocker.
 - The PDF must be a faithful export of the DOCX master. Do not maintain a separate PDF layout by hand.
-- Keep the editable DOCX master; export ODT as a companion when required.
+- Maintain one authoritative editable master per release. For the author's KDE Neon/LibreOffice workflow, prefer ODT/OTT for native editing after generation; retain DOCX/DOTX compatibility outputs. For a Word-led workflow, DOCX/DOTX may be the editable master. Never maintain substantively divergent DOCX and ODT manuscripts.
 
 ### 8.3 Mandatory validation gate
 
@@ -104,8 +104,15 @@ python3 theme/scripts/validate_theme.py --content content.json output.docx
 python3 theme/tests/test_theme_xml.py
 ```
 
-Validation inspects DOCX XML, not only the JSON. It fails when a full-panel component has only a coloured heading and its body sits outside the panel, when shading or the 2.5 pt left border is missing, when captions are unstyled, when table headers/row protection are wrong, when images are distorted/missing, or when short paragraphs and headings lack keep/keepNext protection.
+Validation inspects DOCX XML, not only the JSON. It fails when a full-panel component has only a coloured heading and its body sits outside the panel, when shading or the 3 pt left border is missing, when captions are unstyled, when table headers/row protection are wrong, when images are distorted/missing, or when short paragraphs and headings lack keep/keepNext protection.
 
 A plain white page with coloured headings is a **FAILED** Biology theme application. Do not claim visual QA without rendering and inspecting every PDF page.
 
 For the user's KDE Neon workflow, prefer ODT/OTT for native LibreOffice editing and export PDF for review/delivery. DOCX/DOTX are included for Microsoft Word compatibility. Export companion formats from one authoritative editable master and inspect the final rendered pages.
+
+
+## 9. Rule 24 and current template alignment
+
+Every styled coursebook file must conform to references/24-coursebook-house-rules.md and the canonical tokens/templates. The current target design uses Caladea 12 pt, 189 × 248 mm page geometry, approved margins, fixed topic banner/LO subtitle, green/orange identity, semantic panels, continuous topic numbering and a 147 mm maximum printable table width. Check Caladea availability in the actual runtime; disclose an approved serif fallback rather than silently substituting a sans-serif. Do not bundle font binaries.
+
+The theme renderer is consolidated: theme/scripts/house_style_builder.py is the single canonical Book renderer; theme/scripts/build_docx.py is a structured JSON adapter over that renderer. Both interfaces must use the same design tokens, component semantics, page geometry, widths and pagination. Older Arial/blue templates are superseded and must not be treated as aligned. For KDE Neon/LibreOffice, use the generated ODT/OTT as the native editable master when that is the active workflow; keep one authoritative manuscript and derive compatibility/export formats from it.
