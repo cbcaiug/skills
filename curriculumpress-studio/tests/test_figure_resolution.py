@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from figure_resolution import calculate_effective_ppi, evaluate_resolution  # noqa: E402
+from figure_resolution import calculate_effective_ppi, evaluate_resolution  # noqa: E402  # pyright: ignore[reportMissingImports]
 
 
 class FigureResolutionTests(unittest.TestCase):
