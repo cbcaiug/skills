@@ -31,3 +31,14 @@
 - JSON-to-DOCX generator smoke test passed.
 - Theme static validation passed.
 - Cross-application parity with Microsoft Word and long-form print prepress remain human acceptance tests.
+
+
+## CurriculumPress consolidation — Rule 24 and Caladea Coursebook Theme v2.2
+- Adopted the complete author-approved coursebook house rules as the authoritative standard for adaptive openings, A–E learner checks, Item C, AoI, figures, image prompts, code-drawing restrictions, Watch it panels, page geometry, typography, table widths, numbering and upload QA.
+- Added a portable project-space/file-governance standard for Quick/AWS and local IDE workspaces; kept AGENTS.md as a short adapter and HANDOVER.md as project-state record.
+- Bundled four exact CBC AI Tool HTML prompts with upstream Git blob SHA checks and conditional-use routing.
+- Unified the Caladea 12 pt green/orange coursebook design with the richer semantic component catalogue and a shared Book renderer plus JSON adapter.
+- Added a reproducible Quick/AWS full/slim package strategy; exclusions are limited to generated output/caches and bootstrap files after template expansion.
+- Kept Reviewer independent and non-destructive; it consumes Studio rules by relative sibling references instead of duplicating the authoring standard.
+- Reconciled assessment terminology to “scores”, panel accents to 3 pt, KDE Neon ODT/OTT master preference, figure-reference checks and adaptive 5E opening guidance.
+- Added a validation workflow to install the theme bundle, regenerate templates, run package/prompt/theme checks, render template proofs and produce full/slim ZIP candidates.

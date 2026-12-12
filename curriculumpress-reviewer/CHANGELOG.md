@@ -1,5 +1,22 @@
 # Changelog
 
+## v1.2.0 - 10 December 2026
+
+### Added
+- `references/15-figure-legibility-and-output-qa.md`: independent per-figure audit of post-crop pixels, effective PPI, 12 pt labels, vector preservation and final PDF.
+- Figure register fields for asset type, pixels, final placement, PPI by axis, resolution gate, labels and rendered checks.
+- Behavioural scenarios CR-33 to CR-37 for resolution, blurred labels, rasterised vectors and page legibility.
+
+### Changed
+- Skill, references 07/09, checklists and validator require evidence-backed figure-legibility review.
+- Reviewer uses Studio reference 20 as normative production standard and verifies it independently.
+
+### Boundaries
+- Source DPI metadata is not effective PPI at placed size.
+- 300 PPI photographs and 600 PPI raster diagrams are internal CurriculumPress floors, not universal printer or NCDC rules.
+- Missing dimensions/final PDF are not verified, never pass.
+
+
 ## v1.1.1 - 26 November 2026
 
 ### Added

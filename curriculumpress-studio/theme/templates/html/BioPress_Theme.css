@@ -1,1 +1,54 @@
-@page{size:189mm 248mm;margin:16mm 16mm 17mm 18mm}*{box-sizing:border-box}body{font-family:Arial,"Liberation Sans",sans-serif;color:#263238;background:#eef1f0;margin:0;line-height:1.45}.page{width:189mm;min-height:248mm;margin:20px auto;background:#fff;padding:16mm 16mm 17mm 18mm;box-shadow:0 3px 18px #0002}.chapter{background:#236B50;color:#fff;padding:14mm 10mm;margin:-16mm -16mm 10mm -18mm}.chapter h1{font-size:25pt;margin:6mm 0 2mm}.chapter small{font-weight:bold;letter-spacing:.06em;color:#ddefe4}.panel{padding:5mm 6mm;margin:6mm 0;border-left:4px solid #247E83;background:#E8F3F1;border-radius:2mm}.panel .label{display:block;font-weight:bold;font-size:8pt;color:#247E83;margin-bottom:2mm;letter-spacing:.04em}.panel.definition{background:#E9EEF0;border-color:#247E83}.panel.aoi{background:#FFF4DE;border-color:#D79A32}.panel.aoi .label{color:#946515}h2{font-size:16pt;color:#236B50;margin:8mm 0 3mm}p{font-size:10.5pt;margin:0 0 3mm}@media print{body{background:white}.page{margin:0;box-shadow:none}}
+@page { size: 189mm 248mm; margin: 0; }
+:root {
+  --biology-green:#1E5B3C; --dark-green:#123D28; --learning-blue:#2B6A9E;
+  --application-amber:#B26A00; --safety-red:#A8281F; --enrichment-purple:#5E4A9A;
+  --teacher-slate:#555555; --ink:#263238; --muted:#555555; --paper:#FFFFFF;
+  --green-tint:#EAF3EC; --blue-tint:#EAF2F9; --amber-tint:#FFF4DD;
+  --red-tint:#FCEBE9; --purple-tint:#F0EDF8; --slate-tint:#F3F3F3;
+  --table-alternate:#F7FAF8; --table-border:#BFC9C2; --orange-rule:#B26A00;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#F2F4F2;color:var(--ink);font-family:"Caladea","Liberation Serif",serif;font-size:12pt;line-height:1.25}
+.page,.book-page{width:189mm;min-height:248mm;margin:16px auto;padding:19mm 21mm 22mm 21.2mm;background:var(--paper);box-shadow:0 3px 18px #0002;position:relative}
+.topic-banner{background:var(--biology-green);color:#fff;margin:-19mm -21mm 8mm -21.2mm;padding:8mm 8mm 6mm;border-bottom:3pt solid var(--orange-rule)}
+.topic-banner .eyebrow{margin:0 0 2mm;color:#CFE6D6;font-size:10pt;font-weight:bold;letter-spacing:.05em;text-transform:uppercase}
+.topic-banner h1{margin:0 0 1.5mm;color:#fff;font-size:28pt;font-weight:bold;line-height:1.04;hyphens:none;overflow-wrap:normal}
+.topic-banner .lo-subtitle{margin:0;color:#fff;font-size:12pt;font-style:italic;hyphens:none}
+h1,h2,h3,.panel-title,figcaption,th,.table-caption{hyphens:none;overflow-wrap:normal}
+h2,.section-title{margin:7mm 0 2.5mm;padding-bottom:1.3mm;color:var(--biology-green);border-bottom:1pt solid var(--biology-green);font-size:16pt;font-weight:bold}
+h3,.subsection-title{margin:5mm 0 2mm;color:var(--dark-green);font-size:13pt;font-weight:bold}
+p{margin:0 0 3mm}
+.panel{margin:4mm 0;padding:3mm 4mm;border:0.5pt solid var(--table-border);border-left:3pt solid var(--learning-blue);background:var(--blue-tint);break-inside:avoid}
+.panel-title{display:block;margin:0 0 2mm;color:var(--learning-blue);font-size:13pt;font-weight:bold}
+.panel-competency,.panel-outcome,.panel-definition,.panel-keyword,.panel-summary,.panel-glossary{border-left-color:var(--biology-green);background:var(--green-tint)}
+.panel-competency .panel-title,.panel-outcome .panel-title,.panel-definition .panel-title,.panel-keyword .panel-title,.panel-summary .panel-title,.panel-glossary .panel-title{color:var(--biology-green)}
+.panel-stop,.panel-look,.panel-reflection,.panel-aoi,.panel-context,.panel-misconception{border-left-color:var(--application-amber);background:var(--amber-tint)}
+.panel-stop .panel-title,.panel-look .panel-title,.panel-reflection .panel-title,.panel-aoi .panel-title,.panel-context .panel-title,.panel-misconception .panel-title{color:var(--application-amber)}
+.panel-challenge,.panel-extension,.panel-beyond{border-left-color:var(--enrichment-purple);background:var(--purple-tint)}
+.panel-challenge .panel-title,.panel-extension .panel-title,.panel-beyond .panel-title{color:var(--enrichment-purple)}
+.panel-safety{border-left-color:var(--safety-red);background:var(--red-tint)}
+.panel-safety .panel-title{color:var(--safety-red)}
+.panel-help,.panel-teacher,.panel-low-cost{border-left-color:var(--teacher-slate);background:var(--slate-tint)}
+.panel-help .panel-title,.panel-teacher .panel-title,.panel-low-cost .panel-title{color:var(--teacher-slate)}
+.panel-white-rule{border:0;border-left:3pt solid var(--learning-blue);background:#fff}
+.panel-practical{padding:0 4mm 3mm;background:#fff}
+.panel-practical .panel-title{display:block;margin:0 -4mm 3mm;padding:2mm 4mm;color:#fff;background:var(--learning-blue)}
+figure{margin:4mm 0;text-align:center;break-inside:avoid}
+figure img{max-width:100%;height:auto}
+figcaption{margin-top:2mm;color:var(--muted);font-size:10pt;text-align:left}
+figcaption strong{color:var(--biology-green)}
+.table-caption,table caption{margin:4mm 0 1.5mm;color:var(--biology-green);font-size:10pt;font-weight:bold;text-align:left}
+table{width:100%;max-width:146.8mm;border-collapse:collapse;table-layout:fixed;margin:0 0 4mm;font-size:10pt}
+th,td{border:.5pt solid var(--table-border);padding:1.3mm 1.5mm;vertical-align:top;overflow-wrap:anywhere}
+th{color:#fff;background:var(--biology-green);font-weight:bold;text-align:left}
+tbody tr:nth-child(even) td{background:var(--table-alternate)}
+.watch-it .media-grid,.watch-layout{display:grid;grid-template-columns:1fr 1fr;gap:4mm;align-items:start}
+.watch-it img,.watch-thumbnail img{max-width:100%;height:auto}
+.watch-it a,.watch-layout a{color:#1F4E9E;text-decoration:underline}
+.watch-it .watch-focus,.watch-focus{color:var(--muted);font-size:9pt}
+.watch-thumbnail{min-height:32mm;background:linear-gradient(135deg,#1E5B3C,#123D28);display:flex;align-items:center;justify-content:center}
+.play-icon{display:inline-block;color:white;font-size:28pt}
+.qr-placeholder{display:inline-flex;align-items:center;justify-content:center;width:22mm;height:22mm;border:1pt solid var(--table-border);font-size:9pt;color:var(--muted)}
+.page-footer,.footer{margin-top:10mm;padding-top:2mm;border-top:.5pt solid var(--table-border);color:var(--muted);font-size:9pt;display:flex;justify-content:space-between}
+.editorial-note{color:var(--muted);font-size:10pt;font-style:italic}
+@media print{html,body{background:#fff}.page,.book-page{margin:0;box-shadow:none;page-break-after:always}}

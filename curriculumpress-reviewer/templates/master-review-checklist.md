@@ -86,6 +86,14 @@ Use this as a coverage checklist. Mark `Pass`, `Issue`, `Not applicable` or `Not
 
 ## G. Figures, tables and media
 - [ ] Every figure visually inspected in original asset and page context
+- [ ] Asset class (photograph, raster diagram/text-heavy visual or vector) recorded
+- [ ] Source and post-crop pixel dimensions recorded for each raster
+- [ ] Final placed width/height in mm recorded; effective PPI calculated on both axes
+- [ ] Raster photographs meet 300 PPI internal floor; raster diagrams/line art/text-heavy visuals meet 600 PPI, or documented publisher exception with final proof
+- [ ] Vector artwork/live text remain vector in final PDF, or raster output checked against diagram floor
+- [ ] Figure labels at least 12 pt and legible at print size
+- [ ] Final PDF checked at actual print size, 100%, 200% and grayscale; 400% diagnostic only
+- [ ] Final PDF version/method recorded; missing evidence marked not verified, not pass
 - [ ] Anatomy/morphology/process/scale/orientation/labels/arrows accurate
 - [ ] Legends and colour conventions consistent within the work
 - [ ] Generated art is not misrepresented as a real photo/micrograph

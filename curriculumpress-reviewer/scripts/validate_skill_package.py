@@ -21,7 +21,14 @@ required = [
     "references/11-efficient-review-and-token-budget.md",
     "references/12-numbering-and-illustration-to-text-consistency.md",
     "references/13-url-and-online-resource-verification.md",
+    "references/14-investigation-report-and-results-review.md",
+    "references/15-figure-legibility-and-output-qa.md",
     "templates/master-review-checklist.md",
+    "templates/review-intake-template.md",
+    "templates/human-review-handoff.md",
+    "templates/review-cycle.md",
+    "templates/visual-review-checklist.md",
+    "templates/cross-document-consistency.csv",
     "templates/finding-template.md",
     "templates/review-report-template.md",
     "templates/findings-register.csv",
@@ -72,7 +79,8 @@ register_columns = {
     "templates/figure-to-text-audit-register.csv": {
         "Figure_ID", "Document", "Asset_Path_or_Identifier", "Approved_Brief_or_Description",
         "Caption_Text", "Brief_to_Image", "Caption_to_Image", "Prose_to_Image",
-        "Labels_Arrows_Legend", "Alt_Text_Match", "Rendered_Quality", "Inspection_Status"
+        "Labels_Arrows_Legend", "Alt_Text_Match", "Rendered_Quality", "Inspection_Status",
+        "Asset_Type", "Post_Crop_Pixel_Width", "Post_Crop_Pixel_Height", "Placed_Width_mm", "Placed_Height_mm", "Effective_PPI_X", "Effective_PPI_Y", "Resolution_Threshold_PPI", "Resolution_Gate", "Label_Size_pt", "Print_Size_Check", "PDF_100_Percent_Check", "PDF_200_Percent_Check", "PDF_400_Percent_Diagnostic", "Grayscale_Check", "Vector_Preservation_Check"
     },
     "templates/url-resource-audit-register.csv": {
         "URL_ID", "Occurrence_ID", "Source_File", "Location_or_Page", "Original_URL",
@@ -107,9 +115,48 @@ if "extract_url_inventory.py" not in skill:
 if "URL occurrences discovered" not in skill:
     errors.append("SKILL.md output instructions do not require URL discovery/verification coverage")
 
+# Cross-skill dependencies: Reviewer consumes Studio rules rather than copying them.
+studio_root = ROOT.parent / "curriculumpress-studio"
+for rel in (
+    "SKILL.md",
+    "references/24-coursebook-house-rules.md",
+    "references/25-project-space-and-file-governance.md",
+    "references/26-prompt-library-and-integration.md",
+    "prompts/PROMPT_LIBRARY.md",
+    "prompts/item-writer.html",
+    "prompts/lesson-plans-no-bv.html",
+    "prompts/uace_lessonplans_ncdc.html",
+    "prompts/uace-sow-no-bv.html",
+    "theme/tokens/design-tokens.json",
+    "theme/references/19-visual-design-system.md",
+    "theme/references/20-component-style-catalogue.md",
+    "references/20-figure-legibility-and-output-qa.md",
+    "scripts/figure_resolution.py",
+    "theme/references/22-page-layout-and-typesetting.md",
+):
+    if not (studio_root / rel).is_file():
+        errors.append(f"Missing sibling Studio dependency: {rel}")
+
+if "15-figure-legibility-and-output-qa.md" not in skill:
+    errors.append("SKILL.md does not route figure reviews to reference 15")
+if "20-figure-legibility-and-output-qa.md" not in skill:
+    errors.append("SKILL.md does not identify Studio reference 20")
+if "15-figure-legibility-and-output-qa.md" not in (ROOT / "references/07-figures-tables-media-and-rights-review.md").read_text(encoding="utf-8"):
+    errors.append("Figure review reference 07 does not route to the procedure")
+if "Effective_PPI_X" not in (ROOT / "templates/figure-to-text-audit-register.csv").read_text(encoding="utf-8"):
+    errors.append("Figure audit register lacks PPI fields")
+if "14-investigation-report-and-results-review.md" not in skill:
+    errors.append("SKILL.md does not route practical-result review to reference 14")
+if "Shared Studio standards (authoritative source)" not in skill:
+    errors.append("SKILL.md does not identify the sibling Studio rules as authoritative")
+if "Caladea 12 pt" in skill or "189 × 248 mm" in skill or "146.8 mm" in skill:
+    errors.append("SKILL.md duplicates theme tokens/house-style values; route to current Studio theme instead")
+if "Do not report absence of a literal puzzle as a defect" not in skill:
+    errors.append("SKILL.md does not recognise adaptive openings")
+
 if errors:
     print("FAIL")
     for item in errors:
         print("-", item)
     sys.exit(1)
-print("PASS: required files, Skill frontmatter, name and relative references")
+print("PASS: required Reviewer files, frontmatter, relative references and sibling Studio dependencies")

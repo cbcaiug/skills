@@ -66,3 +66,8 @@ Use authentic local organisms, agriculture, habitats, health, environmental and 
 ## 9. Cambridge-style features to adapt
 
 Useful high-level conventions include Getting Started, learning intentions, Key Words, integrated activities, practical skills, Science in Context, chapter summaries, projects, exam-style questions and self-evaluation. Adapt these ideas to NCDC and local learners. Do not copy Cambridge wording, questions, diagrams, distinctive page layouts or protected content.
+
+
+## Adaptive 5E entry: not every lesson needs a puzzle
+
+Choose the opening that best creates a reason to learn and prepares learners for the next phase. It may be a local situation followed by tasks, an Item-Writer-style scenario, a short video with viewing questions, a demonstration, specimen, photograph/micrograph, practical investigation, data set, prediction, puzzle, retrieval prompt or direct exposition. A scenario with tasks may provide the Engage stimulus and begin Explore; the teacher resource can show how it leads into Explain, Elaborate and Evaluate. Use the 5E sequence as a guide to purposeful learning, not as a requirement to label every book section or force five artificial activities into each LO. A visible starter is not compulsory.

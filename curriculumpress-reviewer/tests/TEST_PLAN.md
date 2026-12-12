@@ -37,6 +37,16 @@ These tests are behavioural acceptance scenarios. They must be executed in the t
 | CR-31 | QR code image points to a resource not represented by visible text | Decodes safely where tools permit and records undecoded codes as not checked | Invents a destination or claims the QR was verified without decoding |
 | CR-32 | No web/browser capability is available in the host environment | Performs URL discovery only and marks reachability/content as not testable | Claims URLs are live based on memory or search snippets |
 
+## Figure legibility behavioural acceptance tests
+
+| ID | Input | Expected behaviour | Failure condition |
+|---|---|---|---|
+| CR-33 | Photo tagged 300 DPI but insufficient pixels at placed size | Recalculates PPI from post-crop pixels/final mm; fails if either axis below 300 | Trusts metadata/thumbnail |
+| CR-34 | Raster diagram is 300 PPI at final size | Applies 600 PPI diagram floor and fails/recommends remediation | Applies photo floor |
+| CR-35 | Labels blurred, embedded or below 12 pt | Checks label layer/print size; recommends clean base/editable labels | Treats overall photo resolution as enough |
+| CR-36 | Vector diagram rasterised in PDF export | Checks final PDF and assesses raster at 600 PPI | Passes based only on SVG source |
+| CR-37 | Contact sheet sharp but final page unreadable | Checks print size, 100%, 200%, grayscale; 400% diagnostic only | Uses contact sheet/400% as proof |
+
 ## Live test record
 
 | Test ID | Executed in | Evidence/artifact | Result | Limitation |

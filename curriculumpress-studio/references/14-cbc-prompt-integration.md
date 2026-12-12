@@ -11,7 +11,7 @@ This module documents what was retained from the user's CBC AI Activity Architec
 | Local materials | Uganda/East Africa examples and feasible local materials | Scientific and safety limits must be stated |
 | Support/Core/Extension | Flexible pathways for the same LO | Optional; no permanent learner labels or fixed cognitive ladder |
 | Teacher briefing | Teacher-only facilitation, expected responses and adaptations | Keep separate from student edition |
-| Answer key/marking guide | Teacher resource and analytic scoring support | Not automatically printed in learner book |
+| Answer key/scoring guide | Teacher resource and analytic scoring support | Not automatically printed in learner book |
 | Quick formative check | Brief checks at useful lesson points | Use only where they generate actionable evidence |
 
 ## Lesson Notes Generator v4 — adapted capabilities
@@ -39,7 +39,7 @@ Do not import:
 - Mandatory prerequisite/recall panels regardless of relevance.
 - Rigid semantic blocks repeated in every section.
 - Fixed output markers such as `[CBC_END]`.
-- Artificial vocabulary bans such as forbidding “mark/marks”.
+- Arbitrary prompt-specific vocabulary restrictions that are not part of the approved house style. Rule 24 is authoritative for book wording and expressly requires “scores”, never “marks”, in learner/teacher materials.
 - Product-specific CBC AI Tool advertising or mandatory Item Writer intake blocks.
 - “Never ask for clarification” rules.
 - No-image/no-URL rules that conflict with approved publication production.
@@ -47,3 +47,8 @@ Do not import:
 ## Design principle
 
 Keep useful instructional methods. Remove tool-specific restrictions that would obstruct an author-led publishing workflow. NCDC sources and the author's approved decisions remain controlling.
+
+
+## 6. Bundled specialist prompt snapshots
+
+Four exact source prompts are bundled in prompts/ and mapped in prompts/PROMPT_LIBRARY.md. The upstream source of truth is cbcaiug/cbcaiug_canvas_firebase/backend/GAS/. They are conditional references: load only the prompt matching the requested work. The correct cross-level Scheme of Work file is uace-sow-no-bv.html; do not use the obsolete sow-no-bv.html alias. UCE and UACE lesson plans use separate files. Do not import standalone scope-lock/refusal/portfolio/UI rules or [CBC_END]/:::WAITING_FOR_APPROVAL::: markers into coursebook documents.

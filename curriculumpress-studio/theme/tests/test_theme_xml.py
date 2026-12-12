@@ -79,7 +79,7 @@ def test_specimen():
         check(len(panels) >= 25, f"expected many semantic panels, found {len(panels)}")
         for table, cell in panels:
             check(cell_shading(cell), "panel body has no background shading")
-            check((left_border_size(cell) or 0) >= 16, "panel left border is below 2 pt")
+            check((left_border_size(cell) or 0) >= 24, "panel left border is below 3 pt")
 
         # Body fragments must live inside the panel, not after it.
         content = json.loads(SAMPLE.read_text(encoding="utf-8"))
