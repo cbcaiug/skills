@@ -92,7 +92,16 @@ Every handoff must state:
 
 ## Discipline-specific specifications
 
-The general rules above apply to every project. Load a discipline-specific reference when the work needs specialised test methods. For Blender or Blender MCP projects, read [references/blender-testing.md](references/blender-testing.md) in full and apply its scene-integrity, render, file, MCP, and human visual-review guidance. Do not force Blender-specific checks onto non-Blender projects.
+The general rules above apply to every project. Load all required discipline-specific references before Phase 0, before any resume review, and before implementation.
+
+**For every Blender, 3D, animation, rendering, or Blender MCP project, you MUST read both of these references in full:**
+
+1. [references/blender-project-agents.md](references/blender-project-agents.md) — the canonical shared Blender workspace AGENTS.md. Apply it as the common Blender workspace instruction set. It defines workspace organisation, the mandatory read-only resume review and human approval gate, project-level AGENTS.md requirements, Blender/MCP safety, single-agent ownership, file protection and handoff rules. This file is intended to be copied as AGENTS.md into the user's shared Blender workspace root.
+2. [references/blender-testing.md](references/blender-testing.md) — the Blender-specific test methods, evidence requirements, technical validation and human visual-acceptance guidance.
+
+Do not assume that merely having these files in the skill folder means they have been read. Open and read both files. Also read the actual global/workspace/project AGENTS.md files that apply to the current project. A project-level AGENTS.md adds project-specific constraints; it does not replace the shared Blender rules.
+
+If the project is not a Blender/3D project, do not force Blender-specific checks or instructions onto it.
 
 ## Phase 0
 
@@ -106,17 +115,91 @@ Before implementation or production work:
 
 For an existing project being adopted mid-build, first inventory and verify the real state. Do not invent a Phase 0 history or retroactively claim tests were run.
 
+## Mandatory fresh-state resume review and human approval
+
+This gate applies to EVERY request to "proceed", "continue", "resume", "take over", or equivalent — including when an agent returns to its own previous conversation after a rate limit, timeout, context reset, or agent switch.
+
+**The request triggers a review. It is not permission to start implementation.**
+
+### Read the current instructions and project state
+
+Before selecting or performing the next task:
+
+1. Resolve and verify the actual project root from the current workspace/filesystem. Do not infer it from conversation history or model memory.
+2. Read all applicable current instruction files: global instructions, workspace/root AGENTS.md, discipline-specific AGENTS.md, and the current project's AGENTS.md. Do not assume parent instructions have been inherited; explicitly read the files. For Blender projects, the two references required above are mandatory.
+3. Freshly read the current on-disk project documents directly from the authoritative project workspace:
+   - tasks.md;
+   - handoff.md;
+   - relevant sections of plan.md and structure.md;
+   - testing/test-plan.md;
+   - pending entries in testing/user-tests.md;
+   - recent entries in testing/test-log.md.
+4. Verify the current project files and relevant artifact state. For a live application, Blender scene, device, database or external service, use safe read-only inspection to establish its current state.
+5. Verify freshness and identity where practical using the resolved file path, modification time, Git revision and/or file checksum. Metadata alone is not proof: read the actual current contents after checking identity.
+6. Do not substitute chat history, previous agent summaries, model memory, cached excerpts, prior tool outputs, stale search results, or a previously loaded document snapshot for fresh reads in this resume request.
+7. Reconcile the written handoff, task checklist, test records, on-disk artifacts and live application state. The project documents establish intended scope and task sequence; live state and artifacts provide independent evidence of actual progress.
+
+### Handle discrepancies explicitly
+
+If project records disagree with each other or with actual files/live state:
+
+- Stop before implementation or other mutation.
+- Perform only safe read-only verification.
+- Identify the specific conflicting files, revisions, timestamps or artifact facts.
+- Do not declare documents stale or prefer the agent's previous conversation simply because it conflicts with a freshly observed file.
+- If the discrepancy cannot be resolved from reliable current evidence, report BLOCKED and ask the user how to proceed.
+- Do not silently rewrite continuity records to make the discrepancy disappear.
+
+### Mandatory resume review report
+
+Before implementation, show the user a concise but evidence-based report containing:
+
+- Verified project root and target project/artifact.
+- Instruction files, skill and required references actually read, including source paths.
+- Current phase and task according to the freshly read project documents.
+- Completed, unfinished and blocked tasks.
+- Latest relevant agent-test results and pending human tests.
+- Actual live application/scene and on-disk artifact state, where applicable.
+- Current mutation owner and whether ownership has been released.
+- Any discrepancies, unavailable evidence or uncertainty.
+- The exact next task proposed, why it is next, and the intended files/assets/scenes/settings to be changed.
+- The test IDs and acceptance criteria that apply to the proposed task.
+
+End the report with:
+
+**STATUS: AWAITING HUMAN APPROVAL**
+
+Do not begin implementation or make project mutations during this review. This includes creating, modifying, deleting, moving or saving project files; changing an application/Blender scene; acquiring mutation ownership; rendering or exporting; or advancing project records as part of execution. Read-only inspection and presenting the report are allowed.
+
+The user's instruction "read this and proceed" triggers this review but does NOT waive the approval gate. Wait for clear approval of the proposed next action, such as "Approved, proceed." Approval applies only to the task and scope presented. If the target, consequences or scope materially change, present the revised proposal and obtain approval again.
+
+If a required instruction or project document cannot be freshly accessed, report BLOCKED. Do not proceed using conversation memory as a substitute.
+
+### After the user approves
+
+1. Re-read or revalidate the relevant project documents and artifacts to ensure the proposed state has not materially changed since the report.
+2. Confirm the intended application/session and target artifact.
+3. Acquire exclusive mutation ownership using the project's ownership protocol.
+4. Update task/handoff records to reflect work starting.
+5. Execute only the approved task and scope.
+6. Run the linked tests and append the actual results.
+7. Update continuity/testing records, create a checkpoint when appropriate, and explicitly release ownership before handoff.
+
+### Required stale-conversation regression check
+
+A previous agent may have stopped during P01 while other agents completed P02–P04 and released ownership. When the original agent returns — even in its old conversation — and is told "read this and proceed", it MUST freshly read the current project records, identify P05 as the proposed next task if the records and artifacts verify that state, report the evidence, and wait for human approval. Resuming P01 from its remembered conversation is a protocol failure.
+
 ## Session protocol
 
-**Starting a new multi-session project:** Phase 0 first, always, before implementation or production work.
+**Starting a new multi-session project:** Phase 0 first, always, before implementation or production work. Read applicable instructions and discipline-specific references before writing project documents.
 
-**On "proceed" or a handoff/resume request:** Read `tasks.md`, then `handoff.md`, then the relevant sections of `plan.md` and `structure.md`; inspect `test-plan.md`, pending entries in `user-tests.md`, and recent `test-log.md` entries. Find every unfinished task and required test. Verify the real project/application state where possible. Resume unfinished work first; do not repeat completed work merely because the new agent lacks chat history, but do not trust an old completion claim if the actual artifact contradicts it. Briefly state what is being resumed, then continue.
+**On "proceed" or a handoff/resume request:** Run the entire Mandatory fresh-state resume review and human approval gate above. Do not continue implementation until the user approves the proposed next action.
 
-**During work:** Update `tasks.md` when meaningful work starts, finishes or blocks. Run relevant tests as soon as a testable increment exists and append results to `test-log.md`. Update `user-tests.md` as soon as a human test is identified; do not wait until the end.
+**During approved work:** Update `tasks.md` when meaningful work starts, finishes or blocks. Run relevant tests as soon as a testable increment exists and append results to `test-log.md`. Update `user-tests.md` as soon as a human test is identified; do not wait until the end.
 
-**Before the session is likely to run out — do not wait to be asked:** update `tasks.md` and `handoff.md` to match the real state, append any completed test results, leave unfinished tests clearly pending, and deliver a checkpoint.
+**Before the session is likely to run out — do not wait to be asked:** update `tasks.md` and `handoff.md` to match the real state, append any completed test results, leave unfinished tests clearly pending, release ownership safely, and deliver a checkpoint.
 
-**Unexpected cutoff or rate limit:** The next agent must assume the prior agent may not have completed its last action or handoff. Inspect the live state and files before continuing. Never repeat potentially destructive actions simply because the log is incomplete.
+**Unexpected cutoff or rate limit:** The next agent must assume the prior agent may not have completed its last action or handoff. On resumption, apply the fresh-state review gate; never resume an old task from conversational memory or repeat a potentially destructive action merely because the log is incomplete.
 
 ## Shared-state and agent ownership
 
@@ -169,7 +252,7 @@ Applies to source/configuration files and production assets, not to the four cor
 | Human judgement/action is required | Add exact steps to `user-tests.md`; wait for the human result |
 | Test rerun | Append a new run entry; preserve previous results |
 | About to run out of room | Update `tasks.md` and `handoff.md`; record test state and checkpoint |
-| User says "proceed" | Read continuity + testing records, verify live state, resume unfinished work |
+| User says "proceed" | Freshly read instructions and project records, verify live state, present the proposed next task, and wait for human approval |
 | Editing an existing source/asset | Use an exact, verified narrow edit; preserve a backup for destructive asset changes |
 | Handing off to another agent | Release/verify shared-state ownership and leave an exact next action |
 | Unknown dependency/version/fact | Mark `[UNVERIFIED: reason]`; never guess |
