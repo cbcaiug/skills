@@ -1,8 +1,10 @@
 # Blender Testing Specification
 
-This reference extends the general build-continuity skill for Blender projects, including work performed through the MCP for Blender add-on. Read it whenever a project includes a .blend file, Blender scene, geometry, materials, rigging, animation, rendering, or Blender MCP automation.
+This reference extends the general build-continuity skill with technical test methods for Blender projects, including work performed through the MCP for Blender add-on.
 
-The goal is to let any authorised agent inspect the same project, verify what has actually been done, and safely continue after a handoff — without treating a successful tool call as proof that the finished 3D work is correct.
+For every Blender project, read this file together with [blender-project-agents.md](blender-project-agents.md) in full. The companion blender-project-agents.md is the canonical shared Blender workspace AGENTS.md and defines workspace rules, the mandatory read-only resume review, human approval before implementation, single-agent ownership, file safety and handoff procedures. This file defines the Blender-specific technical tests and evidence methods. Neither reference replaces the actual global/workspace/project AGENTS.md files; read those as well.
+
+The goal is to let any authorised agent inspect the same project, verify what has actually been done, and safely continue after a handoff — without treating a successful tool call as proof that the finished 3D work is correct. The fresh-state review and human approval gate must be completed before any project mutation, even when an agent resumes its own earlier conversation.
 
 ## 1. Operating model and safety
 
