@@ -9,6 +9,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+import zipfile
 
 from docx import Document
 from docx.shared import Pt
@@ -73,7 +74,7 @@ def test_specimen():
         for table in doc.tables:
             if len(table.rows) == 1 and len(table.columns) == 1:
                 cell = table.cell(0, 0)
-                if cell_shading(cell) or left_border_size(cell):
+                if cell_shading(cell) and (left_border_size(cell) or 0) >= 24:
                     panels.append((table, cell))
 
         check(len(panels) >= 25, f"expected many semantic panels, found {len(panels)}")
@@ -106,8 +107,10 @@ def test_specimen():
             for row in table.rows[1:]:
                 check(row_tag(row, "w:cantSplit"), "table row is not marked cantSplit")
 
-        # Image aspect ratio.
+        # Image aspect ratio and required alt text.
         for shape in doc.inline_shapes:
+            descr = shape._inline.docPr.get("descr") if shape._inline.docPr is not None else None
+            check(bool(descr and descr.strip()), "image missing alt text")
             blob = shape._inline.graphic.graphicData.pic.blipFill.blip.embed
             part = doc.part.related_parts[blob]
             from PIL import Image as PILImage
@@ -117,12 +120,77 @@ def test_specimen():
             placed = shape.width / shape.height
             check(abs(placed - source) / source < 0.02, "image aspect ratio was distorted")
 
+        # Every table declares a fixed width no greater than 147 mm.
+        for table in doc.tables:
+            tbl_w = table._tbl.tblPr.find(qn("w:tblW"))
+            check(tbl_w is not None and tbl_w.get(qn("w:type")) == "dxa", "table width is not explicit/fixed")
+            if tbl_w is not None and tbl_w.get(qn("w:w")):
+                check(int(tbl_w.get(qn("w:w"))) / 56.7 <= 147.1, "table exceeds 147 mm")
+
         result = subprocess.run(
             [PY, str(SCRIPTS / "validate_theme.py"), "--content", str(SAMPLE), str(out)],
             capture_output=True,
             text=True,
         )
         check(result.returncode == 0, f"validator rejected the specimen:\n{result.stdout}\n{result.stderr}")
+
+
+
+def test_current_authoring_templates():
+    """The shipped learner/teacher masters and native template files use Rule 24 formats."""
+    word = ROOT / "templates/word"
+    libre = ROOT / "templates/libreoffice"
+    required_word = [
+        word / "BioPress_Authoring_Master.docx",
+        word / "BioPress_Authoring_Master.dotx",
+        word / "BioPress_Teacher_Resource_Master.docx",
+        word / "BioPress_Teacher_Resource_Master.dotx",
+    ]
+    required_lo = [
+        libre / "BioPress_Authoring_Master.odt",
+        libre / "BioPress_Authoring_Master.ott",
+        libre / "BioPress_Teacher_Resource_Master.odt",
+        libre / "BioPress_Teacher_Resource_Master.ott",
+    ]
+
+    check(not list(word.glob("*_A4.*")), "A4 authoring masters must not be shipped; Rule 24 book trim is canonical")
+    check(not list(libre.glob("*_A4.*")), "A4 LibreOffice masters must not be shipped; Rule 24 book trim is canonical")
+
+    for path in required_word + required_lo:
+        check(path.is_file(), f"missing current authoring template: {path.relative_to(ROOT)}")
+        if not path.is_file():
+            continue
+        with zipfile.ZipFile(path) as archive:
+            check(archive.testzip() is None, f"invalid ZIP/OOXML package: {path.name}")
+            if path.suffix == ".dotx":
+                content_types = archive.read("[Content_Types].xml")
+                check(b"wordprocessingml.template.main+xml" in content_types,
+                      f"DOTX has incorrect main content type: {path.name}")
+            if path.suffix in (".odt", ".ott"):
+                check("mimetype" in archive.namelist(), f"ODF package missing mimetype: {path.name}")
+                mime = archive.read("mimetype")
+                if path.suffix == ".ott":
+                    check(mime == b"application/vnd.oasis.opendocument.text-template",
+                          f"OTT has incorrect mimetype: {path.name}")
+                else:
+                    check(mime == b"application/vnd.oasis.opendocument.text",
+                          f"ODT has incorrect mimetype: {path.name}")
+
+    for path in (
+        word / "BioPress_Authoring_Master.docx",
+        word / "BioPress_Teacher_Resource_Master.docx",
+    ):
+        if path.is_file():
+            result = subprocess.run(
+                [PY, str(SCRIPTS / "validate_theme.py"), str(path)],
+                capture_output=True, text=True,
+            )
+            check(result.returncode == 0, f"template failed Rule 24 validation: {path.name}\n{result.stdout}\n{result.stderr}")
+
+    pdf = ROOT / "templates/pdf/BioPress_Design_Specimen.pdf"
+    specimen_docx = ROOT / "templates/pdf/BioPress_Design_Specimen.docx"
+    check(pdf.is_file() and pdf.stat().st_size > 10_000, "missing or empty fixed PDF design specimen")
+    check(specimen_docx.is_file(), "missing editable DOCX design specimen")
 
 
 def test_detached_panel_is_rejected():
@@ -139,7 +207,7 @@ def test_detached_panel_is_rejected():
         borders = OxmlElement("w:tcBorders")
         left = OxmlElement("w:left")
         left.set(qn("w:val"), "single")
-        left.set(qn("w:sz"), "20")
+        left.set(qn("w:sz"), "24")
         left.set(qn("w:color"), "247E83")
         borders.append(left)
         tc_pr.append(borders)
@@ -166,9 +234,78 @@ def test_detached_panel_is_rejected():
         check(result.returncode != 0, "validator accepted a detached panel body")
 
 
+def test_width_and_title_guards():
+    sys.path.insert(0, str(SCRIPTS))
+    from house_style_builder import Book
+    book = Book("test footer")
+    try:
+        book.table("X", "Over-width table", ["A", "B"], [["1", "2"]], [80, 70])
+    except ValueError:
+        pass
+    else:
+        check(False, "builder accepted an over-width table")
+    try:
+        book.banner("BIOLOGY", "Two\nline topic title", "Subtitle")
+    except ValueError:
+        pass
+    else:
+        check(False, "builder accepted a multi-line fixed topic title")
+    try:
+        book.figure(str(ROOT / "samples/assets/F-TEST-01.png"), "T-1", "test", 80)
+    except ValueError:
+        pass
+    else:
+        check(False, "builder accepted a figure without alt text")
+
+
+def test_a4_profile():
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp) / "a4.docx"
+        subprocess.run(
+            [PY, str(SCRIPTS / "build_docx.py"), "--input", str(SAMPLE), "--output", str(out),
+             "--page-profile", "a4_working_proof"],
+            check=True, capture_output=True,
+        )
+        doc = Document(out)
+        section = doc.sections[0]
+        check(abs(section.page_width.mm - 210.0) < 0.3, "A4 profile page width is incorrect")
+        check(abs(section.page_height.mm - 297.0) < 0.3, "A4 profile page height is incorrect")
+        check(abs(section.left_margin.mm - 31.6) < 0.3, "A4 profile left margin is incorrect")
+        result = subprocess.run(
+            [PY, str(SCRIPTS / "validate_theme.py"), str(out)],
+            capture_output=True, text=True,
+        )
+        check(result.returncode == 0, f"validator rejected A4 profile:\n{result.stdout}\n{result.stderr}")
+
+
+def test_json_adapter_rejects_overwidth_table():
+    with tempfile.TemporaryDirectory() as tmp:
+        payload = Path(tmp) / "wide.json"
+        out = Path(tmp) / "wide.docx"
+        payload.write_text(json.dumps({
+            "metadata": {"title": "Width test"},
+            "blocks": [{
+                "type": "table", "caption": "Over-width", "headers": ["A", "B"],
+                "rows": [["1", "2"]], "widths_mm": [80, 70]
+            }]
+        }), encoding="utf-8")
+        result = subprocess.run(
+            [PY, str(SCRIPTS / "build_docx.py"), "--input", str(payload), "--output", str(out)],
+            capture_output=True, text=True,
+        )
+        check(result.returncode != 0, "JSON adapter silently shrank an over-width table")
+        check("redesign/split the table" in (result.stderr + result.stdout),
+              "JSON adapter does not explain the over-width table correction")
+
+
+
 def main():
     test_specimen()
+    test_current_authoring_templates()
     test_detached_panel_is_rejected()
+    test_width_and_title_guards()
+    test_a4_profile()
+    test_json_adapter_rejects_overwidth_table()
     if failures:
         print(f"FAILED: {len(failures)} XML regression check(s)")
         for failure in failures:

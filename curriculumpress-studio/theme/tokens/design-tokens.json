@@ -1,65 +1,88 @@
 {
   "theme_name": "CurriculumPress Biology",
-  "version": "1.0.0",
-  "status": "production design system; page trim profile remains provisional pending current NCDC/printer confirmation",
+  "version": "2.1.0",
+  "status": "Canonical Caladea house theme aligned to author-approved Rule 24; trim profile remains subject to current printer confirmation.",
   "page_profiles": {
-    "working_proof": {
-      "width_mm": 210,
-      "height_mm": 297,
-      "description": "A4 working proof; use for editing and reviewer circulation when no printer trim is confirmed."
-    },
-    "provisional_ncdc_metric_crown": {
+    "book_189x248": {
       "width_mm": 189,
       "height_mm": 248,
-      "description": "Provisional 189 x 248 mm portrait profile based on the earlier NCDC specification discussion. Confirm current applicability with NCDC and the printer before publication lock."
+      "margins_mm": {
+        "left": 21.2,
+        "right": 21.0,
+        "top": 19.0,
+        "bottom": 22.0
+      },
+      "text_width_mm": 146.8,
+      "description": "Author-approved coursebook page profile; the printable text width is kept below the 147 mm maximum."
+    },
+    "a4_working_proof": {
+      "width_mm": 210,
+      "height_mm": 297,
+      "margins_mm": {
+        "left": 31.6,
+        "right": 31.6,
+        "top": 25.0,
+        "bottom": 25.0
+      },
+      "text_width_mm": 146.8,
+      "description": "A4 working proof. The text column remains 146.8 mm so the same table-width house rule and layout proportions apply."
     }
   },
   "fonts": {
-    "body": "Arial",
-    "heading": "Arial",
-    "fallback": "Liberation Sans",
-    "body_size_pt": 10.5,
-    "caption_size_pt": 8.5,
-    "small_size_pt": 8.0
+    "body": "Caladea",
+    "heading": "Caladea",
+    "figure_label": "Caladea",
+    "fallback": "Liberation Serif",
+    "body_size_pt": 12,
+    "h1_size_pt": 16,
+    "h2_size_pt": 13,
+    "caption_size_pt": 10,
+    "small_size_pt": 9,
+    "figure_label_size_pt": 12
   },
   "colours": {
     "ink": "263238",
-    "muted": "5D6A6C",
+    "muted": "555555",
     "paper": "FFFFFF",
-    "border": "DCE3E5",
-    "neutral_panel": "E9EEF0",
-    "biology_green": "236B50",
-    "learning_teal": "247E83",
-    "application_amber": "D79A32",
-    "assessment_blue": "455B85",
-    "safety_red": "A94141",
-    "enrichment_purple": "68558A",
-    "teacher_slate": "59636E",
-    "green_tint": "EAF3EE",
-    "teal_tint": "E8F3F1",
-    "amber_tint": "FFF4DE",
-    "blue_tint": "EDF1F8",
-    "red_tint": "FBEAEA",
-    "purple_tint": "F2EFF8",
-    "slate_tint": "F1F3F5",
-    "white": "FFFFFF"
+    "border": "BFC9C2",
+    "neutral_panel": "F3F3F3",
+    "biology_green": "1E5B3C",
+    "dark_green": "123D28",
+    "learning_teal": "2B6A9E",
+    "application_amber": "B26A00",
+    "assessment_blue": "2B6A9E",
+    "safety_red": "A8281F",
+    "enrichment_purple": "5E4A9A",
+    "teacher_slate": "555555",
+    "green_tint": "EAF3EC",
+    "teal_tint": "EAF2F9",
+    "amber_tint": "FFF4DD",
+    "blue_tint": "EAF2F9",
+    "red_tint": "FCEBE9",
+    "purple_tint": "F0EDF8",
+    "slate_tint": "F3F3F3",
+    "table_alternate": "F7FAF8",
+    "white": "FFFFFF",
+    "orange_rule": "B26A00"
   },
   "semantic_components": {
     "chapter_opener": {
       "accent": "biology_green",
       "background": "biology_green",
       "text": "white",
-      "style": "strong chapter banner; white title; restrained hero image"
+      "style": "one-line fixed topic title; variable italic LO subtitle; orange bottom rule"
     },
     "competency": {
       "accent": "biology_green",
       "background": "green_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "learning_outcomes": {
       "accent": "biology_green",
       "background": "green_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "core_explanation": {
       "accent": "biology_green",
@@ -68,14 +91,16 @@
       "style": "white reading surface; green headings only"
     },
     "key_definition": {
-      "accent": "learning_teal",
-      "background": "neutral_panel",
-      "text": "ink"
+      "accent": "biology_green",
+      "background": "green_tint",
+      "text": "ink",
+      "style": "full_panel"
     },
     "key_vocabulary": {
-      "accent": "learning_teal",
-      "background": "paper",
-      "text": "ink"
+      "accent": "biology_green",
+      "background": "green_tint",
+      "text": "ink",
+      "style": "full_panel"
     },
     "recall": {
       "accent": "learning_teal",
@@ -85,15 +110,17 @@
     "getting_started": {
       "accent": "learning_teal",
       "background": "teal_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "explore": {
       "accent": "learning_teal",
       "background": "teal_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "think_predict": {
-      "accent": "learning_teal",
+      "accent": "application_amber",
       "background": "paper",
       "text": "ink",
       "style": "white with teal left rule"
@@ -101,18 +128,20 @@
     "pair_activity": {
       "accent": "learning_teal",
       "background": "teal_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "group_activity": {
       "accent": "learning_teal",
       "background": "teal_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "individual_activity": {
       "accent": "learning_teal",
       "background": "paper",
       "text": "ink",
-      "style": "teal label/side rule"
+      "style": "white with teal left rule"
     },
     "practical": {
       "accent": "learning_teal",
@@ -123,7 +152,8 @@
     "observations": {
       "accent": "biology_green",
       "background": "green_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "safety": {
       "accent": "safety_red",
@@ -131,86 +161,147 @@
       "text": "ink"
     },
     "low_cost_alternative": {
-      "accent": "learning_teal",
-      "background": "neutral_panel",
-      "text": "ink"
+      "accent": "teacher_slate",
+      "background": "slate_tint",
+      "text": "ink",
+      "style": "full_panel"
     },
     "worked_example": {
-      "accent": "assessment_blue",
-      "background": "blue_tint",
-      "text": "ink"
+      "accent": "learning_teal",
+      "background": "teal_tint",
+      "text": "ink",
+      "style": "full_panel"
     },
     "misconception": {
       "accent": "application_amber",
       "background": "amber_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "biology_in_context": {
       "accent": "application_amber",
       "background": "amber_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "scenario": {
+      "accent": "learning_teal",
+      "background": "teal_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "support": {
+      "accent": "teacher_slate",
+      "background": "slate_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "core": {
+      "accent": "learning_teal",
+      "background": "teal_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "extension": {
+      "accent": "enrichment_purple",
+      "background": "purple_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "check_understanding": {
+      "accent": "learning_teal",
+      "background": "teal_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "self_assessment": {
+      "accent": "learning_teal",
+      "background": "teal_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "reflection": {
       "accent": "application_amber",
       "background": "amber_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "topic_summary": {
+      "accent": "biology_green",
+      "background": "green_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "beyond_syllabus": {
+      "accent": "enrichment_purple",
+      "background": "purple_tint",
+      "text": "ink",
+      "style": "full_panel"
     },
     "aoi": {
       "accent": "application_amber",
       "background": "amber_tint",
       "text": "ink",
-      "style": "amber title banner; scenario panel; clear task/output sections"
-    },
-    "assessment": {
-      "accent": "assessment_blue",
-      "background": "blue_tint",
-      "text": "ink"
-    },
-    "check_understanding": {
-      "accent": "assessment_blue",
-      "background": "blue_tint",
-      "text": "ink"
-    },
-    "stop_think": {
-      "accent": "learning_teal",
-      "background": "paper",
-      "text": "ink",
-      "style": "white with teal left rule"
-    },
-    "self_assessment": {
-      "accent": "assessment_blue",
-      "background": "blue_tint",
-      "text": "ink"
-    },
-    "reflection": {
-      "accent": "assessment_blue",
-      "background": "blue_tint",
-      "text": "ink"
-    },
-    "topic_summary": {
-      "accent": "biology_green",
-      "background": "green_tint",
-      "text": "ink"
-    },
-    "beyond_syllabus": {
-      "accent": "enrichment_purple",
-      "background": "purple_tint",
-      "text": "ink"
-    },
-    "sequence_note": {
-      "accent": "learning_teal",
-      "background": "teal_tint",
-      "text": "ink"
+      "style": "full_panel"
     },
     "teacher_only": {
       "accent": "teacher_slate",
       "background": "slate_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "video_resource": {
       "accent": "learning_teal",
       "background": "teal_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "references": {
+      "accent": "biology_green",
+      "background": "paper",
+      "text": "ink",
+      "style": "white reading surface; green headings only"
+    },
+    "stop_think": {
+      "accent": "application_amber",
+      "background": "amber_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "assessment": {
+      "accent": "learning_teal",
+      "background": "teal_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "challenge": {
+      "accent": "enrichment_purple",
+      "background": "purple_tint",
       "text": "ink"
+    },
+    "need_help": {
+      "accent": "teacher_slate",
+      "background": "slate_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "look_closely": {
+      "accent": "application_amber",
+      "background": "amber_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "read_scenario": {
+      "accent": "learning_teal",
+      "background": "teal_tint",
+      "text": "ink",
+      "style": "full_panel"
+    },
+    "watch_it": {
+      "accent": "learning_teal",
+      "background": "teal_tint",
+      "text": "ink",
+      "style": "full_panel"
     },
     "table_header": {
       "accent": "biology_green",
@@ -218,8 +309,8 @@
       "text": "white"
     },
     "assessment_table_header": {
-      "accent": "assessment_blue",
-      "background": "assessment_blue",
+      "accent": "biology_green",
+      "background": "biology_green",
       "text": "white"
     },
     "figure_caption": {
@@ -228,67 +319,39 @@
       "text": "muted"
     },
     "glossary": {
-      "accent": "learning_teal",
-      "background": "neutral_panel",
-      "text": "ink"
-    },
-    "references": {
-      "accent": "biology_green",
-      "background": "paper",
-      "text": "ink"
-    },
-    "support": {
       "accent": "biology_green",
       "background": "green_tint",
-      "text": "ink"
-    },
-    "differentiation_a": {
-      "accent": "biology_green",
-      "background": "green_tint",
-      "text": "ink"
-    },
-    "core": {
-      "accent": "learning_teal",
-      "background": "teal_tint",
-      "text": "ink"
-    },
-    "differentiation_b": {
-      "accent": "learning_teal",
-      "background": "teal_tint",
-      "text": "ink"
-    },
-    "extension": {
-      "accent": "application_amber",
-      "background": "amber_tint",
-      "text": "ink"
-    },
-    "differentiation_c": {
-      "accent": "application_amber",
-      "background": "amber_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     },
     "score_guide": {
-      "accent": "assessment_blue",
-      "background": "blue_tint",
-      "text": "ink"
+      "accent": "learning_teal",
+      "background": "teal_tint",
+      "text": "ink",
+      "style": "full_panel"
     },
     "definition": {
-      "accent": "learning_teal",
-      "background": "neutral_panel",
-      "text": "ink"
+      "accent": "biology_green",
+      "background": "green_tint",
+      "text": "ink",
+      "style": "full_panel"
     },
     "enrichment": {
       "accent": "enrichment_purple",
       "background": "purple_tint",
-      "text": "ink"
+      "text": "ink",
+      "style": "full_panel"
     }
   },
   "layout_modes": {
-    "full_page": "For high-value, complex figures that need detailed labels; avoid forcing text into cramped sidebars.",
-    "half_page": "For a single structure/process diagram with short explanatory text above or below.",
-    "side_by_side": "For a compact illustration paired with concise explanation; prefer stable table/column layout over floating image anchors.",
-    "inline": "For small supporting visuals integrated near the first explanatory mention.",
-    "multi_panel": "For sequential stages, comparisons or paired specimens; panel labels should be consistent and captions shared or clearly panel-specific."
+    "full_page": "For high-value complex figures needing detailed labels; do not force text into cramped sidebars.",
+    "half_page": "For one structure/process image with concise explanatory text above or below.",
+    "side_by_side": "For compact images paired with concise text; use fixed-width tables or supported columns, not floating anchors.",
+    "inline": "For small visuals near first mention.",
+    "multi_panel": "For sequential stages, comparisons or paired specimens; use consistent panel identifiers and shared or panel-specific captions.",
+    "scenario_spread": "Scenario stimulus, learner tasks, evidence and response; choose only when appropriate.",
+    "activity_spread": "Task instructions, method, evidence and response space.",
+    "aoi_spread": "Topic-level integrated task; teacher-only holistic scoring grid remains separate."
   },
   "pagination": {
     "keep_short_paragraphs_together": true,
@@ -297,6 +360,36 @@
     "keep_table_rows_together": true,
     "repeat_table_header": true,
     "widow_orphan_control": true,
+    "suppress_heading_hyphenation": true,
     "split_long_paragraphs_at_semantic_boundaries": true
+  },
+  "table_rules": {
+    "maximum_width_mm": 147.0,
+    "preferred_width_mm": 146.8,
+    "column_widths_required": true,
+    "repeat_header": true,
+    "prevent_row_splitting": true,
+    "header_fill": "1E5B3C",
+    "alternate_fill": "F7FAF8",
+    "border": "BFC9C2"
+  },
+  "figure_rules": {
+    "label_font": "Caladea",
+    "label_size_pt": 12,
+    "max_insets_per_figure": 1,
+    "living_organism_or_apparatus_base_must_not_be_code_drawn": true,
+    "agent_must_not_generate_figure_base": true,
+    "headings_captions_are_document_text": true,
+    "alt_text_required": true
+  },
+  "banner": {
+    "background": "1E5B3C",
+    "title_colour": "FFFFFF",
+    "eyebrow_colour": "CFE6D6",
+    "bottom_rule": "B26A00",
+    "title_size_pt": 28,
+    "title_one_line_fixed_per_topic": true,
+    "subtitle_size_pt": 12,
+    "subtitle_italic": true
   }
 }

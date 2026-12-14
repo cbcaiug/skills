@@ -2,26 +2,26 @@
 
 ## 1. Canonical architecture
 
-theme/scripts/house_style_builder.py is the only document-rendering engine. It defines the Book API and reads theme/tokens/design-tokens.json as its single source of truth for typography, colours, semantic components, page profiles, table limits and banner settings.
+`theme/scripts/house_style_builder.py` is the only document-rendering engine. It defines the `Book` API and reads `theme/tokens/design-tokens.json` as its single source of truth for typography, colours, semantic components, page profiles, table limits and banner settings.
 
-theme/scripts/build_docx.py is a JSON/content-model adapter over that engine. theme/scripts/create_templates.py regenerates the learner/teacher DOCX/DOTX, ODT/OTT and design specimen from the shared renderer. It validates and translates structured blocks into Book calls. It must not have its own palette, page geometry, independent component styles or alternate DOCX rendering path. Direct Python scripts and the JSON interface must produce the same house style.
+`theme/scripts/build_docx.py` is a JSON/content-model adapter over that engine. `theme/scripts/create_templates.py` regenerates the learner/teacher DOCX/DOTX, ODT/OTT and design specimen from the shared renderer. It validates and translates structured blocks into `Book` calls. It must not have its own palette, page geometry, independent component styles or alternate DOCX rendering path. Direct Python scripts and the JSON interface must produce the same house style.
 
-Topic-specific authoring scripts may call Book, but they belong in the project workspace under 03 Production tools/Topic N.N build scripts and figures/, not in the reusable Skill ZIP.
+Topic-specific authoring scripts may call `Book`, but they belong in the project workspace under `03 Production tools/Topic N.N build scripts and figures/`, not in the reusable Skill ZIP.
 
 ## 2. Dependencies
 
 - Python 3.10+ (or compatible current Python 3).
-- python-docx and Pillow from theme/requirements.txt.
-- lxml for XML ordering/package-cleaning helpers.
-- LibreOffice Writer (soffice) for ODT/OTT/PDF export.
-- pdftoppm or an equivalent renderer for PDF page images.
-- Optional QR library specified by theme/requirements-optional.txt.
+- `python-docx` and `Pillow` from `theme/requirements.txt`.
+- `lxml` for XML ordering/package-cleaning helpers.
+- LibreOffice Writer (`soffice`) for ODT/OTT/PDF export.
+- `pdftoppm` or an equivalent renderer for PDF page images.
+- Optional QR library specified by `theme/requirements-optional.txt`.
 
 Use a virtual environment where appropriate. Do not bundle fonts; check Caladea in the actual runtime and disclose any approved serif fallback.
 
 ## 3. Book API and JSON adapter
 
-The canonical Book interface supports:
+The canonical `Book` interface supports:
 - Topic banner with fixed one-line topic title and variable italic LO subtitle.
 - H1/H2, rich-text paragraphs, labels and numbered/alphabetic/sub/bulleted/checkbox lists.
 - Semantic full-body panels, white-rule components and title-band practical components.
@@ -33,7 +33,7 @@ The canonical Book interface supports:
 
 The JSON adapter supports matching semantic blocks (paragraph, heading, list, panel/callout, table, figure, figure placeholder, video, source/link, page break, spacer, chapter opener and supported side-by-side layouts). Nested blocks must remain inside their semantic panel container.
 
-For a figure, require image_path, number, caption, width_mm where needed and meaningful alt_text. For a Watch it block, require the author-approved thumbnail and QR assets, title, channel/source and verified URL; include duration only when checked. The component is not a video player.
+For a figure, require `image_path`, `number`, `caption`, `width_mm` where needed and meaningful `alt_text`. For a Watch it block, require the author-approved thumbnail and QR assets, title, channel/source and verified URL; include duration only when checked. The component is not a video player.
 
 ## 4. Non-negotiable builder enforcement
 
@@ -51,40 +51,50 @@ For a figure, require image_path, number, caption, width_mm where needed and mea
 
 Build from a structured JSON file:
 
-    python3 theme/scripts/build_docx.py --input content.json --output /path/to/output.docx
+```bash
+python3 theme/scripts/build_docx.py --input content.json --output /path/to/output.docx
+```
 
 Select the optional proof profile explicitly when needed:
 
-    python3 theme/scripts/build_docx.py --input content.json --output /path/to/proof.docx --page-profile a4_working_proof
+```bash
+python3 theme/scripts/build_docx.py --input content.json --output /path/to/proof.docx --page-profile a4_working_proof
+```
 
-The default is book_189x248; A4 master files are not shipped.
+The default is `book_189x248`; A4 master files are not shipped.
 
 Validate and run tests:
 
-    python3 theme/scripts/validate_theme.py --content content.json /path/to/output.docx
-    python3 theme/scripts/validate_theme.py /path/to/learner-master.docx /path/to/teacher-master.docx
-    python3 theme/scripts/validate_theme.py /path/to/a4-proof.docx
-    python3 theme/tests/test_theme_xml.py
-    python3 scripts/validate_skill.py
-    python3 scripts/static_scenario_checks.py
-    python3 scripts/validate_prompt_library.py
+```bash
+python3 theme/scripts/validate_theme.py --content content.json /path/to/output.docx
+python3 theme/scripts/validate_theme.py /path/to/learner-master.docx /path/to/teacher-master.docx
+python3 theme/scripts/validate_theme.py /path/to/a4-proof.docx
+python3 theme/tests/test_theme_xml.py
+python3 scripts/validate_skill.py
+python3 scripts/static_scenario_checks.py
+python3 scripts/validate_prompt_library.py
+```
 
 Export companion formats from the DOCX master:
 
-    bash theme/scripts/export_formats.sh /path/to/output.docx /path/to/exports
+```bash
+bash theme/scripts/export_formats.sh /path/to/output.docx /path/to/exports
+```
 
 Render pages for visual inspection:
 
-    bash theme/scripts/render_and_inspect.sh /path/to/output.docx /path/to/rendered
+```bash
+bash theme/scripts/render_and_inspect.sh /path/to/output.docx /path/to/rendered
+```
 
 ## 6. Tests and specimen assets
 
-theme/scripts/create_templates.py regenerates the learner and teacher DOCX/DOTX and ODT/OTT masters in the canonical 189 × 248 mm book profile, plus the component design specimen. A4 is an optional JSON proof profile, not a separately shipped authoring master. theme/samples/biopress-component-specimen.json exercises semantic components, tables, images, nested panel bodies, a Watch it mock-up and links. The corresponding theme/samples/assets/ assets are synthetic test fixtures only; they are not coursebook illustrations or real media. The abstract geometric image does not depict a living thing or apparatus and is used solely to test image placement/alt text.
+`theme/scripts/create_templates.py` regenerates the learner and teacher DOCX/DOTX and ODT/OTT masters in the canonical 189 × 248 mm book profile, plus the component design specimen. A4 is an optional JSON proof profile, not a separately shipped authoring master. `theme/samples/biopress-component-specimen.json` exercises semantic components, tables, images, nested panel bodies, a Watch it mock-up and links. The corresponding `theme/samples/assets/` assets are synthetic test fixtures only; they are not coursebook illustrations or real media. The abstract geometric image does not depict a living thing or apparatus and is used solely to test image placement/alt text.
 
-The XML regression suite checks full-panel shading/borders/body nesting, fixed widths, page profiles, Caladea, no-hyphenation, alt text, image aspect ratio, table header repetition, row integrity, Watch it relationships and deliberate failure cases. validate_theme.py checks the produced DOCX XML and optional content model. Package validators check references/prompts/templates and Python syntax.
+The XML regression suite checks full-panel shading/borders/body nesting, fixed widths, page profiles, Caladea, no-hyphenation, alt text, image aspect ratio, table header repetition, row integrity, Watch it relationships and deliberate failure cases. `validate_theme.py` checks the produced DOCX XML and optional content model. Package validators check references/prompts/templates and Python syntax.
 
 A passing XML test is not proof of scientific accuracy, rights clearance, accessibility or visual quality. Render and inspect every page before calling a document complete.
 
 ## 7. Quick/AWS distribution strategy
 
-The reusable Skill package keeps all editorial rules, prompt references, house-style templates, builders, tests and validators. For a size-limited upload, omit reproducible output caches only: theme/samples/output/, __pycache__/, bytecode, temporary renders and logs. Never remove references/24–26, prompts/, token files, Word/LibreOffice master templates, the shared renderer, JSON adapter, required tests, validators or practical/report templates.
+The reusable Skill package keeps all editorial rules, prompt references, house-style templates, builders, tests and validators. For a size-limited upload, omit reproducible output caches only: `theme/samples/output/`, `__pycache__/`, bytecode, temporary renders and logs. Never remove `references/24–26`, `prompts/`, token files, Word/LibreOffice master templates, the shared renderer, JSON adapter, required tests, validators or practical/report templates.

@@ -1,6 +1,6 @@
 # 20 — Semantic component style catalogue
 
-../tokens/design-tokens.json contains the definitive component mapping. The following catalogue explains their instructional purpose and expected presentation. It preserves the older BioPress component breadth but maps it onto the author-approved Caladea/green-orange house design.
+`../tokens/design-tokens.json` contains the definitive component mapping. The following catalogue explains their instructional purpose and expected presentation. It preserves the older BioPress component breadth but maps it onto the author-approved Caladea/green-orange house design.
 
 | Component | Primary presentation | Purpose / use |
 |---|---|---|
@@ -34,7 +34,7 @@
 | Activity of Integration | Pale amber full panel | Topic-level integrated task; teacher RACE grid kept separate |
 | Score guide | Pale blue full panel or green-header table | Teacher-facing assessment guidance, unless inclusion is approved |
 | Teacher only | Pale grey full panel | Facilitation, answers, misconceptions and teacher protocols |
-| Video / Watch it | Pale blue full panel | Clickable thumbnail, author-supplied clickable QR, title/channel/verified duration/link and viewing purpose |
+| Video / Watch it | Pale blue full panel | Clickable thumbnail, author-supplied clickable QR, title/channel/duration/link and viewing purpose |
 | Standard comparison table | White body, green header | Comparison/classification/reference |
 | Assessment/data table | White body, green or token-specific header | Measurements, processed data and assessment evidence |
 | Figure/caption | White surface, green figure number and muted caption | Scientific figure with alt text and rights/accuracy checks |
@@ -42,10 +42,10 @@
 
 ## Component implementation
 
-- A full-panel component is a whole-body container, not a decorated heading. All nested paragraphs, lists, subheadings, tables, figures and links stay inside the shaded/bordered cell.
+- A full-panel component is a **whole-body container**, not a decorated heading. All nested paragraphs, lists, subheadings, tables, figures and links stay inside the shaded/bordered cell.
 - Use the 3 pt accent left border and token colour/background. Keep short panels together; allow long panels to split only at logical points when explicitly configured.
 - White-rule components use a white body and accent rule. Practical components use a coloured title band with a white procedure surface.
-- Preserve all older semantic components that remain useful. Do not collapse distinct meanings into one generic callout style merely to reduce code.
+- Preserve all older semantic components that remain useful. Do not collapse distinct meanings into one generic “callout” style merely to reduce code.
 - Component titles are human-readable, not internal token names. Ensure heading hierarchy remains logical for screen readers and document navigation.
 - A component is optional unless the LO, assessment guidance or author-approved outline makes it relevant. Do not force a recall box, puzzle, table, video, practical, differentiation pathway or scenario into every LO.
 
@@ -57,6 +57,7 @@
 - A different colour for the same semantic component between documents.
 - Colour-only distinctions, saturated page backgrounds, tiny text or shrinking a table to conceal overflow.
 - Labelling a thumbnail/link/QR as an embedded player.
+
 
 ## Panel title typography
 
