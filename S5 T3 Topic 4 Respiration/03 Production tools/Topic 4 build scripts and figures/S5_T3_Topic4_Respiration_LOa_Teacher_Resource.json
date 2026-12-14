@@ -1,0 +1,705 @@
+{
+  "metadata": {
+    "title": "Biology S5 Topic 4 Respiration — Teacher resource, LO (a) (DRAFT v0.1)",
+    "footer_text": "Biology S5 | Topic 4 Respiration | Teacher resource, LO (a) | DRAFT v0.1",
+    "page_profile": "book_189x248"
+  },
+  "blocks": [
+    {
+      "type": "chapter_opener",
+      "eyebrow": "BIOLOGY · SENIOR FIVE · TERM THREE",
+      "topic_title": "Respiration",
+      "subtitle": "Teacher resource | Learning outcome (a)"
+    },
+    {
+      "type": "panel",
+      "kind": "competency",
+      "title": "COMPETENCY AND LEARNING OUTCOME",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Competency: The learner appreciates how living organisms generate cellular energy, by analysing respiratory processes and the chemical breakdown of food within cells, to make informed decisions that promote good health and wellbeing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Learning outcome (a): examine the relationship between the structure of the mitochondrion and the stages of cellular respiration in living organisms. (u, s)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Depth note: (Details of biochemistry are not required). Complexity: Medium. Expected abilities: (a) describe mitochondrial structure; (b) relate the structure of the mitochondrion to its functions and stages of cellular respiration. Mastery indicators: (i) relates stages to structure; (ii) describes ATP production stages; (iii) describes energy release from ATP."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "1 Suggested lesson sequence"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is optional facilitation guidance, not a claim that one lesson sequence is mandatory. The 8 periods allocated to LO (a) are planned as four 80-minute double lessons. Planning assumptions used for this project: one period is 40 minutes; a double lesson is two consecutive periods (80 minutes); four periods are taught per week, normally as two double lessons. Under these assumptions the whole topic (30 periods) is 1,200 minutes, or 15 double lessons, or 7.5 instructional weeks. These are planning assumptions for this timetable, not universal NCDC requirements."
+    },
+    {
+      "type": "paragraph",
+      "text": "The four formal 80-minute double-lesson plans, in the project’s UACE lesson-plan format, are a separate deliverable and are not included in this draft. The overview below shows how the learner notes fit the four double lessons."
+    },
+    {
+      "type": "table",
+      "number": "T1",
+      "caption": "Suggested lesson sequence for LO (a): four 80-minute double lessons",
+      "headers": [
+        "Double lesson",
+        "5E phase",
+        "Key content and activities",
+        "Learner evidence"
+      ],
+      "rows": [
+        [
+          "Double lesson 1 (periods 1–2)",
+          "Engage; Explain",
+          "Diagnostic retrieval in pairs, five questions, 8–10 minutes (learner Section 1). If answers to question 1 or 3 are weak, give a 2-minute picture-based correction; if question 5 is weak, flag it for re-retrieval before oxidative phosphorylation. Explain the difference between breathing and cellular respiration (Section 2). Why cells need ATP; kinds of cell work; heat is always released (Section 3).",
+          "Completed retrieval answers; corrected statements of why cells need ATP."
+        ],
+        [
+          "Double lesson 2 (periods 3–4)",
+          "Explain; Elaborate",
+          "ATP structure (adenine, ribose, three phosphate groups) and hydrolysis as an overall exergonic reaction; ATP is a short-term carrier (Section 4). Activity 4.1.1 ATP ledger cards. Two ways ATP is made: substrate-level and oxidative phosphorylation; ATP synthase and chemiosmosis; link to the light-dependent stage (Section 5). Watch it: ATP in Use (optional).",
+          "Completed ATP–ADP cycle; corrected statement; ledger cards completed."
+        ],
+        [
+          "Double lesson 3 (periods 5–6)",
+          "Explore; Explain",
+          "The mitochondrion in a real image: observation and inference; measuring with a scale bar (Section 6). Activity 4.1.2 Read a real micrograph (drawing, scale-bar measurement, I can see / I infer record). Structure and stage: outer membrane, inner membrane, cristae, intermembrane space, matrix, cytoplasm (Section 7); Table 4.1.",
+          "Annotated drawing; scale-bar calculation; observe/infer record; observation checklist."
+        ],
+        [
+          "Double lesson 4 (periods 7–8)",
+          "Explain; Elaborate; Evaluate",
+          "Map of the four stages (Table 4.2; Fig. 4.5) and the three tracking questions (Section 8). Putting it together (Section 9). Activity 4.1.3 Structure–stage concept map; Activity 4.1.4 Where do things go? Challenge: cristae and thylakoids. Check your understanding A–E, including Item 4.1 (about 15 minutes).",
+          "Concept map scored against Table T4; completed sort; Check your understanding responses; self-assessment checklist completed."
+        ]
+      ],
+      "widths_mm": [
+        24.0,
+        20.0,
+        66.8,
+        36.0
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "2 Prior learning"
+    },
+    {
+      "type": "paragraph",
+      "text": "Syllabus coverage is not proof that learners were taught the content or remember it. Use the diagnostic retrieval in learner Section 1 to decide what is revisited. Do not reteach Senior Three or Senior Five Term One cell biology in full.",
+      "size_pt": 10
+    },
+    {
+      "type": "table",
+      "number": "T2",
+      "caption": "Earlier learning and how LO (a) uses it",
+      "headers": [
+        "Earlier learning (NCDC)",
+        "Use in LO (a)",
+        "Status"
+      ],
+      "rows": [
+        [
+          "S1 T1 Topic 1.1 Introduction to Biology",
+          "Respiration as a life process; all living cells respire, including plant cells.",
+          "Retrieve"
+        ],
+        [
+          "S1 T1 Topic 1.2 Cells",
+          "Cells seen under a light microscope; functions of parts. Assume only the name of the mitochondrion and its link with energy; the syllabus wording does not name the mitochondrion.",
+          "Retrieve (weak)"
+        ],
+        [
+          "S3 T1 Topic 5.1 Gaseous Exchange",
+          "Breathing and inhaled/exhaled air; used to separate breathing from cellular respiration.",
+          "Retrieve"
+        ],
+        [
+          "S3 T1 Topic 5.2 Aerobic and Anaerobic Respiration",
+          "Importance, process, site, word equations, anaerobic respiration in humans, plants and yeast; the retrieval starter. Do not repeat the Senior Three practicals.",
+          "Retrieve"
+        ],
+        [
+          "S3 T1 Topic 6.1 Excretion in Animals",
+          "Carbon dioxide as an excretory product; carbon dioxide is released by decarboxylation.",
+          "Reinforce"
+        ],
+        [
+          "S5 T1 Cell Biology",
+          "Ultrastructure from images and diagrams; magnification and scale bars; enzyme mechanisms. The mitochondrion is revisited, not newly introduced; scale-bar measurement is reinforced here.",
+          "Reinforce — do not reteach"
+        ],
+        [
+          "S5 T2 Nutrition in Plants",
+          "Chloroplast ultrastructure; ATP and NADPH in the light-dependent stage. Chemiosmosis is retrieved before learner Section 5; cristae and thylakoids are compared in the Challenge.",
+          "Retrieve, then reinforce"
+        ],
+        [
+          "S5 T2 Transport in Humans",
+          "Oxygen and carbon dioxide transport; supports the treatment of oxygen as the final electron acceptor.",
+          "Retrieve"
+        ]
+      ],
+      "widths_mm": [
+        41.0,
+        73.8,
+        32.0
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "3 Expected responses to activities"
+    },
+    {
+      "type": "paragraph",
+      "text": "Expected responses are indicative. Accept any biologically correct wording that shows the same idea.",
+      "size_pt": 10
+    },
+    {
+      "type": "table",
+      "number": "T3",
+      "caption": "Expected responses to activities and teacher follow-up",
+      "headers": [
+        "Activity",
+        "Expected responses",
+        "Teacher follow-up"
+      ],
+      "rows": [
+        [
+          "4.1.1 ATP ledger cards",
+          "Cycle: ATP → ADP + Pi (energy used for cell work) → ATP (energy from respiration). Named cell activity: any from learner Section 3, e.g. active transport, muscle contraction, protein synthesis. Corrected statement, e.g. ‘Hydrolysis of ATP to ADP + Pi is an overall exergonic reaction; the energy released supplies energy for cell activities.’",
+          "Probe: why is it wrong to say that the phosphate bond releases energy? Check the ‘energy store’ wording; reinforce that fat, glycogen and starch are the stores."
+        ],
+        [
+          "4.1.2 Read a real micrograph",
+          "I can see: outer boundary (double membrane); folds of the inner membrane (cristae); matrix; other cell structures. I infer: folding increases surface area; ATP synthase is not visible in an ordinary thin-section TEM. Drawing follows the Senior Five Term One rules. Measurement: length of mitochondrion on the image ÷ length of scale bar × 50 nm; for example, a mitochondrion measuring 40 mm with a 10 mm scale bar gives 4 × 50 nm = 200 nm.",
+          "Check units (1 µm = 1,000 nm). Values may fall below 1.5–10 µm because a thin section cuts through only part of a mitochondrion; accept a reasoned explanation. Check that inferences have not been recorded as observations."
+        ],
+        [
+          "4.1.3 Structure–stage concept map",
+          "All 14 nodes used with at least eight labelled links. Correct links include: cytoplasm is the site of glycolysis; matrix is the site of the link reaction and Krebs cycle; inner membrane is the site of oxidative phosphorylation; cristae increase surface area for the electron transport chain and ATP synthase; intermembrane space builds up the proton gradient; proton gradient drives ATP synthase; ATP releases energy for cell work.",
+          "Score against Table T4. Look for the absence of ‘all stages occur in the mitochondrion’. During the gallery walk, expect one clear link and one suggested link per map."
+        ],
+        [
+          "4.1.4 Where do things go?",
+          "Pyruvate enters through both membranes into the matrix (link reaction). Oxygen enters and is used at the inner membrane (oxidative phosphorylation). Carbon dioxide leaves; it is released in the matrix (link reaction and Krebs cycle). ATP is made in the mitochondrion and leaves to the cytoplasm for cell work. Only pyruvate crosses two membranes.",
+          "Probe: why does ATP leave the mitochondrion? (For cell activities in the cytoplasm.) Check that the stage is named for each label. Glycolytic NADH is not part of this sort."
+        ]
+      ],
+      "widths_mm": [
+        24.0,
+        78.8,
+        44.0
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "panel",
+      "kind": "teacher_only",
+      "title": "Facilitating Activity 4.1.2 — measuring with a scale bar",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Check that the scale bar and the mitochondrion are printed at a readable size on the same copy, or are viewed together on the same screen.",
+            "Learners measure the scale bar and the structure with the same ruler on the same copy (or with the length tool of an image viewer). Using different copies or zoom levels invalidates the calculation.",
+            "Method: real length = length of structure on the image ÷ length of scale bar on the image × value of the scale bar. Worked frame: image length ÷ scale bar length × scale bar value.",
+            "Ask learners to show the working, the unit at every stage and a final conversion where needed (1000 nm = 1 µm). Accept rounding to one or two significant figures and a tolerance of about ± half the smallest division of the ruler.",
+            "The worked example in learner Section 6 is an illustration of the method; it is not a measurement of Fig. 4.3. Learners must measure the printed Fig. 4.3 themselves.",
+            "If a learner asks why their value is smaller than 1.5–10 µm, explain that a thin section shows one plane through the organelle, so an individual profile may be shorter than the whole organelle."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "observations",
+      "title": "Observation checklist — Activity 4.1.2 (NCDC assessment a)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Observe listening and equal contribution, and the sorting and analysis of information on structures, during the group task. Tick what is observed.",
+          "size_pt": 10
+        },
+        {
+          "type": "list",
+          "style": "box",
+          "items": [
+            "Contributes to the group discussion and listens to others’ ideas.",
+            "Records at least three features in ‘I can see’.",
+            "Places explanations in ‘I infer’ rather than in ‘I can see’.",
+            "Draws with a sharp pencil, clean continuous lines and no shading.",
+            "Labels with straight label lines, and writes a title.",
+            "Measures the scale bar and the structure in the same units.",
+            "Shows working for the scale-bar calculation and gives the unit.",
+            "Suggests a reason for the folding of the inner membrane."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Concept-map criteria (Activity 4.1.3; NCDC assessment c). Score each map out of 8 scores using Table T4, and use the same criteria for oral feedback. Whole-number scores only.",
+      "size_pt": 10
+    },
+    {
+      "type": "table",
+      "number": "T4",
+      "caption": "Concept-map scoring criteria (Activity 4.1.3)",
+      "headers": [
+        "Criterion",
+        "2 scores",
+        "1 score"
+      ],
+      "rows": [
+        [
+          "Stage–site links accurate",
+          "All four stages linked to the correct site (glycolysis–cytoplasm; link reaction–matrix; Krebs cycle–matrix; oxidative phosphorylation–inner membrane/cristae).",
+          "Two or three stages linked to the correct site."
+        ],
+        [
+          "Structure–function links",
+          "At least two correct links, e.g. cristae increase surface area; inner membrane holds the electron transport chain and ATP synthase; intermembrane space accumulates protons; matrix contains the soluble enzymes.",
+          "One correct link."
+        ],
+        [
+          "Labelled linking verbs",
+          "At least eight links, each labelled with one of the given linking verbs (is the site of; increases; builds up; drives; releases).",
+          "Most links labelled, or fewer than eight links."
+        ],
+        [
+          "Absence of misconceptions",
+          "No misconception, e.g. no link placing glycolysis in the mitochondrion or ATP synthase on a TEM.",
+          "One minor slip that does not change the meaning of the map."
+        ]
+      ],
+      "widths_mm": [
+        38.0,
+        56.0,
+        52.8
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "4 Misconceptions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Check for these ideas during questioning and in learners’ maps, drawings and answers. Each correction points back to the section of the learner notes that addresses it.",
+      "size_pt": 10
+    },
+    {
+      "type": "table",
+      "number": "T5",
+      "caption": "Diagnostic and corrective guidance",
+      "headers": [
+        "Candidate misconception",
+        "Diagnostic clue",
+        "Correction"
+      ],
+      "rows": [
+        [
+          "Respiration is the same as breathing.",
+          "Describes gas exchange or lung movements when asked what respiration is.",
+          "Learner Section 2: breathing moves air; cellular respiration transfers energy in every living cell."
+        ],
+        [
+          "Mitochondria make energy.",
+          "Writes ‘mitochondria produce energy’ in captions or answers.",
+          "Mitochondria transfer energy to ATP; energy is transferred, not made. Use ‘transfers energy to ATP’."
+        ],
+        [
+          "Energy is released when the phosphate bond in ATP breaks.",
+          "Corrected statement still says the bond releases energy.",
+          "Learner Section 4: breaking a bond needs energy; hydrolysis is exergonic overall because ADP + Pi are at lower free energy."
+        ],
+        [
+          "ATP is a long-term store of energy, or a rechargeable battery.",
+          "Says cells store energy as ATP; repeats the battery analogy.",
+          "ATP is a short-term carrier, regenerated continuously; fat, glycogen and starch are the stores (Section 4). Taylor et al. (1997, p. 265) use the battery analogy — correct it if quoted."
+        ],
+        [
+          "All stages of aerobic respiration take place in mitochondria.",
+          "Map links glycolysis to the matrix; Item 4.1(d) wrong.",
+          "Glycolysis takes place in the cytoplasm: its enzymes are there and no membrane is needed (Section 8, Table 4.2)."
+        ],
+        [
+          "Cristae are folds of the outer membrane, or separate sacs.",
+          "Drawing shows folds on the outside or separate ovals inside.",
+          "Compare Fig. 4.2 with Fig. 4.4: cristae are folds of the inner membrane, continuous with it."
+        ],
+        [
+          "ATP synthase can be seen in an ordinary TEM.",
+          "Labels ATP synthase on Fig. 4.2 or Fig. 4.3.",
+          "ATP synthase is labelled only on Fig. 4.4. Its heads are seen only in specially prepared membrane samples, not in thin sections (Section 6)."
+        ],
+        [
+          "All cells have mitochondria; bigger cells have more.",
+          "Makes an overgeneralised statement about cell number.",
+          "Bacterial cells have none; the number varies with the cell’s ATP demand — keep the statement qualitative (Section 6)."
+        ],
+        [
+          "Plants respire only in the dark.",
+          "Says plants photosynthesise by day and respire at night.",
+          "Every plant cell respires continuously; in daylight photosynthesis may be faster than respiration (Section 2)."
+        ],
+        [
+          "Copies the older ‘high-energy bond’ wording from a textbook.",
+          "Writes ‘high-energy phosphate bond’ in notes.",
+          "Correct using learner Section 4: ATP hydrolysis is an overall exergonic reaction. Simpkins & Williams (1992, p. 85) and Taylor et al. (1997, p. 265) use the older wording; do not present it as current."
+        ]
+      ],
+      "widths_mm": [
+        42.0,
+        44.0,
+        60.8
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "5 Inclusion and low-resource settings"
+    },
+    {
+      "type": "panel",
+      "kind": "support",
+      "title": "SUPPORT AND ACCESS",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "For support, give a partly labelled tracing of Fig. 4.2 so that learners complete the labels rather than starting from a blank page.",
+            "Provide a word bank: outer membrane; inner membrane; cristae; matrix; intermembrane space; scale bar.",
+            "Give the measurement frame: image length ÷ scale bar length × scale bar value.",
+            "Give sentence starters for the observe/infer record: ‘I can see …’ and ‘I infer that … because …’.",
+            "Enlarge Fig. 4.2 and Fig. 4.3 (A3) for learners with low vision; read out the alt text of each figure.",
+            "In groups of three, suggest roles: reader, measurer, recorder. Rotate roles next lesson.",
+            "Accept oral answers or drawings for Check your understanding D from learners who find extended writing difficult."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "low_cost_alternative",
+      "title": "LOW-COST ALTERNATIVE",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "No microscope is needed: Activities 4.1.2 and 4.1.4 are image analysis, not microscopy. Photocopied enlargements of Fig. 4.2 and Fig. 4.3 are sufficient.",
+            "If printing is limited, project the image and let groups in turn measure it at the board, or measure it on a shared screen using the length tool of an image viewer.",
+            "Offline alternative for Watch it: use Fig. 4.1 and Activity 4.1.1 instead. The video is optional; the URL is printed so it can be opened later.",
+            "In very large classes, run Activity 4.1.3 individually and use the concept maps as a peer-check in pairs before the gallery walk."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "safety",
+      "title": "SAFETY",
+      "body": "No wet practical is required in LO (a); standard classroom safety applies. Keep device cables safe when learners measure images on a screen. Keep the image credits in place whenever a figure is enlarged or photocopied."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "6 Answers: Check your understanding"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "A Quick questions"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "size_pt": 10,
+      "items": [
+        "Any two of: breathing is the movement of air into and out of the lungs (ventilation), while cellular respiration is a series of enzyme-controlled reactions in cells; breathing exchanges gases, while cellular respiration transfers energy to ATP; every living cell respires, while breathing occurs only in organisms with lungs or another ventilation mechanism.",
+        "Adenine, ribose and three phosphate groups. A phosphate group is removed, leaving ADP + Pi.",
+        "ATP + H₂O → ADP + Pi. The reaction is exergonic overall because the products, ADP and Pi, are at a lower free energy than ATP, so energy is released overall. Accept: ‘energy is released overall’. Do not accept: ‘energy is released because the phosphate bond breaks’.",
+        "ATP is used and regenerated continuously; cells hold only small amounts; fat, glycogen and starch are the stores; ATP carries energy from respiration to cell activities on demand.",
+        "(a) cytoplasm (cytosol); (b) mitochondrial matrix; (c) mitochondrial matrix; (d) inner mitochondrial membrane (cristae).",
+        "Any two features with an explanation, e.g. folded into cristae → increases surface area for the electron transport chain and ATP synthase, so more ATP is made; contains the electron transport chain proteins and ATP synthase; is less permeable and maintains the proton gradient across the membrane."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "B Interpret a second micrograph"
+    },
+    {
+      "type": "paragraph",
+      "text": "(a) Any two of: the outer membrane and the inner membrane, visible as a double boundary; the folds of the inner membrane (cristae) inside the boundary. (b) Cristae increase the surface area of the inner membrane, so more electron transport chain proteins and ATP synthase fit, and more ATP is made by oxidative phosphorylation. (c) ATP synthase is too small to be resolved in an ordinary thin-section TEM; it is labelled only on the cutaway diagram (Fig. 4.4). (d) Labels as in Fig. 4.4. Protons accumulate in the intermembrane space; oxygen is used at the inner membrane (oxidative phosphorylation). Accept any correct pointer to the named structure and a correctly directed arrow.",
+      "size_pt": 10
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "C Item 4.1 — scoring guide"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Item 4.1 — Scoring Guide"
+    },
+    {
+      "type": "paragraph",
+      "text": "Basis of Assessment: structure–function–stage relationships in the mitochondrion and energy release from ATP (LO (a), (u, s)).",
+      "size_pt": 9,
+      "space_after_pt": 4
+    },
+    {
+      "type": "table",
+      "number": "T6",
+      "caption": "Item 4.1 scoring guide",
+      "headers": [
+        "Task",
+        "Sample Response",
+        "Score",
+        "Guidance"
+      ],
+      "rows": [
+        [
+          "(a)",
+          "(1) Outer membrane visible as the boundary of the mitochondrion.\n(2) Inner membrane visible as folds (cristae) inside the boundary.",
+          "2",
+          "Award 1 score per scoring point; max 2.\nAccept: ‘double membrane’ as one structure with ‘cristae’ as the second.\nReject: ATP synthase (not visible in an ordinary TEM)."
+        ],
+        [
+          "(b)",
+          "(1) Length of the mitochondrion on the image ÷ length of the scale bar on the image × 50 nm.\n(2) A value consistent with the learner’s own measurements, with the unit.",
+          "2",
+          "Award 1 score for correct working; 1 score for a value consistent with the learner’s own measurements, with the unit.\nAccept: any value consistent with the learner’s measurements within ± half the smallest ruler division.\nIgnore: small rounding differences."
+        ],
+        [
+          "(c)",
+          "(1) Folding increases the surface area of the inner membrane.\n(2) More electron transport chain proteins and ATP synthase fit, so more ATP is made by oxidative phosphorylation.",
+          "2",
+          "Award 1 score per scoring point; max 2.\nAccept: ‘more ATP synthase and electron transport chain proteins are embedded’.\nReject: ‘more space for glycolysis’."
+        ],
+        [
+          "(d)",
+          "(1) Glycolysis: cytoplasm (cytosol). Krebs cycle: mitochondrial matrix.\n(2) Glycolysis does not need the mitochondrion because its enzymes are in the cytoplasm and the process needs no membrane.",
+          "2",
+          "Award 1 score for both sites correct; 1 score for the explanation.\nAccept: ‘glycolysis is cytosolic’.\nReject: any answer placing glycolysis in the matrix."
+        ],
+        [
+          "(e)",
+          "(1) ATP + H₂O → ADP + Pi is an overall exergonic reaction, so energy is released.\n(2) The energy is used for a named activity; for example, active transport: energy changes the shape of the carrier protein so that ions move against their concentration gradient.",
+          "2",
+          "Award 1 score per scoring point; max 2.\nAccept: any named cell activity from learner Section 3 with a correct use of the energy.\nReject: ‘energy is released when the phosphate bond breaks’ as the explanation."
+        ]
+      ],
+      "widths_mm": [
+        19.0,
+        70.0,
+        16.0,
+        41.8
+      ],
+      "size_pt": 8
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "D Explain"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "size_pt": 10,
+      "items": [
+        "ATP + H₂O → ADP + Pi is exergonic overall, so energy is released. For active transport, this energy is used by a carrier protein, which changes shape to move ions against their concentration gradient. Example: the uptake of mineral ions into root hair cells. Accept any correct named example.",
+        "The matrix contains the soluble enzymes for the link reaction and the Krebs cycle. Pyruvate formed in the cytoplasm crosses both membranes to reach the matrix, where carbon dioxide is released. The matrix also contains the mitochondrion’s own DNA and ribosomes. Accept any one of these links with an explanation."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "E How am I doing?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use the checklist in learner section 11E. A learner who cannot tick a statement should revisit the section shown in brackets. Two items are most often left unticked: ‘explain how energy is released from ATP’ (revisit Section 4 — overall exergonic reaction) and ‘explain how the structure suits the stages’ (revisit Table 4.1 and Activity 4.1.3). Collect the ticked checklists to plan re-teaching before the next learning outcome.",
+      "size_pt": 10
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "7 Editorial notes"
+    },
+    {
+      "type": "panel",
+      "kind": "teacher_only",
+      "title": "TEACHER NOTES — SCIENTIFIC ACCURACY",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "ATP hydrolysis wording. The learner text treats ATP hydrolysis as an overall exergonic reaction and corrects the ‘high-energy bond’ explanation. Older textbooks use the older wording (Simpkins & Williams, 1992, p. 85; Taylor et al., 1997, p. 265); Taylor et al. (p. 265) also use a battery analogy. Correct both if a learner quotes them.",
+            "Free-energy values (teacher only; never in learner text). About −30.5 kJ mol⁻¹ under standard conditions and about −13 kcal mol⁻¹ (≈ −54 kJ mol⁻¹) under cellular conditions (Urry et al., Concept 8.3). Toole & Toole (1999, p. 317) give 30.6 kJ mol⁻¹; Simpkins & Williams (1992, p. 84) give up to about 50 kJ mol⁻¹ in cells. The differences come from conditions and rounding.",
+            "ATP yield. No fixed total is required in learner text. The learner notes give the direct ATP (net 2 from glycolysis, 2 from the Krebs cycle) and state that most ATP comes from oxidative phosphorylation. The long-standing difference between totals of 30–32 and 36–38 comes from different conventions (Urry et al., Concept 9.4). Teacher note only.",
+            "ATP synthase visibility. Jones et al. (2020, p. 320) state that ATP synthase heads can be seen in electron micrographs, but those are special membrane preparations, not ordinary thin sections. Check the wording against Taylor et al. (1997, p. 276) before publication (open check).",
+            "Mitochondrion size range 1.5–10 µm long and 0.25–1.0 µm wide (Taylor et al., 1997, pp. 275–277).",
+            "Krebs-cycle carbon accounting (acetyl carbons are released in later turns; Clark et al., 2018, §7.3) belongs to LO (b), not LO (a).",
+            "Learner text excludes enzyme names (except ATP synthase), structural formulae, lists of intermediates and regulation, in line with the NCDC depth note."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "teacher_only",
+      "title": "TEACHER NOTES — FIGURES, MEDIA AND PENDING CHECKS",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Figures in this draft. No images are embedded. Five figure placeholders (Fig. 4.1–Fig. 4.5) show the approved positions; labels are added in production.",
+            "Fig. 4.2 Wellcome TEM (Kayser, M., TEM – mitochondria, nucleus and rough ER; CC BY 4.0). The supplied copy (3534 × 2832 px) has no visible scale bar, so this figure is used for observation and drawing only. Pending: crop decision and credit line at production.",
+            "Fig. 4.3 Howard TEM (Howard, L., 2006; public domain; 640 × 480 px). The supplied copy shows a 50 nm scale bar; print at no more than about 54 mm wide (300 ppi). Pending: check image quality when viewed.",
+            "Fig. 4.3 scale bar. The supplied copy shows a bar labelled 50 nm. Check the label against the original file page at production, and check that the values learners obtain are consistent with the size range 1.5–10 µm long, 0.25–1.0 µm wide (Taylor et al., 1997, pp. 275–277).",
+            "Fig. 4.4 mitochondrion diagram (LadyofHats, 2013; public domain SVG). Pending: confirm that cristae are continuous with the inner membrane, the matrix is enclosed and the small particles are not misleading; if unsuitable, use an original vector diagram. ATP synthase is labelled only on this figure.",
+            "Fig. 4.1 (ATP cycle) and Fig. 4.5 (stage-site map) are original diagrams to be produced; arrows follow the colour convention (red = oxygen, blue = carbon dioxide, black = movement) with a text key.",
+            "Watch it: ATP in Use (HHMI BioInteractive). The videos were not played in this drafting pass; the page-listed duration (3:26) was not verified and has been left out of the learner text. Check HHMI terms for any commercial reproduction. Offline fallback: Fig. 4.1 and Activity 4.1.1. Optional teacher preview: Cellular Respiration Hub (HHMI BioInteractive), https://www.biointeractive.org/classroom-resources/cellular-respiration-hub",
+            "No QR code image was supplied for this draft. Add the supplied QR beside the URL when assets are attached, and test it after export.",
+            "Open checks carried from the outline: NCDC document URLs not reopened; Campbell biology reference details (2021 proposed from the copyright page; 2020 in the CIP data) remain to be decided; Kent (2000) reprint statement to confirm.",
+            "Next deliverables approved in the review but not part of this draft: the four 80-minute double-lesson plans in the project’s UACE lesson-plan format, and the whole-topic scheme of work. LO (b) notes and teacher resource remain outline-only.",
+            "Numbering in this draft: activities 4.1.1–4.1.4; learner tables 4.1–4.2; figures 4.1–4.5; teacher tables T1–T6; Item 4.1 scoring guide (10 scores, whole numbers only)."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Sources"
+    },
+    {
+      "type": "paragraph",
+      "text": "Syllabus documents, textbooks and external sources used in the LO (a) drafts.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2019). Lower secondary curriculum: Biology syllabus. NCDC.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2025). Biology syllabus: Advanced secondary curriculum. NCDC. (Topic 4, p. 17.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2026). Advanced secondary curriculum: Assessment guidelines, biology. NCDC. (pp. 9–10.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Clark, M. A., Douglas, M., & Choi, J. (2018). Biology 2e. OpenStax.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Clegg, C. J., & Mackean, D. G. (2000). Advanced biology: Principles and applications (2nd ed.). John Murray.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "link",
+      "text": "Howard, L. (2006). Mitochondria, mammalian lung – TEM [Photograph]. Wikimedia Commons.",
+      "url": "https://commons.wikimedia.org/wiki/File:Mitochondria,_mammalian_lung_-_TEM.jpg",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2021). ATP in use [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/atp-use",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2026). Cellular respiration hub [Interactive resource]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/cellular-respiration-hub",
+      "size_pt": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Jones, M., Fosbery, R., Taylor, D., & Gregory, J. (2020). Biology for Cambridge International AS & A Level: Coursebook (5th ed.). Cambridge University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "link",
+      "text": "Kayser, M. (n.d.). TEM – mitochondria, nucleus and rough ER [Digital image]. Wellcome Collection.",
+      "url": "https://wellcomecollection.org/works/kr5ermzp",
+      "size_pt": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Kent, M. (2000). Advanced biology (2nd ed.). Oxford University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "link",
+      "text": "LadyofHats. (2013). Animal mitochondrion diagram unlabelled [Diagram]. Wikimedia Commons.",
+      "url": "https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_unlabelled.svg",
+      "size_pt": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Simpkins, J., & Williams, J. I. (1992). Advanced biology (3rd ed.). Collins Educational. (Teacher note only — older wording.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Taylor, D. J., Green, N. P. O., & Stout, G. W. (1997). Biological science 1 & 2 (R. Soper, Ed.; 3rd ed.). Cambridge University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Toole, G., & Toole, S. (1999). New understanding biology for advanced level (4th ed.). Stanley Thornes.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Urry, L. A., Cain, M. L., Wasserman, S. A., Minorsky, P. V., Orr, R. B., & Campbell, N. A. (2021). Campbell biology (12th ed.). Pearson. (Reference details pending; see editorial notes.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    }
+  ]
+}

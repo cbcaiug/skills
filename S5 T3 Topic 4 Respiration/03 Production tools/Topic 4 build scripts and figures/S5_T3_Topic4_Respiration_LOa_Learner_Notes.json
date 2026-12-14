@@ -1,0 +1,1008 @@
+{
+  "metadata": {
+    "title": "Biology S5 Topic 4 Respiration — Learner’s notes, LO (a) (DRAFT v0.1)",
+    "footer_text": "Biology S5 | Topic 4 Respiration | Learner’s notes, LO (a) | DRAFT v0.1",
+    "page_profile": "book_189x248"
+  },
+  "blocks": [
+    {
+      "type": "chapter_opener",
+      "eyebrow": "BIOLOGY · SENIOR FIVE · TERM THREE",
+      "topic_title": "Respiration",
+      "subtitle": "Learning outcome (a): The mitochondrion and the stages of cellular respiration"
+    },
+    {
+      "type": "panel",
+      "kind": "competency",
+      "title": "Competency",
+      "body": "The learner appreciates how living organisms generate cellular energy, by analysing respiratory processes and the chemical breakdown of food within cells, to make informed decisions that promote good health and wellbeing."
+    },
+    {
+      "type": "panel",
+      "kind": "learning_outcomes",
+      "title": "Learning outcome (a)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "examine the relationship between the structure of the mitochondrion and the stages of cellular respiration in living organisms. (u, s)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Depth note: (Details of biochemistry are not required)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "1 A purposeful opening"
+    },
+    {
+      "type": "paragraph",
+      "text": "You already know a lot about respiration from Senior Three. In this opening task you will find out what you can recall, and your teacher will use your answers to decide what needs to be revisited."
+    },
+    {
+      "type": "panel",
+      "kind": "explore",
+      "title": "Explore — what do you already know?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Work in pairs, without your notes. Take turns to answer the five questions below and write short answers in your notebook. Spend about 8–10 minutes on this task."
+        },
+        {
+          "type": "list",
+          "style": "num",
+          "items": [
+            "How is breathing different from cellular respiration?",
+            "Give one difference between aerobic respiration and anaerobic respiration.",
+            "Which organelle has been linked with aerobic respiration?",
+            "Name two cell activities that need energy.",
+            "In Senior Five Term Two you met ATP and NADPH in the light-dependent stage of photosynthesis. What did ATP do in that stage?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Keep your answers. You will return to them as you work through these notes."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "2 Respiration is a cell process"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Breathing is not the same as respiration"
+    },
+    {
+      "type": "paragraph",
+      "text": "Breathing is the movement of air into and out of the lungs. Gas exchange is the diffusion of oxygen and carbon dioxide across a respiratory surface, such as the lining of the lungs or the surface of a leaf. Cellular respiration is different: it is the set of enzyme-controlled reactions inside cells in which energy is transferred from organic molecules, such as glucose, to ATP."
+    },
+    {
+      "type": "paragraph",
+      "text": "Every living cell respires, in animals, plants, fungi and bacteria. Plant cells respire all the time — in the dark and in the light. In daylight, photosynthesis in a plant cell may be making glucose faster than respiration uses it, so the plant exchanges gases mainly in one direction; respiration itself never stops."
+    },
+    {
+      "type": "panel",
+      "kind": "key_definition",
+      "title": "Key definition — cellular respiration",
+      "body": "Cellular respiration: the enzyme-controlled series of reactions in cells that transfers energy from organic compounds such as glucose to ATP."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Aerobic and anaerobic respiration"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aerobic respiration takes place when oxygen is available. Glucose is broken down completely, and most of the energy transferred is carried in ATP. The summary word equation is:"
+    },
+    {
+      "type": "paragraph",
+      "text": "**glucose + oxygen → carbon dioxide + water**",
+      "space_after_pt": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "This equation is a summary. In a cell, glucose is not broken down in one step. It is broken down in a series of small steps, each controlled by an enzyme, which is why energy can be transferred in small amounts to ATP."
+    },
+    {
+      "type": "paragraph",
+      "text": "Anaerobic respiration takes place without oxygen. Glucose is not broken down completely, so much less energy is transferred to ATP per glucose molecule. In human muscle cells, anaerobic respiration produces lactate. In yeast and in plant cells, it produces ethanol and carbon dioxide. You will look at anaerobic respiration in more detail in the next learning outcome."
+    },
+    {
+      "type": "panel",
+      "kind": "stop_think",
+      "title": "Stop and think",
+      "body": "A runner breathes faster during a race. Explain how breathing faster helps the runner’s muscle cells, even though breathing is not the same process as cellular respiration."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "3 Why cells need ATP"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cells carry out many activities that need energy. In most of these activities the energy is supplied directly by ATP. Five kinds of cell work are listed below."
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "**Active transport** — for example, the uptake of mineral ions into root hair cells, and the uptake of glucose from the small intestine.",
+        "**Synthesis** — for example, building proteins from amino acids, making cellulose for plant cell walls, and copying DNA before cell division.",
+        "**Contraction** — for example, the contraction of skeletal muscle to move a limb.",
+        "**Cell division** — for example, the movement of chromosomes during mitosis.",
+        "**Nerve impulses** — for example, the transmission of impulses along a neurone."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Why not use the energy in glucose directly? If all the energy were released in one step, it would be far too much for the cell to control. Instead, respiration transfers energy from glucose to ATP in small steps, and ATP supplies it to the cell activities that need it."
+    },
+    {
+      "type": "paragraph",
+      "text": "Not all of the energy in glucose is transferred to ATP. At every step some energy is released as heat. Heat is a by-product of respiration; it cannot be used to do cell work."
+    },
+    {
+      "type": "panel",
+      "kind": "key_definition",
+      "title": "Key definition — metabolism",
+      "body": "Metabolism: all the chemical reactions that take place in a cell or organism."
+    },
+    {
+      "type": "panel",
+      "kind": "watch_it",
+      "title": "Watch it — ATP in Use",
+      "body": "HHMI BioInteractive animation. While you watch, name two cell activities that ATP powers.",
+      "url": "https://youtu.be/vUC5njkOq7o",
+      "link_text": "Watch “ATP in Use”:"
+    },
+    {
+      "type": "paragraph",
+      "text": "If you cannot watch the animation, use Fig. 4.1 and Activity 4.1.1 instead."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "4 ATP: structure, hydrolysis and regeneration"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The structure of ATP"
+    },
+    {
+      "type": "paragraph",
+      "text": "ATP stands for adenosine triphosphate. A molecule of ATP is made of three parts:"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "**adenine**, a nitrogen-containing base;",
+        "**ribose**, a five-carbon sugar;",
+        "**three phosphate groups**, joined in a chain to the ribose."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Adenine and ribose together are called adenosine. ATP is adenosine with three phosphate groups. If one phosphate group is removed, the molecule left is ADP (adenosine diphosphate). If two are removed, it is AMP (adenosine monophosphate)."
+    },
+    {
+      "type": "panel",
+      "kind": "key_definition",
+      "title": "Key definition — ATP (adenosine triphosphate)",
+      "body": "ATP (adenosine triphosphate): the molecule that carries energy from respiration to the activities of the cell. It is made of adenine, ribose and three phosphate groups."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.1 shows the three parts of ATP and the ATP–ADP cycle."
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.1  ATP and the ATP–ADP cycle",
+      "text": "Figure artwork pending. The diagram will show the three parts of ATP (adenine, ribose and three phosphate groups) and the ATP–ADP cycle: ATP is hydrolysed to ADP + Pi and energy is used for cell work; ADP + Pi is regenerated to ATP using energy from respiration. Labels are added in production. Alt text: “Diagram of ATP showing adenine, ribose and three phosphate groups, and the cycle in which ATP is hydrolysed to ADP and phosphate to supply energy for cell work, then regenerated by respiration.”"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Hydrolysis of ATP supplies energy for cell work"
+    },
+    {
+      "type": "paragraph",
+      "text": "When ATP supplies energy for a cell activity, it is hydrolysed. A molecule of water is used to split off the end phosphate group:"
+    },
+    {
+      "type": "paragraph",
+      "text": "**ATP + H₂O → ADP + Pi**",
+      "space_after_pt": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "The reaction is exergonic overall: it releases energy. The cell uses this energy to drive the activity."
+    },
+    {
+      "type": "paragraph",
+      "text": "It is often said that energy is released when the phosphate “bond breaks”. A bond is held together by energy, so breaking it needs energy rather than releasing it. What makes the reaction release energy overall is that the products, ADP and inorganic phosphate (Pi), are at a lower free energy than ATP. The energy released in the overall reaction is what the cell uses. For this course you need to describe ATP hydrolysis as an overall exergonic reaction that supplies energy for cell activities; you do not need an energy value."
+    },
+    {
+      "type": "paragraph",
+      "text": "The phosphate group removed from ATP is often transferred to another molecule, making that molecule more reactive. Adding a phosphate group to a molecule is called phosphorylation."
+    },
+    {
+      "type": "panel",
+      "kind": "key_definition",
+      "title": "Key definition — hydrolysis and phosphorylation",
+      "body": "Hydrolysis: the splitting of a molecule by reaction with water. Phosphorylation: the addition of a phosphate group to a molecule."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ATP is a short-term carrier, not an energy store"
+    },
+    {
+      "type": "paragraph",
+      "text": "A cell does not keep large stores of ATP. The amount present at any moment is small, and ATP is used and regenerated continuously. During exercise, ATP is broken down and remade continuously in muscle cells."
+    },
+    {
+      "type": "paragraph",
+      "text": "The energy stores of living organisms are other molecules: fat and glycogen in animals, and starch in plants. Respiration breaks down glucose and transfers energy to ATP. ATP then carries that energy to the cell activities that need it, immediately."
+    },
+    {
+      "type": "paragraph",
+      "text": "ATP is sometimes called the “energy currency” of the cell. That is a useful shorthand, but ATP is not a battery that stores energy. It is a short-term energy carrier, made when it is needed and used straight away."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Regeneration of ATP"
+    },
+    {
+      "type": "paragraph",
+      "text": "ATP is regenerated from ADP + Pi by respiration. The ATP cycle has two parts:"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "**ATP is hydrolysed to ADP + Pi.** Energy is used for cell work.",
+        "**ADP + Pi are joined to make ATP.** The energy for this comes from respiration."
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "pair_activity",
+      "title": "Activity 4.1.1  ATP ledger cards  (in pairs, about 12 minutes)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A ledger is a record of energy going out and coming in. In this activity you will sequence cards to make a ledger for the ATP cycle."
+        },
+        {
+          "type": "list",
+          "style": "num",
+          "items": [
+            "Your teacher will give you cards showing ATP, ADP + Pi, “energy from respiration” and “energy for cell work”. Arrange the cards in a cycle that shows how ATP is used and regenerated in a cell.",
+            "On the arrow from ATP to ADP + Pi, write what happens to the energy and name one cell activity that uses it.",
+            "On the arrow from ADP + Pi to ATP, write where the energy comes from.",
+            "One statement says: “Energy is released when the phosphate bond in ATP breaks.” Using Section 4, discuss the statement in your pair and rewrite it correctly in one sentence.",
+            "Draw your completed cycle in your notebook as a diagram with arrows."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "5 Two ways cells make ATP"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cells make ATP by two mechanisms. Both are examples of phosphorylation, but they work in different ways."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Substrate-level phosphorylation"
+    },
+    {
+      "type": "paragraph",
+      "text": "In substrate-level phosphorylation, a phosphate group is transferred directly from another molecule to ADP. No membrane or proton gradient is needed. A small amount of ATP is made in this way in two stages of respiration: glycolysis, in the cytoplasm, and the Krebs cycle, in the mitochondrial matrix."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Oxidative phosphorylation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Most of the ATP made in aerobic respiration is made by oxidative phosphorylation, in the inner membrane of the mitochondrion (Section 7)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hydrogen removed from glucose in the earlier stages is carried to the inner membrane by hydrogen-carrier molecules. There the electrons they carry are passed along a chain of proteins called the electron transport chain. Energy from the electrons is used to pump protons (hydrogen ions, H⁺) from the matrix into the intermembrane space, so a proton gradient builds up across the inner membrane."
+    },
+    {
+      "type": "paragraph",
+      "text": "The protons then flow back into the matrix through a protein called ATP synthase. The flow drives the joining of ADP and Pi to make ATP. Making ATP in this way is called chemiosmosis."
+    },
+    {
+      "type": "paragraph",
+      "text": "Oxygen is the final electron acceptor at the end of the electron transport chain. It accepts electrons and protons to form water. Without oxygen, the electron transport chain stops and so does oxidative phosphorylation."
+    },
+    {
+      "type": "paragraph",
+      "text": "In Senior Five Term Two you met a similar process in the light-dependent stage of photosynthesis. Protons were pumped across the thylakoid membrane and returned through ATP synthase to make ATP. The principle is the same; the energy source is different. In photosynthesis the energy comes from light; in respiration it comes from the electrons removed from fuel molecules."
+    },
+    {
+      "type": "panel",
+      "kind": "key_definition",
+      "title": "Key definition — substrate-level and oxidative phosphorylation",
+      "body": "Substrate-level phosphorylation: the direct transfer of a phosphate group from another molecule to ADP to make ATP. Oxidative phosphorylation: ATP production in the inner mitochondrial membrane, driven by the proton gradient built up by the electron transport chain."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "6 The mitochondrion in a real image"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mitochondria are the organelles in which the later stages of aerobic respiration take place in plant and animal cells. Different cells contain different numbers of mitochondria. Cells that use a lot of ATP, such as muscle cells, contain many mitochondria; cells that use less contain fewer. Bacterial cells have no mitochondria at all."
+    },
+    {
+      "type": "paragraph",
+      "text": "Mitochondria are too small to study in detail with a light microscope. Their structure is studied using the transmission electron microscope (TEM), which produces images called electron micrographs from thin sections through cells."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "What a micrograph shows"
+    },
+    {
+      "type": "paragraph",
+      "text": "Look at Fig. 4.2, an electron micrograph of a thin section through a cell. Several mitochondria are visible as dark-outlined oval or elongated structures. In an electron micrograph you can see:"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "a double membrane at the edge — the outer membrane and the inner membrane;",
+        "**cristae** — folds of the inner membrane that project into the interior;",
+        "the **matrix** — the space inside the inner membrane;",
+        "the **intermembrane space** — the narrow space between the two membranes."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "A mitochondrion is typically 1.5–10 µm long and 0.25–1.0 µm in diameter."
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.2  Transmission electron micrograph of a cell showing mitochondria",
+      "text": "Micrograph pending. Source: Kayser, M., TEM – mitochondria, nucleus and rough ER. Wellcome Collection. https://wellcomecollection.org/works/kr5ermzp (CC BY 4.0). The supplied copy has no visible scale bar, so this figure is used for observation and drawing only, not for a size calculation. Crop, labels and credit to be checked in production when the image is supplied. Alt text: “Transmission electron micrograph of a thin section through a cell, showing mitochondria with dark folds of the inner membrane, alongside the nucleus and rough endoplasmic reticulum.”"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Observation and inference"
+    },
+    {
+      "type": "paragraph",
+      "text": "An observation is something you can actually see in the image. An inference is an explanation you suggest for what you see. Seeing folds of the inner membrane is an observation. Saying that the folds increase the surface area for ATP production is an inference, which you will test against other evidence in Section 7."
+    },
+    {
+      "type": "paragraph",
+      "text": "In an ordinary thin-section TEM, ATP synthase is not visible. Its heads can be seen only in electron micrographs of specially prepared membrane samples, not in ordinary sections like this one. In these notes, ATP synthase is labelled on the cutaway diagram in Fig. 4.4, not on the micrographs."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Measuring with a scale bar"
+    },
+    {
+      "type": "paragraph",
+      "text": "A scale bar is a line printed on a micrograph. It shows what a certain length in the image represents in real life. To calculate the real length of a structure:"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "Measure the length of the scale bar on the page, in mm.",
+        "Measure the length of the structure in the same units.",
+        "Divide the length of the structure by the length of the scale bar, then multiply by the value of the scale bar."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "For example, if a scale bar labelled 2 µm measures 20 mm on the page and a mitochondrion measures 40 mm, the real length is 40 ÷ 20 × 2 µm = 4 µm."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.3 is a small electron micrograph that includes a 50 nm scale bar. Use it for the measurement in Activity 4.1.2. Fig. 4.2 has no scale bar, so use it for observation and drawing only."
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.3  Transmission electron micrograph of mitochondria with a 50 nm scale bar",
+      "text": "Micrograph pending. Source: Howard, L. (2006). Mitochondria, mammalian lung – TEM. Wikimedia Commons. https://commons.wikimedia.org/wiki/File:Mitochondria,_mammalian_lung_-_TEM.jpg (public domain). Supplied copy 640 × 480 px with a visible 50 nm scale bar. Print at no more than about 54 mm wide (300 ppi). Alt text: “Transmission electron micrograph of a mitochondrion in lung tissue with a 50 nm scale bar.”"
+    },
+    {
+      "type": "panel",
+      "kind": "group_activity",
+      "title": "Activity 4.1.2  Read a real micrograph  (in groups of three, about 20 minutes)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In this activity you will examine an electron micrograph closely, record what you can see and what you infer, draw one mitochondrion, and make a scale-bar measurement."
+        },
+        {
+          "type": "list",
+          "style": "sub",
+          "items": [
+            "Look carefully at Fig. 4.2. With your group, list the features you can see in a mitochondrion (for example, its boundary, any folds, and the spaces inside and outside).",
+            "Make a two-column record headed “I can see” and “I infer”. Put each feature or explanation you suggest in the correct column.",
+            "Make a labelled biological drawing of one mitochondrion from Fig. 4.2, following the drawing rules from Senior Five Term One (sharp pencil, clean lines, no shading, straight label lines, and a title).",
+            "Use Fig. 4.3 and its 50 nm scale bar to measure the length of one clearly visible mitochondrion. Show your working and give the unit.",
+            "Compare your measured length with the range in Section 6 (1.5–10 µm). Suggest one reason for any difference.",
+            "Suggest why the inner membrane is folded. Keep your idea for Section 7."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "7 How mitochondrial structure suits each stage"
+    },
+    {
+      "type": "paragraph",
+      "text": "Each part of a mitochondrion has a function that matches one of the stages of aerobic respiration. The paragraphs below describe each part in turn; Table 4.1 brings them together."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Outer membrane.** The outer membrane contains channel proteins that let small molecules such as pyruvate pass through. It separates the mitochondrion from the cytoplasm."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Inner membrane.** The inner membrane is folded into cristae. It is much less permeable than the outer membrane: it controls what crosses into and out of the matrix and allows a proton gradient to build up across it. The electron transport chain proteins and ATP synthase are embedded in the inner membrane."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Cristae.** Cristae are folds of the inner membrane, continuous with it. Folding increases the surface area of the inner membrane, so more electron transport chain proteins and ATP synthase fit into one mitochondrion. Cells that use large amounts of ATP, such as muscle cells, have mitochondria with many cristae."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Intermembrane space.** This is the narrow space between the outer and inner membranes. Protons pumped out of the matrix accumulate here, so the proton gradient builds up between the intermembrane space and the matrix."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Matrix.** The matrix contains the soluble enzymes needed for the link reaction and the Krebs cycle. It also contains the mitochondrion’s own DNA and ribosomes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pyruvate made in the cytoplasm must cross both the outer membrane and the inner membrane to reach the matrix. Crossing the inner membrane uses energy from the proton gradient. The two membranes also differ in composition: the inner membrane has a higher proportion of protein, because it holds the electron transport chain and ATP synthase."
+    },
+    {
+      "type": "panel",
+      "kind": "key_definition",
+      "title": "Key definition — compartmentation",
+      "body": "Compartmentation: the separation of different processes into different membrane-bound compartments of a cell, so that each process has the conditions it needs."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.4 shows these parts on a labelled cutaway diagram of a mitochondrion. It is the only figure in these notes on which ATP synthase is labelled."
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.4  Labelled cutaway diagram of a mitochondrion",
+      "text": "Diagram pending. To be adapted from LadyofHats (2013), Animal mitochondrion diagram unlabelled, Wikimedia Commons (public domain): https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_unlabelled.svg, or an original vector diagram if the supplied diagram fails the anatomy check. Labels: outer membrane, inner membrane, cristae, matrix, intermembrane space and ATP synthase. This is the only figure on which ATP synthase is labelled. Learners copy its outline and label it in Check your understanding B(d). Alt text: “Cutaway diagram of a mitochondrion showing the outer membrane, the inner membrane folded into cristae, the matrix, the intermembrane space and ATP synthase.”"
+    },
+    {
+      "type": "table",
+      "number": "4.1",
+      "caption": "Table 4.1 How the structure of the mitochondrion suits the stages of respiration",
+      "headers": [
+        "Structure",
+        "Feature",
+        "What happens there",
+        "Stage"
+      ],
+      "rows": [
+        [
+          "Outer membrane",
+          "Encloses the mitochondrion; contains channel proteins",
+          "Pyruvate from glycolysis crosses from the cytoplasm into the mitochondrion",
+          "Entry to the mitochondrion (not a stage)"
+        ],
+        [
+          "Inner membrane",
+          "Folded; holds the electron transport chain proteins and ATP synthase; maintains a proton gradient",
+          "Electrons pass along the electron transport chain; protons are pumped into the intermembrane space and flow back through ATP synthase to make ATP",
+          "Oxidative phosphorylation"
+        ],
+        [
+          "Cristae",
+          "Folds of the inner membrane that increase its surface area",
+          "More membrane is available for the electron transport chain and ATP synthase, so more ATP can be made",
+          "Oxidative phosphorylation"
+        ],
+        [
+          "Intermembrane space",
+          "Narrow space between the two membranes",
+          "Protons accumulate here, so the proton gradient builds up",
+          "Supports oxidative phosphorylation"
+        ],
+        [
+          "Matrix",
+          "Contains soluble enzymes, the mitochondrion’s DNA and ribosomes",
+          "Link reaction and Krebs cycle; carbon dioxide is released",
+          "Link reaction; Krebs cycle"
+        ],
+        [
+          "Cytoplasm (outside the mitochondrion)",
+          "Contains the enzymes of glycolysis",
+          "Glucose is split into pyruvate; a small amount of ATP is made",
+          "Glycolysis"
+        ]
+      ],
+      "widths_mm": [
+        27.0,
+        37.0,
+        54.8,
+        28.0
+      ],
+      "size_pt": 9,
+      "first_column_bold": true
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "8 A map of the four stages"
+    },
+    {
+      "type": "paragraph",
+      "text": "Aerobic respiration takes place in four stages. Only the first stage, glycolysis, happens outside the mitochondrion. Table 4.2 is a map of the stages. You will use it again in the next learning outcome."
+    },
+    {
+      "type": "table",
+      "number": "4.2",
+      "caption": "Table 4.2 Where each stage of aerobic respiration happens",
+      "headers": [
+        "Stage",
+        "Site",
+        "Main role"
+      ],
+      "rows": [
+        [
+          "Glycolysis",
+          "Cytoplasm",
+          "Glucose (6C) is split into two molecules of pyruvate (3C). A small amount of ATP is made directly by substrate-level phosphorylation (net 2 ATP per glucose)."
+        ],
+        [
+          "Link reaction",
+          "Mitochondrial matrix",
+          "Pyruvate (3C) is converted into a 2-carbon compound that joins coenzyme A (acetyl-coenzyme A). One carbon is released as carbon dioxide."
+        ],
+        [
+          "Krebs cycle",
+          "Mitochondrial matrix",
+          "Acetyl-coenzyme A enters a cycle. Carbon dioxide is released, hydrogen is removed and carried away by hydrogen-carrier molecules, and a small amount of ATP is made by substrate-level phosphorylation (2 ATP per glucose)."
+        ],
+        [
+          "Oxidative phosphorylation",
+          "Inner mitochondrial membrane (cristae)",
+          "Electrons from hydrogen-carrier molecules are passed along the electron transport chain. Oxygen accepts electrons and protons to form water. The proton gradient drives ATP synthesis through ATP synthase. Most of the ATP is made here."
+        ]
+      ],
+      "widths_mm": [
+        32.0,
+        38.0,
+        76.8
+      ],
+      "size_pt": 9,
+      "first_column_bold": true
+    },
+    {
+      "type": "paragraph",
+      "text": "You do not need to learn a fixed total number of ATP molecules made from one glucose molecule. You should know that a small amount of ATP is made directly in glycolysis and in the Krebs cycle, and that most of the ATP is made by oxidative phosphorylation."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Three tracking questions to use at every stage"
+    },
+    {
+      "type": "paragraph",
+      "text": "As you study the stages, here and in the next learning outcome, keep asking the same three questions:"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "**Where does each carbon atom go?** Carbon leaves as carbon dioxide, released in the link reaction and in the Krebs cycle.",
+        "**What happens to the hydrogen?** Hydrogen is removed from the fuel and carried by hydrogen-carrier molecules to the inner membrane. The electrons are passed along the electron transport chain, and at the end hydrogen combines with oxygen to form water.",
+        "**How is ATP made?** Either directly, by substrate-level phosphorylation, or through the proton gradient and ATP synthase, by oxidative phosphorylation."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.5 maps the four stages onto the cell, showing where each stage takes place. The caption key explains the arrow colours."
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.5  Where each stage of aerobic respiration takes place",
+      "text": "Diagram pending. The stage-site map will show the cytoplasm, the mitochondrial matrix, the inner membrane and the intermembrane space, with the four stages in their sites. Arrows follow the house colour convention: red for oxygen, blue for carbon dioxide and black for the movement of other substances, with a text key so that the figure can be read in grayscale. Original diagram. Alt text: “Map of a mitochondrion showing glycolysis in the cytoplasm, the link reaction and Krebs cycle in the matrix, and the electron transport chain and ATP synthase in the inner membrane.”"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "9 Putting it together: structure, function and stage"
+    },
+    {
+      "type": "paragraph",
+      "text": "The structure of a mitochondrion is not just a container for respiration. Each feature makes one or more of the stages possible:"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "**The folded inner membrane** gives a large surface area for the electron transport chain and ATP synthase, so a large amount of ATP can be made by oxidative phosphorylation.",
+        "**The enclosed intermembrane space** allows protons to accumulate, so a proton gradient can be stored across the inner membrane.",
+        "**The matrix** holds the soluble enzymes of the link reaction and the Krebs cycle, and it is where pyruvate arrives after crossing both membranes.",
+        "**The double membrane** keeps the mitochondrion’s reactions separate from those of the cytoplasm: glycolysis stays in the cytoplasm, and the other stages stay in the mitochondrion."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Notice the pattern: structure → function → stage → ATP. Follow this pattern whenever you are asked to relate structure to respiration."
+    },
+    {
+      "type": "panel",
+      "kind": "individual_activity",
+      "title": "Activity 4.1.3  Structure–stage concept map  (individually, about 20 minutes)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A concept map shows how ideas are linked by labelled arrows. Build your map from the fixed list of nodes below so that every important idea is included."
+        },
+        {
+          "type": "paragraph",
+          "text": "Nodes to use:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "outer membrane",
+            "inner membrane",
+            "cristae",
+            "intermembrane space",
+            "matrix",
+            "cytoplasm",
+            "glycolysis",
+            "link reaction",
+            "Krebs cycle",
+            "oxidative phosphorylation",
+            "ATP synthase",
+            "ATP",
+            "ADP + Pi",
+            "energy for cell work"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Linking verbs to use: is the site of; increases; builds up; drives; releases."
+        },
+        {
+          "type": "list",
+          "style": "sub",
+          "items": [
+            "Draw a concept map that uses every node in the list. Add at least eight links.",
+            "Label every arrow with one of the linking verbs: is the site of; increases; builds up; drives; releases.",
+            "Your map must include: one link from each stage to its site; one link from a structure of the mitochondrion to ATP; and one link from ATP to energy for cell work.",
+            "Check your map against Sections 4–8. Cross out any link that is not accurate or that you cannot support with evidence from the text.",
+            "Display your map for a gallery walk. As you read another learner’s map, write one comment: one thing the map shows clearly and one link that could be added."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "pair_activity",
+      "title": "Activity 4.1.4  Where do things go?  (in pairs, about 10 minutes)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use the labelled cutaway diagram (Fig. 4.4) and the stage map (Table 4.2). The four labels to sort are:"
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "pyruvate",
+            "oxygen",
+            "carbon dioxide",
+            "ATP"
+          ]
+        },
+        {
+          "type": "list",
+          "style": "sub",
+          "items": [
+            "Place each of the four labels on Fig. 4.4 where the substance enters or leaves the mitochondrion.",
+            "Next to each label, name the stage in which the substance is involved.",
+            "Which of the four substances crosses two membranes? Explain why.",
+            "In which part of the mitochondrion is oxygen used, and what is formed there?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "challenge",
+      "title": "Challenge — cristae and thylakoids",
+      "body": "Cristae and thylakoids are both folded membranes on which ATP is made. Write one similarity and one difference between them. The difference should be about the energy source used to make the ATP."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "10 Summary"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "Breathing and cellular respiration are different processes. Every living cell respires, including plant cells in daylight.",
+        "Cellular respiration transfers energy from organic molecules such as glucose to ATP in a series of enzyme-controlled steps. Some energy is always released as heat.",
+        "ATP is made of adenine, ribose and three phosphate groups. Hydrolysis of ATP to ADP + Pi is an overall exergonic reaction that supplies energy for cell activities such as active transport, synthesis, contraction, cell division and nerve impulses.",
+        "ATP is a short-term energy carrier, regenerated continuously from ADP + Pi by respiration. It is not an energy store; fat, glycogen and starch are the stores.",
+        "Cells make ATP by substrate-level phosphorylation (direct transfer of a phosphate group) and by oxidative phosphorylation (driven by a proton gradient across the inner mitochondrial membrane).",
+        "A mitochondrion has an outer membrane, an inner membrane folded into cristae, an intermembrane space and a matrix. It is typically 1.5–10 µm long and 0.25–1.0 µm in diameter.",
+        "Glycolysis takes place in the cytoplasm. The link reaction and the Krebs cycle take place in the mitochondrial matrix. The electron transport chain and ATP synthase are in the inner membrane and cristae.",
+        "The folded inner membrane increases the surface area for the electron transport chain and ATP synthase. Protons accumulate in the intermembrane space. Oxygen is the final electron acceptor and forms water; carbon dioxide is released in the link reaction and the Krebs cycle.",
+        "Most ATP is made by oxidative phosphorylation. You do not need to learn a fixed total ATP yield per glucose molecule.",
+        "Not all cells have mitochondria: bacterial cells have none, and cells that use more ATP generally have more mitochondria."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "11 Check your understanding"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "A Quick questions"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "State two differences between breathing and cellular respiration.",
+        "Name the three parts of an ATP molecule. Which part is removed when ATP is hydrolysed to ADP?",
+        "Write the equation for the hydrolysis of ATP. Explain why this reaction is described as exergonic overall.",
+        "Explain why ATP is described as a short-term energy carrier rather than an energy store.",
+        "State the site in the cell of: (a) glycolysis; (b) the link reaction; (c) the Krebs cycle; (d) oxidative phosphorylation.",
+        "Give two features of the inner mitochondrial membrane that help the mitochondrion make ATP, and explain why each feature helps."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "B Interpret a second micrograph"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.3 is the second electron micrograph in these notes. Use it for identification only in this task. You do not need to measure in this task."
+    },
+    {
+      "type": "list",
+      "style": "sub",
+      "items": [
+        "Identify two structures visible in Fig. 4.3 that show that a mitochondrion has two membranes.",
+        "State one function of the cristae, which are visible as folds in this micrograph.",
+        "Explain why ATP synthase cannot be labelled on Fig. 4.3, even though it is shown on the cutaway diagram in Fig. 4.4.",
+        "Copy the outline of Fig. 4.4 into your notebook and label: outer membrane; inner membrane; cristae; matrix; intermembrane space; ATP synthase. Add one arrow to show where protons accumulate, and one arrow for where oxygen is used."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "C Read the scenario"
+    },
+    {
+      "type": "panel",
+      "kind": "read_scenario",
+      "title": "Read the scenario",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A Senior Five science club is preparing a poster for the school open day. The poster will explain how the structure of the mitochondrion is related to the stages of cellular respiration. The club has one sourced transmission electron micrograph of mitochondria with a 50 nm scale bar (Fig. 4.3) and a cutaway diagram (Fig. 4.4)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Micrograph: Howard, L. (2006). Mitochondria, mammalian lung – TEM. Wikimedia Commons (public domain)."
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "assessment",
+      "title": "Tasks (about 15 minutes, 10 scores)",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "sub",
+          "items": [
+            "Identify two structures visible in the micrograph that show that a mitochondrion has two membranes.",
+            "Use the 50 nm scale bar to calculate the length of one mitochondrion in the micrograph. Show your working and give the unit.",
+            "Explain how the folding of the inner membrane helps the mitochondrion make ATP.",
+            "Glycolysis and the Krebs cycle are two stages of aerobic respiration. State the site of each stage, and explain why glycolysis does not need the mitochondrion.",
+            "Explain how the hydrolysis of ATP supplies energy for one named cell activity."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "D Explain"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "Explain how the hydrolysis of ATP supplies energy for active transport in a cell.",
+        "Explain one way in which the structure of a mitochondrion is suited to the stage of respiration that takes place in its matrix."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "E How am I doing?"
+    },
+    {
+      "type": "list",
+      "style": "box",
+      "items": [
+        "I can explain why cells need a continuous supply of ATP and how energy is released from ATP. [Sections 3–4]",
+        "I can describe the structure of ATP and write the equation for its hydrolysis. [Section 4]",
+        "I can describe the parts of a mitochondrion and their functions. [Sections 6–7]",
+        "I can state the site of each of the four stages of aerobic respiration. [Section 8]",
+        "I can explain how the structure of the mitochondrion suits the stages that take place in it. [Sections 7 and 9]",
+        "I can use a scale bar to calculate the real length of a structure in a micrograph. [Section 6]",
+        "I can separate an observation from an inference when I read a micrograph. [Section 6]"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Copy this checklist into your notebook. Tick each statement that is true for you. If you cannot tick a statement yet, go back to the section shown in brackets, read it again and then try once more."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "12 Glossary"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "**Active transport** — the movement of a substance across a cell membrane against its concentration gradient, using energy from ATP.",
+        "**Aerobic respiration** — respiration that uses oxygen and breaks down glucose completely, transferring most of the energy to ATP.",
+        "**Anaerobic respiration** — respiration without oxygen; glucose is broken down incompletely and much less energy is transferred to ATP.",
+        "**ATP (adenosine triphosphate)** — the molecule that carries energy from respiration to cell activities; made of adenine, ribose and three phosphate groups.",
+        "**ATP synthase** — the protein in the inner mitochondrial membrane through which protons flow back into the matrix; the flow drives the synthesis of ATP from ADP and Pi.",
+        "**Cellular respiration** — the enzyme-controlled series of reactions in cells that transfers energy from organic compounds such as glucose to ATP.",
+        "**Chemiosmosis** — the synthesis of ATP driven by the flow of protons through ATP synthase, down their gradient.",
+        "**Cristae** — folds of the inner mitochondrial membrane that increase its surface area.",
+        "**Cytoplasm** — the part of the cell outside the nucleus and organelles; glycolysis takes place in the cytoplasm (cytosol).",
+        "**Electron transport chain** — the series of proteins in the inner mitochondrial membrane that pass electrons along and pump protons.",
+        "**Exergonic** — describes a reaction that releases energy overall.",
+        "**Hydrolysis** — the splitting of a molecule by reaction with water.",
+        "**Inner membrane** — the membrane of the mitochondrion that is folded into cristae and contains the electron transport chain and ATP synthase.",
+        "**Intermembrane space** — the narrow space between the outer and inner mitochondrial membranes, where protons accumulate.",
+        "**Matrix** — the space inside the inner mitochondrial membrane, containing soluble enzymes, mitochondrial DNA and ribosomes.",
+        "**Metabolism** — all the chemical reactions that take place in a cell or organism.",
+        "**Mitochondrion** — the organelle in which the link reaction, Krebs cycle and oxidative phosphorylation take place in plant and animal cells.",
+        "**Outer membrane** — the membrane that encloses the mitochondrion; it contains channel proteins.",
+        "**Oxidative phosphorylation** — ATP production in the inner mitochondrial membrane, driven by the proton gradient built up by the electron transport chain.",
+        "**Phosphorylation** — the addition of a phosphate group to a molecule.",
+        "**Proton gradient** — the difference in proton concentration across a membrane.",
+        "**Scale bar** — a line printed on a micrograph that shows the real length represented by a given length in the image.",
+        "**Substrate-level phosphorylation** — the direct transfer of a phosphate group from another molecule to ADP to make ATP."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "13 Sources"
+    },
+    {
+      "type": "paragraph",
+      "text": "Syllabus documents, textbooks and image sources used in these notes.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2019). Lower secondary curriculum: Biology syllabus. NCDC.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2025). Biology syllabus: Advanced secondary curriculum. NCDC. (Topic 4, p. 17.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2026). Advanced secondary curriculum: Assessment guidelines, biology. NCDC. (pp. 9–10.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Clegg, C. J., & Mackean, D. G. (2000). Advanced biology: Principles and applications (2nd ed.). John Murray.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "link",
+      "text": "Howard, L. (2006). Mitochondria, mammalian lung – TEM [Photograph]. Wikimedia Commons.",
+      "url": "https://commons.wikimedia.org/wiki/File:Mitochondria,_mammalian_lung_-_TEM.jpg",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2021). ATP in use [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/atp-use",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "ATP in Use video (used in the Watch it panel):",
+      "url": "https://youtu.be/vUC5njkOq7o",
+      "size_pt": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Jones, M., Fosbery, R., Taylor, D., & Gregory, J. (2020). Biology for Cambridge International AS & A Level: Coursebook (5th ed.). Cambridge University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "link",
+      "text": "Kayser, M. (n.d.). TEM – mitochondria, nucleus and rough ER [Digital image]. Wellcome Collection.",
+      "url": "https://wellcomecollection.org/works/kr5ermzp",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "LadyofHats. (2013). Animal mitochondrion diagram unlabelled [Diagram]. Wikimedia Commons.",
+      "url": "https://commons.wikimedia.org/wiki/File:Animal_mitochondrion_diagram_unlabelled.svg",
+      "size_pt": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Taylor, D. J., Green, N. P. O., & Stout, G. W. (1997). Biological science 1 & 2 (R. Soper, Ed.; 3rd ed.). Cambridge University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Toole, G., & Toole, S. (1999). New understanding biology for advanced level (4th ed.). Stanley Thornes.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Urry, L. A., Cain, M. L., Wasserman, S. A., Minorsky, P. V., Orr, R. B., & Campbell, N. A. (2021). Campbell biology (12th ed.). Pearson.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    }
+  ]
+}
