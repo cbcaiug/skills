@@ -4,6 +4,7 @@
 - SKILL.md: outline-first workflow, approval gates, adaptive 5E opening and task routing.
 - references/01–19: curriculum, pedagogy, activity, assessment, Biology evidence, figure/rights, teacher resources, assembly, production, tracking, source use, runtime and practical investigation standards.
 - references/24-coursebook-house-rules.md: complete author-approved house rules, including all Quick/AWS figure, image-prompt, code-drawing, table, Watch it, assessment, typography, numbering and upload requirements.
+- references/27-clean-teaching-products.md: strict separation of finished learner/teacher products from author/editor/AI status records, plus explicit prerequisite-knowledge requirements.
 - references/25-project-space-and-file-governance.md: portable workspace structure, naming, continuity, and AGENTS/HANDOVER responsibilities.
 - references/26-prompt-library-and-integration.md: conditional specialist prompt routing and coursebook adaptation rules.
 - prompts/: four exact CBC AI Tool prompt copies and upstream Git blob SHA manifest.
@@ -20,7 +21,7 @@ Run the installer and confirm the expanded theme source and all generated templa
 - theme/distribution/2026-12-09-v2.2.0/part-*.b64 and scripts/install_theme_bundle.py, but only after the expanded theme and all Word/LibreOffice/PDF templates are successfully regenerated and verified in the same checkout.
 
 ## Never exclude
-Never remove either Skill root SKILL.md, author-approved references 01–19 or 24–26, the four prompt files, any authoring/planning/review/practical templates, theme tokens, semantic component catalogue, HTML/CSS sample, canonical house_style_builder.py, JSON adapter, template generator, theme validator, XML regression tests, requirements, or generated learner/teacher Word/LibreOffice authoring masters and PDF design specimen.
+Never remove either Skill root SKILL.md, author-approved references 01–19 or 24–27, the four prompt files, any authoring/planning/review/practical templates, theme tokens, semantic component catalogue, HTML/CSS sample, canonical house_style_builder.py, JSON adapter, template generator, theme validator, XML regression tests, requirements, or generated learner/teacher Word/LibreOffice authoring masters and PDF design specimen.
 
 Large NCDC source PDFs, topic-specific figures, manuscripts, figure banks, project registers, build scripts and HANDOVER records belong in the project workspace, not the reusable Skill ZIP.
 
