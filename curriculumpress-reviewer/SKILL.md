@@ -68,9 +68,9 @@ Read `templates/master-review-checklist.md` and use it as a coverage guide, not 
 11. **Finished-product cleanliness:** audit every learner/teacher-facing item for leaked editorial status, decision history, rejected-image records, draft/version labels, pending checks and production notes. Inspect headings, body text, tables, appendices, headers, footers, captions, alt text, hyperlinks and embedded media notes. Distinguish prohibited workflow status from legitimate scientific qualifications, simulated-data labels, safety instructions, citations, rights attributions and teacher-facing optional/suggested guidance.
 12. **Prerequisite-knowledge specificity:** inspect every lesson plan's prerequisite field. It must state the actual concepts and skills required; “Previous lessons 4 and 7”, “Lessons 5–8”, “LP1–LP9” or similar references are insufficient alone. Cross-references may supplement explicit content but must not replace it. Compare the stated prerequisites with the preceding lesson content and the upcoming lesson's demands.
 13. DOCX/PDF production, visual design and pagination.
-12. Publication readiness and human-review handoff.
-13. Use the resource-aware cadence in `references/11-efficient-review-and-token-budget.md` to avoid needless re-reading and over-engineering.
-14. For practical result examples, independently verify actual/pilot/sourced/simulated provenance, biological plausibility, approximate expected pattern and magnitude, units, controls, measurement resolution, variability, calculations, analysis, conclusions and recommendations. Do not require exact identity with a hypothetical dataset; do not accept unsupported precision.
+14. Publication readiness and human-review handoff.
+15. Use the resource-aware cadence in `references/11-efficient-review-and-token-budget.md` to avoid needless re-reading and over-engineering.
+16. For practical result examples, independently verify actual/pilot/sourced/simulated provenance, biological plausibility, approximate expected pattern and magnitude, units, controls, measurement resolution, variability, calculations, analysis, conclusions and recommendations. Do not require exact identity with a hypothetical dataset; do not accept unsupported precision.
 
 ## Mandatory numbering and illustration consistency behaviour
 
@@ -172,15 +172,15 @@ Unless the user requests another format, provide:
 3. Classification of teaching deliverables versus internal editorial files.
 4. Finished-product cleanliness audit, listing every status leak and confirming any clean documents checked.
 5. Prerequisite-knowledge specificity audit across all lesson plans, with each inadequate entry and its proposed explicit content.
-3. Priority findings table.
-4. Detailed findings with evidence and recommended fixes.
-5. Practical investigation audit: scaffold level, report components checked, teacher protocol/exemplar alignment, data provenance and simulated-results plausibility.
-6. Numbering and illustration-to-text audit coverage, including each figure's effective-PPI gate, print-size/zoom/grayscale results and limitations.
-7. URL/resource audit summary where URLs are in scope: URL occurrences discovered, unique destinations, destinations opened, content actually inspected, citation-support checks, redirects, restrictions, broken/unavailable and untested links. Link the full `templates/url-resource-audit-register.csv`.
-8. Areas checked and found sound (briefly, to avoid needless changes).
-9. Unverified items and missing evidence.
-10. Recommended correction order.
-11. Human reviewer handoff checklist.
+6. Priority findings table.
+7. Detailed findings with evidence and recommended fixes.
+8. Practical investigation audit: scaffold level, report components checked, teacher protocol/exemplar alignment, data provenance and simulated-results plausibility.
+9. Numbering and illustration-to-text audit coverage, including each figure's effective-PPI gate, print-size/zoom/grayscale results and limitations.
+10. URL/resource audit summary where URLs are in scope: URL occurrences discovered, unique destinations, destinations opened, content actually inspected, citation-support checks, redirects, restrictions, broken/unavailable and untested links. Link the full `templates/url-resource-audit-register.csv`.
+11. Areas checked and found sound (briefly, to avoid needless changes).
+12. Unverified items and missing evidence.
+13. Recommended correction order.
+14. Human reviewer handoff checklist.
 
 If asked to save files, create a new review folder or separate output bundle. Never overwrite the manuscript. Use `templates/findings-register.csv`, `templates/source-evidence-register.csv` and `templates/cross-document-consistency.csv` as appropriate. For systematic sequence/cross-reference checks, use `templates/object-numbering-register.csv`; for visual comparison, use `templates/figure-to-text-audit-register.csv`; for any in-scope web links or citations, use `templates/url-resource-audit-register.csv` and the procedure in `references/13-url-and-online-resource-verification.md`. Include a human handoff using `templates/human-review-handoff.md` where relevant. Add page/image contact sheets only when they help navigation. Do not create empty registers merely to make a package look complete.
 
