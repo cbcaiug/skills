@@ -2,7 +2,7 @@
 
 Upstream repository: cbcaiug/cbcaiug_canvas_firebase
 Upstream branch: main
-Synchronization date: 2026-12-09
+Synchronization date: 2026-12-15
 Policy: exact source snapshots for offline/Quick.AWS and local-IDE use. The app repository remains the upstream source of truth; changes are synchronized deliberately, never silently.
 
 | Local file | Upstream path | Git blob SHA | Scope |
