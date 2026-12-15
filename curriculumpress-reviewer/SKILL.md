@@ -23,6 +23,7 @@ This Skill is a **reviewer**, not the authoring Skill. Its default job is to ins
 8. **Every finding needs evidence.** Identify the file, page, section, LO, activity, question, table or figure, quote/paraphrase the relevant evidence briefly, explain the impact and recommend a proportionate fix.
 9. **Keep reviews non-destructive.** Do not edit source files or manuscripts during a review unless the user explicitly asks for corrections. Create a separate report and findings register when requested.
 10. **Be transparent about limits.** Never claim to have inspected unviewed pages, checked inaccessible sources, verified copyright, tested Word rendering or run a tool unless that work was actually performed.
+11. **Audit the boundary between teaching products and editorial records.** Learner notes, teacher resources, Schemes of Work, lesson plans, AoI materials, worksheets, assessments and their embedded media are finished products. Identify and report any internal decision history, rejected options, draft/version labels, progress status, pending checks or AI/editorial notes that have leaked into them. Check prerequisite knowledge in every lesson plan for explicit content, not lesson-number-only references. Read and apply Studio references/27-clean-teaching-products.md.
 
 ## When this Skill should be used
 
@@ -31,7 +32,7 @@ Use it when the user asks to review, evaluate, audit, proofread, verify, quality
 ## First actions: establish the review context
 
 1. Identify the review target and the intended scope. Infer it from the supplied package when clear; ask only if a missing decision would materially change the review.
-2. Inspect the supplied directory or ZIP. Inventory every file, including nested folders, duplicate versions, figures, source data, DOCX, PDF, Markdown, JSON, spreadsheets and review records.
+2. Inspect the supplied directory or ZIP. Inventory every file, including nested folders, duplicate versions, figures, source data, DOCX, PDF, Markdown, JSON, spreadsheets and review records. Classify each item as a teaching deliverable for learners/teachers or an internal editorial/production record; do not treat an author-only register or HANDOVER as a teacher resource.
 3. Identify the authoritative/current manuscript version. Use version labels, timestamps, manifests and project instructions. If versions conflict or cannot be distinguished, report the ambiguity; do not silently choose a convenient file.
 4. Identify the corresponding outline, approved outline, LO metadata, teacher resource, image assets and source documents.
 5. Read the current project instructions and applicable authoring standards. Locate the current theme and design tokens. If local and global project standards conflict, record the conflict and ask which one governs only if it affects the verdict.
@@ -64,7 +65,9 @@ Read `templates/master-review-checklist.md` and use it as a coverage guide, not 
 8. Numbering, cross-reference and illustration-to-text consistency. Read `references/12-numbering-and-illustration-to-text-consistency.md`; use the relevant numbering and figure-audit registers.
 9. Cross-document consistency and teacher-resource alignment.
 10. Language, accessibility and editorial quality.
-11. DOCX/PDF production, visual design and pagination.
+11. **Finished-product cleanliness:** audit every learner/teacher-facing item for leaked editorial status, decision history, rejected-image records, draft/version labels, pending checks and production notes. Inspect headings, body text, tables, appendices, headers, footers, captions, alt text, hyperlinks and embedded media notes. Distinguish prohibited workflow status from legitimate scientific qualifications, simulated-data labels, safety instructions, citations, rights attributions and teacher-facing optional/suggested guidance.
+12. **Prerequisite-knowledge specificity:** inspect every lesson plan's prerequisite field. It must state the actual concepts and skills required; “Previous lessons 4 and 7”, “Lessons 5–8”, “LP1–LP9” or similar references are insufficient alone. Cross-references may supplement explicit content but must not replace it. Compare the stated prerequisites with the preceding lesson content and the upcoming lesson's demands.
+13. DOCX/PDF production, visual design and pagination.
 12. Publication readiness and human-review handoff.
 13. Use the resource-aware cadence in `references/11-efficient-review-and-token-budget.md` to avoid needless re-reading and over-engineering.
 14. For practical result examples, independently verify actual/pilot/sourced/simulated provenance, biological plausibility, approximate expected pattern and magnitude, units, controls, measurement resolution, variability, calculations, analysis, conclusions and recommendations. Do not require exact identity with a hypothetical dataset; do not accept unsupported precision.
@@ -80,6 +83,45 @@ A publication-gate review must account for every in-scope figure individually. A
 ## Practical investigation and exemplar-data review
 
 For the detailed method, read `references/14-investigation-report-and-results-review.md`. Review the presence and quality of applicable investigation stages, not merely whether headings exist. Check that learner-designed work provides meaningful, scaffolded decisions; unfamiliar or safety-critical methods are not left for novices to invent; and the teacher resource supplies a complete safe protocol. Independently assess exemplar and simulated results against the stated method, Biology, units, approximate scale/pattern, controls, variability and measurement precision. Recalculate derived values and verify the analysis, conclusion and recommendations. Clearly distinguish model data from actual learner or teacher-trial observations.
+
+## Finished-product cleanliness audit
+
+Treat learner notes, teacher resources, Schemes of Work, lesson plans, AoI task sheets and guides, worksheets, assessments, classroom activity sheets, rubrics and their embedded figures/media as teaching deliverables. They are intended to be used by a learner or teacher, not to explain the author's or AI partner's workflow.
+
+Inspect every such deliverable for internal material, including:
+- Draft/provisional/unapproved/version status in visible text, headers or footers.
+- Approval or decision history, accepted/rejected choices and reasons.
+- Pending/open checks, “not yet written”, “not verified”, “[CHECK]”, source-reading limitations, QR/video test status, rights-pending or print-proof reminders.
+- Editorial/production sections such as “Editorial notes and open checks”, image-selection logs, rejected-image tables, asset review history or AI-workspace notes.
+- References to what the author, reviewer or AI partner has or has not done.
+
+Record the exact file, page/section and leaked text, identify the correct internal destination (outline, HANDOVER, relevant register or reviewer report), and recommend the smallest sufficient correction. Do not silently edit during review.
+
+Do not falsely flag useful instructional content as status leakage. Normally retain:
+- Scientific caveats and real limits of a model or explanation.
+- “Simulated data”, “conceptual graph” and “not to scale” where needed for accurate interpretation.
+- Safety instructions, complete practical protocols, citations and required rights/figure credits.
+- “Suggested”, “optional”, “possible response”, “accept any scientifically sound answer” and other teacher-facing pedagogical guidance.
+- A concise and accurate explanation that a suggested method is not mandated by NCDC, where necessary to prevent a teacher misunderstanding it.
+
+If an item is unresolved, the issue is not fixed by rewriting its status in teacher-friendly language. Recommend verification/completion before inclusion, or removal/deferment from the teaching product with the reason retained in the internal record.
+
+Keep internal files internal: outlines, HANDOVER, asset/source/claims/multimedia registers, review reports and change logs may and should preserve editorial status. Check that the teacher/learner distribution set is clearly separated from these records.
+
+## Prerequisite-knowledge specificity audit
+
+For every lesson plan in scope, inspect the full prerequisite field and the prior lesson or curriculum content it references. A lesson number, lesson range or cross-reference is not itself knowledge. Flag entries where the only or main content is a reference such as “Previous lessons 4 and 7”, “Lesson 5”, “Lessons 5–8”, “LP1–LP9” or “see previous lesson”.
+
+A sufficient prerequisite describes the actual prior concepts, facts, relationships and skills the teacher needs to activate. For example, instead of “Lesson 5”, a plan might state: “Learners should be able to describe how glycolysis converts glucose to two three-carbon pyruvate molecules, with a net gain of two ATP and the reduction of NAD to NADH.” A cross-reference may be added in parentheses for navigation, but explicit knowledge must come first.
+
+Check that:
+- Prerequisites are specific to the next lesson, not a blanket list of all earlier topics.
+- The stated prior content is actually taught/available in the referenced earlier lesson or curriculum.
+- The following lesson's learning activities genuinely rely on the listed knowledge.
+- Where mastery is uncertain, a brief low-stakes diagnostic/retrieval step is planned rather than assuming all learners remember.
+- Earlier LO(a) plans are also checked; do not assume that a better early sequence means every entry is sufficient.
+
+Report each inadequate prerequisite with its lesson ID, exact current wording, the missing knowledge/skill detail and a recommended explicit rewrite. Do not invent content that is absent from the supplied lesson sequence; mark any prerequisite that cannot be established from the evidence as an author/editor query in the internal review.
 
 ## Evidence and finding format
 
@@ -127,6 +169,9 @@ The verdict applies only to the scope actually reviewed. It is not NCDC approval
 Unless the user requests another format, provide:
 1. Executive verdict and scope.
 2. Files/sources actually inspected and not inspected.
+3. Classification of teaching deliverables versus internal editorial files.
+4. Finished-product cleanliness audit, listing every status leak and confirming any clean documents checked.
+5. Prerequisite-knowledge specificity audit across all lesson plans, with each inadequate entry and its proposed explicit content.
 3. Priority findings table.
 4. Detailed findings with evidence and recommended fixes.
 5. Practical investigation audit: scaffold level, report components checked, teacher protocol/exemplar alignment, data provenance and simulated-results plausibility.
@@ -155,6 +200,8 @@ When reconciling reviews:
 If asked only to review, do not edit. If the user asks to implement corrections, first produce or confirm an agreed correction list, work on copies/new versions, preserve originals, and report exactly what changed. Never silently alter curriculum wording, scientific meaning, diagrams, assessment demands or approved design tokens.
 
 ## Shared Studio standards (authoritative source)
+
+Also read the sibling Studio Skill's references/27-clean-teaching-products.md. It governs status separation, teacher-resource voice, clean lesson plans and prerequisite-knowledge specificity.
 
 Before assessing a coursebook opening, assessment, figure, table, Watch it panel, template or project-space decision, read the sibling Studio Skill's current `../curriculumpress-studio/references/24-coursebook-house-rules.md`, `../curriculumpress-studio/references/25-project-space-and-file-governance.md`, `../curriculumpress-studio/references/26-prompt-library-and-integration.md`, `../curriculumpress-studio/references/20-figure-legibility-and-output-qa.md`, and the applicable theme tokens, references and templates. These are the authoritative authoring standards. Do not reproduce them here or enforce remembered/older versions.
 
