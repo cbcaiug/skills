@@ -23,6 +23,12 @@ For each, record the content anchor, learning purpose, approximate size/orientat
 
 Do not assign a fixed number of pages to every LO before content is written. Page estimates are provisional until content, assets and trim size are confirmed.
 
+## 2A. Responsive panel orientation
+
+Side-by-side (left/right) panels are a flexible layout choice, not a fixed requirement. Use them only when the page width, text length, diagram scale and response-space needs allow both panels to remain comfortable to read. When the available space is limited—or side-by-side placement would cause cramped text, undersized labels, reduced writing space or crowded figures—stack the panels vertically (upper then lower). Preserve logical reading order, comparison labels, panel headings and cross-references. Do not shrink fonts or squeeze content just to preserve a two-column arrangement. Apply this to comparisons, activities, case studies, answer panels, lesson-plan components, AoI materials and teacher/learner pages.
+
+A stacked layout is preferable to a visually balanced but unreadable side-by-side layout. Reconsider page breaks, orientation, full-width placement or a multi-page continuation before reducing approved type size.
+
 ## 3. Paragraph integrity
 
 - Keep ordinary explanatory paragraphs together on one page when the paragraph can reasonably fit within the available page area.
@@ -82,7 +88,8 @@ Apply constraints selectively. Do not set every paragraph in an entire section t
 - Avoid a page with only a heading or a small orphaned block unless it is a deliberate chapter opener.
 - If keep rules produce large blank regions, redesign the composition: move a figure, shorten a callout, adjust column arrangement or split content at a semantic boundary.
 - Do not reduce body font size or line spacing excessively to force content onto a page.
-- Choose full-page, half-page and side-by-side figure treatments based on educational importance and final readability.
+- Choose full-page, half-page, side-by-side or vertically stacked panel/figure treatments based on educational importance, available width and final readability. If two panels cannot sit side by side without crowding or reducing type, stack them upper-and-lower.
+- Keep all newly added or revised text (including captions, tables, labels, annotations and panel text) clean and readable at actual print size and 100% PDF view; additionally inspect it at 200% for blur, glyph defects, clipping, overlap and wrapping faults. A 200% check does not replace normal-size legibility.
 - The printer's confirmed trim size, margins, gutter and binding allowance control final dimensions.
 
 ## 9. Final rendered-page inspection
@@ -97,6 +104,8 @@ Render all pages after the last document modification. Inspect:
 - Low-resolution or unreadable labels.
 - Empty/overfull pages and unexpected blank pages.
 - Text/illustration overlap, clipping and footer collision.
+- Newly added or revised text at 100% and 200% PDF zoom, including rasterised text and labels.
+- Whether left/right panels should instead be stacked vertically to preserve legibility and response space.
 - Page numbering, cross-references, links and QR codes.
 
 Fix the source DOCX/template and render again. Record inspected page count, renderer/version, unresolved issues and reviewer. If every page was not inspected, state exactly what was inspected.
