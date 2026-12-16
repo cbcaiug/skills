@@ -19,7 +19,8 @@ Before locking page size, margins, typography or binding, inspect the current NC
 - Keep tables readable, avoid splitting rows, repeat header rows for long tables and allow page breaks between rows.
 - Keep figures with captions and relevant explanation; match uploaded assets to stable figure IDs before placement.
 - Apply asset-first placement and media link rules in `16-asset-first-illustration-production.md` and `17-multimedia-and-digital-resources.md`.
-- Apply paragraph integrity, heading attachment and page-balance rules in `18-page-composition-and-pagination.md`.
+- Apply paragraph integrity, heading attachment, responsive panel orientation and page-balance rules in `18-page-composition-and-pagination.md`. When a side-by-side layout makes either panel cramped, stack the panels vertically instead of shrinking type or content.
+- When source evidence is in a scan, image-heavy PDF or visually structured page—or extracted text is incomplete, garbled or ambiguous—inspect the relevant full-page image at sufficient resolution and zoom. Use detail crops as supplements, not replacements for page context; do not rely on OCR alone for visual evidence.
 - Add alt text to images and meaningful headings for navigation.
 - Keep equation, chemical notation and units accurate and consistently formatted.
 - Check cross-references, contents and page numbers after final pagination.
@@ -29,8 +30,9 @@ Before locking page size, margins, typography or binding, inspect the current NC
 1. Export from the approved final DOCX using a controlled renderer.
 2. Confirm intended page size, orientation, fonts and searchable text.
 3. Render every PDF page to an image.
-4. Inspect every page at normal reading size and 100% zoom where feasible.
-5. Check clipping, overlap, unexpected blank pages, split sentences/paragraphs, widows/orphans, headings detached from content, captions separated from figures/tables, split table rows, repeated headers, figure-label correspondence, image distortion/crop/resolution, video links/QR targets, contrast, page sequence, footer/header consistency and reading order.
+4. Inspect every page at normal reading size and 100% zoom; inspect every newly added or revised text element again at 200% zoom.
+5. At 200%, confirm added/revised prose, table text, panel content, captions, labels, footnotes and figure annotations remain crisp and readable, with no raster blur, clipped glyphs, malformed characters, overlaps or broken wrapping. This detail check supplements actual print-size and 100% legibility; it does not excuse text that is too small at normal size.
+6. Check clipping, overlap, unexpected blank pages, split sentences/paragraphs, widows/orphans, headings detached from content, captions separated from figures/tables, split table rows, repeated headers, figure-label correspondence, image distortion/crop/resolution, video links/QR targets, contrast, page sequence, footer/header consistency and reading order.
 6. Fix defects in the DOCX/template and re-render. Do not patch only the PDF unless the author expressly directs that route and the editable source is also reconciled.
 7. Run accessibility checks for heading hierarchy, alt text, table headers, links, searchable text and reading order.
 8. Record renderer/version, inspection date, pages inspected, reviewer and unresolved defects.
