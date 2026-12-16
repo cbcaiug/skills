@@ -2,7 +2,7 @@
 
 ## 1. Inspect every in-scope visual in context
 
-Review the original image asset and the rendered page where it appears. Do not rely only on filenames, alt text, captions, image-generation prompts, OCR or a contact sheet. For every material figure, check:
+Review the original image asset and the rendered page where it appears. When the source is a PDF, scan or image-heavy page, inspect the relevant full-page source image at sufficient resolution and zoom; use enlarged crops for detail while retaining page context. Do not rely only on filenames, alt text, captions, image-generation prompts, OCR, extracted text or a contact sheet. For every material figure, check:
 - scientific accuracy of anatomy, morphology, structures and relationships;
 - correct orientation, relative positioning, scale and connectivity;
 - labels, leader lines, arrows, arrowheads and direction of movement;
