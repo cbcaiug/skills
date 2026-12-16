@@ -17,6 +17,8 @@ If project-local and global versions differ, record the discrepancy. If no forma
 
 When available, inspect both the editable source (DOCX/ODT) and the final PDF. Render every PDF page to images and visually inspect all pages for a publication-gate review. For a scoped review, inspect every page containing the target section/figures plus representative pages elsewhere; state the extent.
 
+Inspect pages at normal reading/actual print size and 100% PDF zoom. Inspect all newly added or revised text elements again at 200% PDF zoom, including prose, panel text, tables, captions, footnotes, labels and annotations. They must remain crisp and readable without blur, clipped glyphs, malformed characters, collisions, raster artefacts or broken wrapping. The 200% check supplements normal-size legibility; it is not a reason to accept type that is too small at print size.
+
 Do not say "visually inspected" if only document XML, text extraction, a contact sheet or a subset of pages was checked. Contact sheets help navigation but do not replace full-size inspection of dense figures and small text.
 
 ## 3. Theme fidelity
@@ -53,6 +55,8 @@ Check every rendered page for:
 - page-number, running-header and section-title correctness.
 
 Do not demand that every large component fit on one page. For oversized components, continuation is acceptable if it is clear, balanced and occurs at a logical point. Do not recommend huge blank areas just to keep a long paragraph together; split long prose at natural meaning boundaries.
+
+Treat side-by-side panels as optional. If available width is insufficient, or a left/right arrangement crowds text, figures or response space, recommend stacking the panels vertically (upper then lower). Do not preserve columns by shrinking type below the approved theme or by reducing meaningful content. Check the revised order and comparison cues remain clear.
 
 ## 5. DOCX/PDF export fidelity
 
