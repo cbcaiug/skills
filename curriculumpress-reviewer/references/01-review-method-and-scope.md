@@ -38,7 +38,7 @@ Record for each source whether it was:
 - visually inspected page by page;
 - checked against an external source.
 
-For scanned books, inspect page images. Do not rely only on broken or incomplete OCR/text extraction. For image-heavy PDFs, verify figures visually. If the PDF is over the host's visual-analysis limit, split/extract relevant sections or state the limitation.
+For scanned books, inspect page images. Also inspect page images whenever extracted text is incomplete, garbled, unreadable or ambiguous, or when diagrams, tables, annotations, figure labels, arrows, scale bars or spatial relationships carry meaning. Open the relevant full-page image at sufficient resolution and zoom; use enlarged crops for fine detail without losing the full-page context. Do not rely on OCR/text extraction alone as visual verification. If the PDF is over the host's visual-analysis limit, split/extract relevant sections or state the limitation precisely.
 
 ## 5. Efficient review
 
