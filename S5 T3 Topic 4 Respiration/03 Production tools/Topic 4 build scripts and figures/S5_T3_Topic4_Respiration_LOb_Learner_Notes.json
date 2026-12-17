@@ -1,0 +1,1267 @@
+{
+  "metadata": {
+    "title": "Biology S5 Topic 4 Respiration — Learner’s notes, LO (b) (DRAFT v0.1)",
+    "footer_text": "Biology S5 | Topic 4 Respiration | Learner’s notes, LO (b) | DRAFT v0.1",
+    "page_profile": "book_189x248"
+  },
+  "blocks": [
+    {
+      "type": "chapter_opener",
+      "eyebrow": "BIOLOGY · SENIOR FIVE · TERM THREE",
+      "topic_title": "Respiration",
+      "subtitle": "Learning outcome (b): Biochemical processes leading to ATP production; physical activity and respiratory poisons"
+    },
+    {
+      "type": "panel",
+      "kind": "competency",
+      "title": "Competency",
+      "body": "The learner appreciates how living organisms generate cellular energy, by analysing respiratory processes and the chemical breakdown of food within cells, to make informed decisions that promote good health and wellbeing."
+    },
+    {
+      "type": "panel",
+      "kind": "learning_outcomes",
+      "title": "Learning outcome (b)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "analyse the biochemical processes leading to ATP production in living organisms, and how these processes are affected by physical activities and respiratory poisons (cyanide). (u, s, gs, v/a)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Depth note: (Details of biochemistry are not required)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "1 A purposeful opening"
+    },
+    {
+      "type": "paragraph",
+      "text": "In learning outcome (a) you mapped where each stage of aerobic respiration happens and how ATP is used. In this learning outcome you will follow what happens to carbon, hydrogen and ATP through the stages themselves, and you will use that map to explain two real questions: what happens to the body during physical activity, and what a respiratory poison such as cyanide does to a cell."
+    },
+    {
+      "type": "panel",
+      "kind": "explore",
+      "title": "Explore — an athletics day puzzle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Work in pairs, without your notes. Your school is holding an inter-house athletics day. Two events are described below."
+        },
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "In the 100 m sprint, a runner finishes quickly and keeps breathing hard for some minutes afterwards.",
+            "In the 3000 m race, a runner holds a steady pace for much longer."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Answer these questions and write short answers in your notebook. Spend about 10 minutes on this task."
+        },
+        {
+          "type": "list",
+          "style": "num",
+          "items": [
+            "Who needs ATP regenerated fastest — the sprinter or the distance runner?",
+            "Who needs ATP regenerated for longest?",
+            "Muscle cells hold only a small amount of ATP. Where does the rest come from?",
+            "Redraw the stage map you met in learning outcome (a): the four stages of aerobic respiration and their sites. Keep it; you will need it at every stage in this learning outcome."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Keep your answers. The puzzle returns in Section 8."
+    },
+    {
+      "type": "paragraph",
+      "text": "As you read these notes, ask three tracking questions at every stage — the same three you met at the end of learning outcome (a):"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "**Carbon:** where do the carbon atoms go?",
+        "**Hydrogen and electrons:** where are they carried?",
+        "**ATP:** is it made directly, or through the proton gradient?"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 4.3, the tracker sheet, records your answers for each stage in one place. You will fill it in as you work through Sections 3 to 5."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "2 Controlled oxidation: energy in small steps"
+    },
+    {
+      "type": "paragraph",
+      "text": "Respiration does not burn food the way a fire does. Inside a cell, food is oxidised in a series of small, enzyme-controlled steps. Oxidation here means the removal of hydrogen (or electrons) from a molecule. At each step, a small amount of energy is released and transferred to ATP."
+    },
+    {
+      "type": "paragraph",
+      "text": "The hydrogen removed at each step is not released into the cell loose. It is accepted by two carrier molecules called coenzymes:"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "**NAD⁺** accepts hydrogen and becomes **NADH**.",
+        "**FAD** accepts hydrogen and becomes **FADH₂**."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "NADH and FADH₂ carry the hydrogen to the inner mitochondrial membrane, where its energy is used to make ATP in the later stages. Carrying hydrogen away in this controlled way is what keeps energy release small and usable at every step, instead of one large release as in burning."
+    },
+    {
+      "type": "panel",
+      "kind": "key_definition",
+      "title": "Key definition — oxidation, reduction and dehydrogenation",
+      "body": "Oxidation: the removal of hydrogen (or electrons) from a molecule. Reduction: the gain of hydrogen (or electrons). Dehydrogenation: another name for the removal of hydrogen from a substrate."
+    },
+    {
+      "type": "panel",
+      "kind": "key_definition",
+      "title": "Key definition — coenzyme",
+      "body": "A non-protein molecule that helps an enzyme carry out its reaction. NAD⁺ and FAD are coenzymes that carry hydrogen during respiration."
+    },
+    {
+      "type": "panel",
+      "kind": "stop_think",
+      "title": "Stop and think",
+      "body": "A match burns sugar quickly and releases its energy all at once as light and heat. A cell breaks down the same sugar in small steps. Explain why the small steps suit a living cell."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "3 Glycolysis in the cytoplasm"
+    },
+    {
+      "type": "paragraph",
+      "text": "Glycolysis is the first stage of respiration. It takes place in the cytoplasm (the cytosol) of the cell — outside the mitochondrion. Two features of glycolysis matter for everything that follows:"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "It does **not** need oxygen.",
+        "It does **need a supply of NAD⁺** to accept the hydrogen removed from the fuel."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "What happens in glycolysis, in outline:"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "A glucose molecule (6C) is phosphorylated, using 2 ATP.",
+        "The phosphorylated molecule is split into two molecules of triose phosphate (3C each).",
+        "The two triose phosphate molecules are oxidised: 2 NAD⁺ accept hydrogen and become 2 NADH.",
+        "4 ATP are made directly by substrate-level phosphorylation. Because 2 ATP were invested, the net gain is 2 ATP per glucose.",
+        "The end products are two molecules of pyruvate (3C each)."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "No oxygen is used at any point in glycolysis. This is why glycolysis can continue when oxygen is unavailable — as you will see in Section 6. But the pathway still depends on NAD⁺: if no NAD⁺ is available, glycolysis stops too."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.6 shows glycolysis with carbon circles and an ATP–NAD ledger: carbon circles 6 → 2 × 3, 2 ATP in and 4 out (net 2), and 2 NAD⁺ becoming 2 NADH.",
+      "space_after_pt": 6
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.6  Glycolysis with carbon circles and an ATP–NAD ledger",
+      "text": "Figure artwork pending. Original vector diagram to be produced: six carbon circles (glucose) splitting into two groups of three (pyruvate); 2 ATP invested, 4 ATP made, net 2 shown in a ledger; 2 NAD⁺ → 2 NADH; black arrows only; site labelled ‘cytoplasm’. Alt text: “Diagram of glycolysis: a six-carbon glucose molecule splits into two three-carbon pyruvate molecules in the cytoplasm, with two ATP used, four ATP made and two NADH formed.”"
+    },
+    {
+      "type": "panel",
+      "kind": "watch_it",
+      "title": "Watch it — Glycolysis",
+      "body": "HHMI BioInteractive animation. Guided prompt: count the ATP used and made, and count how many NADH are formed. Offline alternative: Fig. 4.6 and Activity 4.2.1.",
+      "url": "https://www.biointeractive.org/classroom-resources/glycolysis",
+      "link_text": "Watch “Glycolysis”:"
+    },
+    {
+      "type": "panel",
+      "kind": "pair_activity",
+      "title": "Activity 4.2.1  Glycolysis bead ledger  (in pairs, about 20 minutes)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In this activity you will model glycolysis with beads and tokens, and complete an investment–payoff ledger that records where every ATP and every hydrogen ends up."
+        },
+        {
+          "type": "list",
+          "style": "num",
+          "items": [
+            "Six joined beads represent one glucose molecule. Add 2 phosphate tokens to show the 2 ATP invested.",
+            "Split the six beads into two groups of three to show the two triose phosphate molecules.",
+            "Move hydrogen tokens from the beads into 2 ‘NAD⁺ cups’, and record that they become 2 NADH.",
+            "Place 4 ATP tokens in the payoff column and complete the ledger: 2 ATP invested, 4 ATP made, net gain 2 ATP per glucose.",
+            "Record what happened to NAD⁺: how many NAD⁺ accepted hydrogen, and what they became.",
+            "Write two sentences: (i) why glycolysis does not need oxygen; (ii) why it still needs NAD⁺."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "4 The link reaction and the Krebs cycle"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The link reaction"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pyruvate made in the cytoplasm must cross both membranes of a mitochondrion to reach the matrix. In the matrix, the link reaction happens:"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "Pyruvate (3C) is decarboxylated: one carbon leaves as carbon dioxide.",
+        "It is dehydrogenated: NAD⁺ accepts hydrogen and becomes NADH.",
+        "The remaining 2-carbon acetyl group joins coenzyme A, forming acetyl-CoA."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "This happens twice for every glucose molecule, because one glucose produces two pyruvate molecules. Acetyl-CoA is the entry point of the Krebs cycle, and you will meet it again in Section 9 as the meeting point of carbohydrate, fat and protein breakdown."
+    },
+    {
+      "type": "panel",
+      "kind": "key_definition",
+      "title": "Key definition — decarboxylation and acetyl-CoA",
+      "body": "Decarboxylation: the removal of carbon dioxide from a molecule. Acetyl-CoA: a 2-carbon acetyl group joined to coenzyme A; it enters the Krebs cycle."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "The Krebs cycle"
+    },
+    {
+      "type": "paragraph",
+      "text": "In the matrix, the 2-carbon acetyl group combines with a 4-carbon molecule (oxaloacetate) to form a 6-carbon molecule (citrate). The citrate is then converted through a 5-carbon molecule back to the 4-carbon oxaloacetate, ready to accept the next acetyl group. As the cycle turns:"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "two carbon dioxide molecules are released per turn;",
+        "hydrogen is removed and accepted by carriers: 3 NADH and 1 FADH₂ are formed per turn;",
+        "1 ATP is made directly per turn by substrate-level phosphorylation."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Two turns happen per glucose molecule (one for each acetyl-CoA), so per glucose the cycle releases 4 CO₂, forms 6 NADH and 2 FADH₂, and makes 2 ATP directly. The main role of the cycle is not ATP production: it is handing hydrogen to the carriers NAD⁺ and FAD, for the stage in Section 5."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Simplified carbon accounting.** Across glycolysis, the link reaction and the Krebs cycle, carbon equivalent to all six glucose carbons leaves as carbon dioxide. The two acetyl carbons that enter a turn are not the ones released in that same turn; they are released in later turns. For this course you need the simplified accounting only — you do not need to follow individual carbon atoms through every turn."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.7 shows the link reaction and the Krebs cycle: 3C → 2C + CO₂, then 2C + 4C → 6C → 5C → 4C with CO₂ in blue, NADH, FADH₂ and ATP badges, and ‘× 2 per glucose’.",
+      "space_after_pt": 6
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.7  Link reaction and Krebs cycle",
+      "text": "Figure artwork pending. Original vector diagram to be produced: pyruvate (3C) → 2C + CO₂ (blue) with NADH, then acetyl-CoA entering a cycle 2C + 4C → 6C → 5C → 4C with CO₂ (blue), NADH, FADH₂ and ATP badges, labelled ‘× 2 per glucose’; site labelled ‘mitochondrial matrix’; caption note ‘simplified carbon accounting’. Alt text: “Diagram of the link reaction and the Krebs cycle in the mitochondrial matrix: pyruvate loses carbon dioxide and hydrogen to form acetyl-CoA, which enters the cycle; per turn two carbon dioxide molecules, three NADH, one FADH₂ and one ATP are produced.”"
+    },
+    {
+      "type": "panel",
+      "kind": "watch_it",
+      "title": "Watch it — Pyruvate dehydrogenase",
+      "body": "HHMI BioInteractive animation of the link reaction. Guided prompt: which three products leave this step? Offline alternative: Fig. 4.7.",
+      "url": "https://www.biointeractive.org/classroom-resources/pyruvate-dehydrogenase",
+      "link_text": "Watch “Pyruvate dehydrogenase”:"
+    },
+    {
+      "type": "panel",
+      "kind": "watch_it",
+      "title": "Watch it — Citric acid cycle",
+      "body": "HHMI BioInteractive animation. Guided prompt: what leaves the cycle as waste, and what carries the energy on? Offline alternative: Fig. 4.7 and Activity 4.2.2.",
+      "url": "https://www.biointeractive.org/classroom-resources/citric-acid-cycle",
+      "link_text": "Watch “Citric acid cycle”:"
+    },
+    {
+      "type": "panel",
+      "kind": "pair_activity",
+      "title": "Activity 4.2.2  Krebs flowchart with tracker  (in pairs, about 20 minutes)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In this activity you will build a flowchart of the link reaction and the Krebs cycle, then record what each stage produces in the tracker sheet (Table 4.3)."
+        },
+        {
+          "type": "list",
+          "style": "num",
+          "items": [
+            "Draw a flowchart showing: pyruvate (3C) → decarboxylation (CO₂ in blue) → acetyl-CoA → the cycle (6C → 5C → 4C), with CO₂ in blue at each release.",
+            "Add badges for every NADH, FADH₂ and ATP produced, using the carbon numbers 6C, 3C, 2C, 4C, 6C, 5C.",
+            "Record the outputs per turn: 2 CO₂, 3 NADH, 1 FADH₂, 1 ATP.",
+            "Record the outputs per glucose (× 2): 4 CO₂, 6 NADH, 2 FADH₂, 2 ATP — labelled ‘simplified accounting’.",
+            "Answer in one sentence: what is the main role of the Krebs cycle?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "5 Electron transport and oxidative phosphorylation"
+    },
+    {
+      "type": "paragraph",
+      "text": "You met chemiosmosis in Senior Five Term Two, in the light-dependent stage of photosynthesis, and again in learning outcome (a). The principle is the same here; the energy source is different. In photosynthesis the energy comes from light. In respiration it comes from the electrons carried by NADH and FADH₂."
+    },
+    {
+      "type": "paragraph",
+      "text": "At the inner mitochondrial membrane:"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "NADH passes its electrons to the first protein complex of the electron transport chain. FADH₂ enters later, so fewer protons are pumped and less ATP results from its electrons.",
+        "Energy released as the electrons pass along the chain is used to pump protons from the matrix into the intermembrane space, so a proton gradient builds up across the inner membrane.",
+        "Protons flow back into the matrix through ATP synthase. The flow drives ADP + Pi → ATP. Making ATP in this way is oxidative phosphorylation (chemiosmosis).",
+        "Oxygen is the final electron acceptor at the end of the chain. It accepts electrons and protons to form water: O₂ + 4H⁺ + 4e⁻ → 2H₂O."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Most of the ATP in aerobic respiration is made at this stage. You do not need to remember a total number of ATP molecules per glucose; you need to know that a small amount is made directly in glycolysis and in the Krebs cycle, and most is made here through the proton gradient."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.8 shows the inner membrane with the electron transport chain, the proton gradient and ATP synthase: NADH to the first complex, FADH₂ entering later, electrons in black, protons pumped into the intermembrane space, protons returning through ATP synthase to make ATP, and oxygen (red) forming water.",
+      "space_after_pt": 6
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.8  Inner membrane: electron transport chain, proton gradient and ATP synthase",
+      "text": "Figure artwork pending. Original scientifically reviewed vector diagram to be produced (schematic membrane proteins). Labels and arrows: NADH → first complex; FADH₂ entry; electrons (black); H⁺ pumped (black); H⁺ through ATP synthase; ADP + Pi → ATP; O₂ (red) → H₂O; ATP-synthase head on the matrix side. Alt text: “Diagram of the inner mitochondrial membrane showing the electron transport chain pumping protons into the intermembrane space, protons returning through ATP synthase to make ATP, and oxygen accepting electrons to form water.”"
+    },
+    {
+      "type": "panel",
+      "kind": "watch_it",
+      "title": "Watch it — Electron transport chain",
+      "body": "HHMI BioInteractive animation. Guided prompts: where do the electrons end up? What would happen if that last step stopped? Offline alternative: Fig. 4.8.",
+      "url": "https://www.biointeractive.org/classroom-resources/electron-transport-chain",
+      "link_text": "Watch “Electron transport chain”:"
+    },
+    {
+      "type": "panel",
+      "kind": "watch_it",
+      "title": "Watch it — ATP synthesis",
+      "body": "HHMI BioInteractive animation. Guided prompt: what makes ATP synthase turn? Offline alternative: Fig. 4.8.",
+      "url": "https://www.biointeractive.org/classroom-resources/atp-synthesis",
+      "link_text": "Watch “ATP synthesis”:"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 4.3 is the tracker you started in Section 1. It follows one glucose molecule through the four stages. Read it with your three tracking questions: where the carbon goes, where the hydrogen goes, and how ATP is made. There is deliberately no total row: no fixed ATP total is required."
+    },
+    {
+      "type": "table",
+      "number": "4.3",
+      "caption": "Table 4.3 Tracking one glucose molecule through aerobic respiration (simplified)",
+      "headers": [
+        "Stage",
+        "Site",
+        "CO₂ released",
+        "NADH / FADH₂",
+        "ATP made directly"
+      ],
+      "rows": [
+        [
+          "Glycolysis",
+          "Cytoplasm",
+          "—",
+          "2 NADH",
+          "2 ATP (net)"
+        ],
+        [
+          "Link reaction",
+          "Mitochondrial matrix",
+          "2 (1 per pyruvate)",
+          "2 NADH",
+          "—"
+        ],
+        [
+          "Krebs cycle",
+          "Mitochondrial matrix",
+          "4 (2 per turn)",
+          "6 NADH + 2 FADH₂ (3 + 1 per turn)",
+          "2 ATP (1 per turn)"
+        ],
+        [
+          "Oxidative phosphorylation",
+          "Inner mitochondrial membrane",
+          "—",
+          "Hydrogen from NADH and FADH₂ is oxidised here; oxygen forms water",
+          "None directly — ATP is made through the proton gradient"
+        ]
+      ],
+      "widths_mm": [
+        28.0,
+        26.0,
+        26.0,
+        34.0,
+        32.8
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 4.4 compares the two ways cells make ATP. Both are phosphorylation — making ATP from ADP + Pi — but they work differently.",
+      "space_after_pt": 6
+    },
+    {
+      "type": "table",
+      "number": "4.4",
+      "caption": "Table 4.4 Substrate-level and oxidative phosphorylation compared",
+      "headers": [
+        "Feature",
+        "Substrate-level phosphorylation",
+        "Oxidative phosphorylation"
+      ],
+      "rows": [
+        [
+          "Where it happens",
+          "Cytoplasm (glycolysis) and mitochondrial matrix (Krebs cycle)",
+          "Inner mitochondrial membrane (cristae)"
+        ],
+        [
+          "How ATP is made",
+          "A phosphate group is transferred directly from another molecule to ADP",
+          "The proton gradient drives ATP synthase (chemiosmosis)"
+        ],
+        [
+          "Oxygen needed directly?",
+          "No",
+          "Yes — oxygen is the final electron acceptor"
+        ],
+        [
+          "Hydrogen carriers involved?",
+          "No",
+          "Yes — electrons arrive from NADH and FADH₂"
+        ],
+        [
+          "Share of ATP made",
+          "Small: 2 + 2 ATP per glucose",
+          "Most of the ATP in aerobic respiration"
+        ]
+      ],
+      "widths_mm": [
+        44.0,
+        51.4,
+        51.4
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "paragraph",
+      "text": "You will model the electron transport chain — and what happens when it is blocked — in Activity 4.2.3, after Section 7."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "6 When oxygen is unavailable: NAD⁺ regeneration and fermentation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Without oxygen, the electron transport chain cannot pass electrons on: oxygen is the final acceptor, so the chain stops. NADH and FADH₂ cannot be reoxidised, and the cell runs short of NAD⁺ and FAD. The link reaction and the Krebs cycle stop, because they need NAD⁺ and FAD to accept hydrogen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Glycolysis can still continue, because it happens in the cytoplasm and does not need oxygen — but only if NAD⁺ is supplied. The cell regenerates NAD⁺ by using the hydrogen in NADH to reduce pyruvate:"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "**In mammalian muscle cells**, pyruvate is reduced to **lactate**.",
+        "**In yeast**, pyruvate is converted to **ethanol and carbon dioxide**. Some plant tissues under low oxygen, such as rice roots, do the same."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "This process is fermentation. Its purpose is to regenerate NAD⁺ so that glycolysis can keep running. Fermentation adds no ATP beyond the ATP of glycolysis: the cell gets net 2 ATP per glucose and no more, until oxygen is available again. The lactate can later be converted in the liver."
+    },
+    {
+      "type": "paragraph",
+      "text": "The word equations you met in Senior Three are recalled here, not retaught. Two corrections to carry with you: fermentation makes no extra ATP, and lactate does not cause cramp or next-day soreness."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.9 shows the fate of pyruvate with and without oxygen: one branch to acetyl-CoA with oxygen available, and two branches without oxygen (lactate in muscle; ethanol and CO₂ in yeast), with a loop showing NAD⁺ being regenerated.",
+      "space_after_pt": 6
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.9  Fate of pyruvate with and without oxygen",
+      "text": "Figure artwork pending. Original three-branch vector schematic to be produced: pyruvate (3C) at the centre; branch 1 (oxygen available) → acetyl-CoA → Krebs; branch 2 (no oxygen, muscle) → lactate; branch 3 (no oxygen, yeast) → ethanol + CO₂ (blue); a loop on each anaerobic branch showing NADH → NAD⁺ so glycolysis can continue; site labels ‘cytoplasm’ and ‘mitochondrial matrix’. Alt text: “Diagram of the three fates of pyruvate: to acetyl-CoA when oxygen is available, to lactate in muscle without oxygen, and to ethanol and carbon dioxide in yeast without oxygen, with NAD⁺ regenerated in both anaerobic branches.”"
+    },
+    {
+      "type": "table",
+      "number": "4.5",
+      "caption": "Table 4.5 What happens to pyruvate",
+      "headers": [
+        "Condition / organism",
+        "Pyruvate becomes",
+        "How NAD⁺ is regenerated",
+        "ATP per glucose"
+      ],
+      "rows": [
+        [
+          "Oxygen available (aerobic)",
+          "CO₂ is released in the link reaction; the rest enters the Krebs cycle as acetyl-CoA",
+          "NADH and FADH₂ are reoxidised in the electron transport chain",
+          "2 + 2 directly; most of the ATP through oxidative phosphorylation (no fixed total required)"
+        ],
+        [
+          "No oxygen — mammalian muscle",
+          "Lactate",
+          "Pyruvate is reduced to lactate; NADH → NAD⁺",
+          "2 (glycolysis only)"
+        ],
+        [
+          "No oxygen — yeast",
+          "Ethanol + CO₂",
+          "Pyruvate → ethanol; CO₂ is released; NADH → NAD⁺",
+          "2 (glycolysis only)"
+        ],
+        [
+          "No oxygen — some plant tissues (e.g. rice roots)",
+          "Ethanol + CO₂ (in most cases)",
+          "As in yeast",
+          "2 (glycolysis only)"
+        ]
+      ],
+      "widths_mm": [
+        30.0,
+        34.0,
+        50.0,
+        32.8
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "7 Cyanide: oxygen present but not used"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cyanide is a respiratory poison. It inhibits an enzyme called cytochrome c oxidase (Complex IV) in the inner mitochondrial membrane — the complex that passes electrons finally to oxygen. The chain of consequences follows:"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "Terminal electron transfer to oxygen is blocked.",
+        "Electron transport along the chain stops, and proton pumping stops with it.",
+        "The proton gradient is no longer maintained, so oxidative phosphorylation is severely impaired.",
+        "Mitochondrial ATP production falls."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "NADH accumulates because it cannot be reoxidised, so the link reaction and the Krebs cycle slow down. Cells then depend on glycolysis with lactate formation, which cannot meet a high ATP demand. Oxygen may still be delivered to the tissues by the blood, but the cells cannot use it normally: this is what makes cyanide so dangerous — oxygen is present but not used."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Cyanide is not carbon monoxide.** Carbon monoxide, which you met in Senior Five Term Two Transport in Humans, mainly reduces the amount of oxygen that haemoglobin carries in the blood: it is a problem of oxygen transport. Cyanide is a problem of oxygen use inside the cell. The two poisons act at different points."
+    },
+    {
+      "type": "paragraph",
+      "text": "**Context — cassava.** Cassava, a staple food in Uganda, contains cyanogenic glycosides that must be removed by proper processing before the flour is eaten. Poor processing leaves high levels; a chronic condition called konzo has been linked to repeated exposure to inadequately processed cassava. You will use a real outbreak report in Check your understanding C. Treatment of poisoning is not part of these notes."
+    },
+    {
+      "type": "panel",
+      "kind": "key_definition",
+      "title": "Key definition — respiratory poison and inhibitor",
+      "body": "Respiratory poison: a substance that stops cells from using oxygen normally in respiration, such as cyanide. Inhibitor: a substance that reduces the activity of an enzyme or other protein."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.10 compares the normal electron transport chain with the cyanide-inhibited chain: panel 2 shows Complex IV blocked, a red oxygen arrow arriving but not being used, and the consequence chain beside it.",
+      "space_after_pt": 6
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.10  Normal and cyanide-inhibited electron transport",
+      "text": "Figure artwork pending. Original two-panel vector diagram to be produced, reusing the design of Fig. 4.8: panel 1 normal flow (electrons to oxygen, protons pumped, ATP made); panel 2 Complex IV blocked with a red O₂ arrow arriving but not used, and a consequence chain: electron transport stops → proton pumping stops → oxidative phosphorylation stops → ATP falls. Alt text: “Two-panel diagram comparing a working electron transport chain, where oxygen accepts electrons and ATP is made, with a cyanide-inhibited chain where Complex IV is blocked, oxygen is not used and ATP production stops.”"
+    },
+    {
+      "type": "panel",
+      "kind": "pair_activity",
+      "title": "Activity 4.2.3  Electron transport role-play, run twice  (in class, about 25 minutes)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Your class will act out the electron transport chain on a chalk line, then run it a second time with cyanide present. Work with your group to record what happens."
+        },
+        {
+          "type": "list",
+          "style": "num",
+          "items": [
+            "The chalk line on the floor is the inner membrane. Learners take the roles of hydrogen carriers, the protein complexes, ATP synthase (a turnstile the protons pass through) and oxygen. Bottle caps are the protons.",
+            "Run 1 — normal flow. Carriers deliver electrons to the complexes; complexes pump protons across the membrane; protons pass through ATP synthase, which makes ATP; oxygen accepts the electrons and forms water.",
+            "Run 2 — cyanide present. Complex IV (cytochrome c oxidase) is frozen. Watch what happens next.",
+            "In pairs, make a two-column record: ‘Normal flow’ and ‘With cyanide’, listing in order what happens in each run.",
+            "Add to your record: which stages of respiration can still continue in run 2, and what the cell must rely on."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Follow your teacher’s instructions for clearing the space before you start.",
+          "size_pt": 9
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "pair_activity",
+      "title": "Activity 4.2.4  Cyanide animation and pair presentation  (in pairs, about 15 minutes)",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "num",
+          "items": [
+            "Watch the electron transport chain animation again with this prompt: where do the electrons end up, and what happens if that last step stops?",
+            "In your pair, draw the cyanide consequence chain: cyanide → what it blocks → what stops next → the effect on ATP. Use the four-step chain from Section 7.",
+            "Draw a short contrast: cyanide versus carbon monoxide — where each acts and what it does.",
+            "Present your chain to the class. Your teacher will give you the presentation criteria."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "8 Regenerating ATP during physical activity"
+    },
+    {
+      "type": "paragraph",
+      "text": "Return to the athletics day puzzle from Section 1. ATP is the immediate energy source for muscle contraction, but muscle holds only a small amount of it. It must be regenerated continuously. Three contributions work together:"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "**Phosphagen system:** creatine phosphate in the muscle regenerates ATP very rapidly, but its capacity is small. Creatine phosphate is not a stage of respiration — it is a small store that keeps ATP supplied for the first seconds of maximal effort.",
+        "**Glycolysis with lactate:** fast, and limited in capacity.",
+        "**Aerobic respiration:** a very large capacity, but slower to supply energy rapidly; it uses carbohydrate and fat."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "These three contributions are integrated and overlapping, not a fixed sequence. Energy comes from each pathway during almost all activities; what changes with intensity and duration is the relative contribution of each. There are no universal time boundaries at which one system ‘switches off’ and the next ‘switches on’."
+    },
+    {
+      "type": "paragraph",
+      "text": "After exercise, oxygen uptake stays raised for a while. This is called EPOC — excess post-exercise oxygen consumption. It has a rapid component and a prolonged component as the body recovers, for example restoring ATP and creatine phosphate and processing lactate. The older idea of an ‘oxygen debt’ — that the extra oxygen only removes lactate — has been replaced. Heart rate, breathing rate and fatigue are physiological responses to exercise; they are not measurements of ATP."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fig. 4.11 is a conceptual graph of the overlapping ATP-resynthesis contributions, and Fig. 4.12 shows oxygen uptake before, during and after exercise with the deficit and EPOC shaded. Both are labelled as general patterns — they are not measured data, and the axes carry no contribution values.",
+      "space_after_pt": 6
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.11  Overlapping ATP-resynthesis contributions with activity duration and intensity",
+      "text": "Figure artwork pending. Original conceptual graph to be produced, labelled ‘general pattern — not measured data’; no numbers on the contribution axis; three overlapping shaded contributions (phosphagen; glycolysis with lactate; aerobic) across intensity/duration, with overlap shown throughout (concept after Gastin, 2001). Alt text: “Conceptual graph showing three overlapping contributions to ATP resynthesis — the phosphagen system, glycolysis with lactate, and aerobic respiration — during exercise, with the relative contributions shifting rather than switching abruptly.”"
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.12  Oxygen uptake before, during and after exercise",
+      "text": "Figure artwork pending. Original conceptual graph to be produced, labelled as a general pattern; red line for oxygen uptake; resting level, exercise period, deficit during exercise and EPOC after exercise shaded (concept after Børsheim & Bahr, 2003). Alt text: “Conceptual graph of oxygen uptake at rest, rising during exercise above the oxygen deficit, then remaining raised after exercise during the shaded EPOC period before returning to rest.”"
+    },
+    {
+      "type": "panel",
+      "kind": "group_activity",
+      "title": "Activity 4.2.5  Exercise gallery walk  (in groups, about 25 minutes)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Four stations are displayed around the room. Visit each station, discuss with your group and complete a short write-up at each one."
+        },
+        {
+          "type": "list",
+          "style": "sub",
+          "items": [
+            "Station 1 — the conceptual energy-system overlap graph (Fig. 4.11): what changes as intensity and duration change, and what stays the same?",
+            "Station 2 — the conceptual oxygen-uptake curve with EPOC (Fig. 4.12): why does oxygen uptake stay raised after the race has finished?",
+            "Station 3 — the sprinter who keeps panting after the 100 m: explain this using the three overlapping contributions and EPOC.",
+            "Station 4 — fat use in long, steady work: why does a distance runner’s body use fat during a 3000 m race?",
+            "Write one answer per station in your notebook, and add one question you would ask another group’s answer."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "9 Alternative substrates, acetyl-CoA and starvation"
+    },
+    {
+      "type": "paragraph",
+      "text": "Respiration does not only break down glucose. Carbohydrate, fat and protein from food can all supply respiratory substrates, and they do not have to be converted to glucose first. They meet at different points:"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "**Carbohydrate** is digested to sugars; glucose enters glycolysis and becomes pyruvate, then acetyl-CoA.",
+        "**Fat** is digested to glycerol and fatty acids. Glycerol enters glycolysis as triose phosphate. Fatty acids are broken into 2-carbon units that form acetyl-CoA and enter the Krebs cycle — their oxidation depends on the electron transport chain and on oxygen.",
+        "**Protein** is digested to amino acids. They are deaminated: the nitrogen-containing part is removed and excreted as urea, and the carbon skeletons enter at pyruvate, acetyl-CoA or the Krebs cycle."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Acetyl-CoA is therefore a meeting point: carbohydrate, fat and protein fragments all reach respiration through it or through the cycle it feeds. Fig. 4.13 shows this hub: glucose; glycerol → triose phosphate; fatty acids → acetyl-CoA; amino acids → deamination (urea) → pyruvate / acetyl-CoA / Krebs, with CO₂ in blue.",
+      "space_after_pt": 6
+    },
+    {
+      "type": "figure_placeholder",
+      "title": "Figure 4.13  Acetyl-CoA hub",
+      "text": "Figure artwork pending. Original vector diagram to be produced: glucose → glycolysis → pyruvate → acetyl-CoA; glycerol → triose phosphate (into glycolysis); fatty acids → 2-carbon units → acetyl-CoA; amino acids → deamination (nitrogen → urea) → carbon skeletons entering at pyruvate, acetyl-CoA or the Krebs cycle; CO₂ in blue. Alt text: “Diagram showing acetyl-CoA as a meeting point: carbohydrate enters through glucose and pyruvate, fat through glycerol and fatty acids, and protein through deaminated amino acids, all feeding the Krebs cycle.”"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 4.6 compares the three substrates. The energy values are given so that you can interpret them; you do not need to memorise them.",
+      "space_after_pt": 6
+    },
+    {
+      "type": "table",
+      "number": "4.6",
+      "caption": "Table 4.6 Respiratory substrates and their implications",
+      "headers": [
+        "Substrate",
+        "Enters respiration as",
+        "Energy released (kJ g⁻¹)",
+        "Implication"
+      ],
+      "rows": [
+        [
+          "Carbohydrate",
+          "Glucose → glycolysis → pyruvate",
+          "15.8",
+          "Readily broken down; the main fuel for fast, intense work"
+        ],
+        [
+          "Fat (lipid)",
+          "Glycerol → triose phosphate; fatty acids → acetyl-CoA",
+          "39.4",
+          "More energy per gram; a compact store; can only be oxidised with oxygen"
+        ],
+        [
+          "Protein",
+          "Amino acids → deamination → carbon skeletons",
+          "17.0",
+          "Used mainly when carbohydrate and fat stores are inadequate, at the cost of functional tissue"
+        ]
+      ],
+      "widths_mm": [
+        24.0,
+        40.0,
+        30.0,
+        52.8
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "paragraph",
+      "text": "**Starvation.** During prolonged inadequate food intake, the contributions of stored carbohydrate, fat and body protein change over time. Fat stores and body protein are mobilised, and the loss of fat and muscle tissue accounts for the weight loss and weakness of starvation. There is no fixed timeline and no rigid order in which fuels are used: the contributions change gradually as stores fall.",
+      "space_after_pt": 6
+    },
+    {
+      "type": "panel",
+      "kind": "group_activity",
+      "title": "Activity 4.2.6  Acetyl-CoA jigsaw  (in groups, about 25 minutes)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In this activity you will become an expert on one substrate, then teach your home group so that the group can build a complete hub chart."
+        },
+        {
+          "type": "list",
+          "style": "num",
+          "items": [
+            "Form expert groups: carbohydrate experts, lipid experts and protein experts. Read your expert card and note how your substrate enters respiration, where it meets the hub, and one implication of using it.",
+            "Return to your home group. Each expert teaches their substrate in turn.",
+            "As a group, build one hub chart with Fig. 4.13 as a model: all three substrates, their entry points, and acetyl-CoA at the centre.",
+            "Add the starvation explanation: what happens to stored fat and body protein during prolonged inadequate intake, and how this explains weight loss and weakness.",
+            "Add two implications of using fat and protein as respiratory substrates from Table 4.6."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "10 Putting it together: four cases with the tracker"
+    },
+    {
+      "type": "paragraph",
+      "text": "You now have everything you need to use the tracker (Table 4.3) and the three tracking questions — carbon, hydrogen and ATP — to explain four cases. Work in pairs and write a short answer for each case."
+    },
+    {
+      "type": "panel",
+      "kind": "challenge",
+      "title": "Challenge — four cases with the tracker",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "num",
+          "items": [
+            "No oxygen available. Which stages stop? Which continues, and how does the cell keep it running? What is the ATP outcome per glucose?",
+            "Cyanide present, oxygen delivered. Where does cyanide act? Which stages stop? Why does ATP production fall even though the blood delivers oxygen?",
+            "A 100 m sprint. Which ATP-resynthesis contributions serve the race? Why does breathing stay hard for minutes afterwards?",
+            "A long period with very little food. Which substrates are mobilised? How do the changing contributions explain weight loss and weakness?"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For each case, track all three: where the carbon goes, where the hydrogen goes, and how ATP is made (or stops being made).",
+          "size_pt": 9
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "11 Summary"
+    },
+    {
+      "type": "list",
+      "style": "bullet",
+      "items": [
+        "Food is oxidised in small, enzyme-controlled steps, not burned. NAD⁺ and FAD accept hydrogen and carry it as NADH and FADH₂.",
+        "Glycolysis takes place in the cytoplasm: glucose (6C) becomes two pyruvate (3C); 2 ATP are invested and 4 made, giving a net 2 ATP; 2 NADH are formed. No oxygen is used, but NAD⁺ is needed.",
+        "The link reaction in the matrix removes CO₂ and hydrogen from pyruvate and forms acetyl-CoA — twice per glucose.",
+        "The Krebs cycle in the matrix releases 4 CO₂, forms 6 NADH and 2 FADH₂, and makes 2 ATP directly per glucose (simplified accounting). Its main role is handing hydrogen to carriers.",
+        "At the inner membrane, electrons from NADH and FADH₂ pass along the electron transport chain; protons are pumped across the membrane and return through ATP synthase to make ATP. Oxygen is the final electron acceptor and forms water. Most ATP is made here; no fixed total is required.",
+        "Without oxygen, NAD⁺ runs short, the link reaction and Krebs cycle stop, and fermentation regenerates NAD⁺ by reducing pyruvate to lactate (muscle) or to ethanol and CO₂ (yeast). Fermentation adds no ATP beyond glycolysis: net 2 ATP per glucose.",
+        "Cyanide inhibits cytochrome c oxidase (Complex IV): oxygen is delivered but not used, electron transport and oxidative phosphorylation stop, and ATP production falls. Carbon monoxide mainly reduces oxygen transport by haemoglobin — a different point of attack.",
+        "During exercise, three overlapping contributions regenerate ATP: the phosphagen system (fast, small capacity), glycolysis with lactate (fast, limited) and aerobic respiration (very large, slower). Contributions shift with intensity and duration; there is no fixed sequence. EPOC replaces the older ‘oxygen debt’ idea.",
+        "Carbohydrate, fat and protein all enter respiration: glycerol enters glycolysis, fatty acids form acetyl-CoA, and deaminated amino acids enter at pyruvate, acetyl-CoA or the Krebs cycle. Fat gives more energy per gram and needs oxygen; protein is used when other stores are inadequate.",
+        "During prolonged starvation, fat and body protein are mobilised; the loss of fat and muscle tissue explains weight loss and weakness."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "12 Check your understanding"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "A Quick questions"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "Put these stages of aerobic respiration in the order in which they happen in a cell: Krebs cycle; oxidative phosphorylation; link reaction; glycolysis. State the site of each stage.",
+        "Explain why glycolysis can continue when oxygen is not available, but the link reaction and the Krebs cycle cannot.",
+        "State what oxygen does at the end of the electron transport chain, and name the substance it forms.",
+        "Name the respiratory poison studied in these notes and state where in the cell it acts. State where carbon monoxide mainly acts, and give one difference between the two poisons.",
+        "Explain why NAD⁺ must be regenerated for glycolysis to continue, and state how it is regenerated in (a) mammalian muscle and (b) yeast when oxygen is unavailable.",
+        "A learner says, “The Krebs cycle makes most of the ATP.” Using Table 4.3, explain why this is wrong."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "B Interpret the tracker"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use Table 4.3, the tracker, to answer these questions. Write your answers in your notebook."
+    },
+    {
+      "type": "list",
+      "style": "sub",
+      "items": [
+        "Which two stages release carbon dioxide, and how many CO₂ molecules per glucose do they release in total?",
+        "Which stages produce NADH? Where do the carriers take the hydrogen?",
+        "Which stage makes ATP directly? Which stage makes most of the ATP?",
+        "One row of the tracker shows a stage in the cytoplasm that makes 2 ATP directly. Which stage is it, and what must it be supplied with in order to keep running without oxygen?"
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "C Read the scenario"
+    },
+    {
+      "type": "panel",
+      "kind": "read_scenario",
+      "title": "Read the scenario",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In September 2017, after a funeral in Kasese District, Uganda, an outbreak of suspected cyanide poisoning occurred. The investigation identified 98 probable cases and two deaths. It linked the illness to a cassava flour dish made from one batch of flour. Five samples from that batch contained cyanogenic glycoside equivalent to an average of 88 ppm cyanide (range 85–90), compared with a recommended safe level of 10 ppm cited in the report’s sources. Cassava is a staple food in Uganda."
+        },
+        {
+          "type": "paragraph",
+          "text": "Use only the facts reported above. This is a real outbreak report and two people died; treat the case with respect. The cellular explanation in your answers comes from biology — it is not a measurement made in the outbreak investigation."
+        }
+      ]
+    },
+    {
+      "type": "table",
+      "number": "4.7",
+      "caption": "Table 4.7 Values reported in the Kasese cassava-flour investigation",
+      "headers": [
+        "Measure",
+        "Reported value"
+      ],
+      "rows": [
+        [
+          "Probable cases",
+          "98"
+        ],
+        [
+          "Deaths",
+          "2"
+        ],
+        [
+          "Samples tested from the implicated batch",
+          "5"
+        ],
+        [
+          "Average cyanide equivalent in the five samples (range)",
+          "88 ppm (85–90)"
+        ],
+        [
+          "Safe level cited in the report’s sources",
+          "10 ppm"
+        ],
+        [
+          "Source of the illness",
+          "One batch of cassava flour, used for a single dish"
+        ]
+      ],
+      "widths_mm": [
+        66.8,
+        80.0
+      ],
+      "size_pt": 9,
+      "first_column_bold": false
+    },
+    {
+      "type": "panel",
+      "kind": "assessment",
+      "title": "Tasks (about 18 minutes, 12 scores)",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "sub",
+          "items": [
+            "State where in the cell cyanide acts.",
+            "Explain why ATP production falls even if the blood still delivers oxygen.",
+            "Explain why glycolysis can continue for a limited time, and what happens to pyruvate.",
+            "Suggest why tissues with a high demand for ATP are especially affected.",
+            "Explain how carbon monoxide poisoning differs from cyanide poisoning.",
+            "Use the report’s data (Table 4.7) to justify one food-safety action that the report itself describes."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "D Explain"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "items": [
+        "A sprinter finishes the 100 m and keeps breathing hard for some minutes afterwards. Explain which ATP-resynthesis contributions serve the race, and why oxygen uptake stays raised after the race.",
+        "During prolonged starvation a person loses weight and becomes weak. Explain how this happens.",
+        "A learner says that fat can be respired without oxygen. Explain why this is wrong.",
+        "Explain why acetyl-CoA is described as a meeting point for carbohydrate, fat and protein."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "E How am I doing?"
+    },
+    {
+      "type": "list",
+      "style": "box",
+      "items": [
+        "I can trace carbon, hydrogen and ATP through the four stages of aerobic respiration. [Sections 3–5]",
+        "I can explain why NAD⁺ must be regenerated and how fermentation does it. [Section 6]",
+        "I can explain the chain of consequences of cyanide inhibition and contrast it with carbon monoxide. [Section 7]",
+        "I can explain how the overlapping ATP-resynthesis systems meet demand at different exercise intensities. [Section 8]",
+        "I can assess carbohydrate, fat and protein as respiratory substrates. [Section 9]",
+        "I can explain weight loss during prolonged starvation. [Section 9]",
+        "I can use the tracker (Table 4.3) to check a claim about where carbon dioxide, hydrogen or ATP appears. [Sections 3–5]"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Copy this checklist into your notebook. Tick each statement that is true for you. If you cannot tick a statement yet, go back to the section shown in brackets, read it again and then try once more."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "13 Glossary"
+    },
+    {
+      "type": "table",
+      "number": "4.8",
+      "caption": "Table 4.8 Glossary of key terms for this learning outcome",
+      "headers": [
+        "Term",
+        "Meaning"
+      ],
+      "rows": [
+        [
+          "acetyl-CoA",
+          "A 2-carbon acetyl group joined to coenzyme A; the meeting point where carbohydrate, fat and protein fragments enter the Krebs cycle."
+        ],
+        [
+          "coenzyme A",
+          "A carrier molecule that carries the 2-carbon acetyl group into the Krebs cycle."
+        ],
+        [
+          "creatine phosphate",
+          "A small store in muscle that regenerates ATP very rapidly but has a small capacity; not a stage of respiration."
+        ],
+        [
+          "cyanide",
+          "A respiratory poison that inhibits cytochrome c oxidase (Complex IV) in the inner mitochondrial membrane."
+        ],
+        [
+          "decarboxylation",
+          "The removal of carbon dioxide from a molecule."
+        ],
+        [
+          "dehydrogenation",
+          "The removal of hydrogen from a molecule (also called oxidation)."
+        ],
+        [
+          "deamination",
+          "The removal of the nitrogen-containing part of an amino acid; the nitrogen is excreted as urea."
+        ],
+        [
+          "EPOC",
+          "Excess post-exercise oxygen consumption: oxygen uptake stays raised after exercise; it replaces the older idea of an ‘oxygen debt’."
+        ],
+        [
+          "FAD and FADH₂",
+          "Coenzymes that carry hydrogen during respiration; FADH₂ passes electrons to the electron transport chain later than NADH, so less ATP results."
+        ],
+        [
+          "fermentation",
+          "The regeneration of NAD⁺ by reducing pyruvate (to lactate, or to ethanol and carbon dioxide) when oxygen is unavailable; it adds no ATP beyond glycolysis."
+        ],
+        [
+          "glycolysis",
+          "The splitting of glucose (6C) into two molecules of pyruvate (3C) in the cytoplasm; net 2 ATP; no oxygen needed, but NAD⁺ needed."
+        ],
+        [
+          "inhibitor",
+          "A substance that reduces the activity of an enzyme or other protein."
+        ],
+        [
+          "Krebs (citric acid) cycle",
+          "The cycle in the mitochondrial matrix that releases CO₂ and transfers hydrogen to NAD⁺ and FAD; 1 ATP per turn, made directly."
+        ],
+        [
+          "link reaction",
+          "The step in the matrix where pyruvate is decarboxylated and dehydrogenated and the remaining 2-carbon group joins coenzyme A."
+        ],
+        [
+          "NAD⁺ and NADH",
+          "The oxidised and reduced forms of the hydrogen carrier that collects hydrogen in glycolysis, the link reaction and the Krebs cycle."
+        ],
+        [
+          "phosphagen system",
+          "The creatine phosphate system that regenerates ATP rapidly for very short, maximal efforts."
+        ],
+        [
+          "pyruvate",
+          "The 3-carbon product of glycolysis; its fate depends on whether oxygen is available."
+        ],
+        [
+          "respiratory poison",
+          "A substance that stops cells using oxygen normally in respiration, such as cyanide."
+        ],
+        [
+          "respiratory substrate",
+          "A food molecule — carbohydrate, fat or protein — broken down in respiration to release energy."
+        ],
+        [
+          "triose phosphate",
+          "The 3-carbon sugar formed when glucose is split in glycolysis."
+        ]
+      ],
+      "widths_mm": [
+        44.0,
+        102.8
+      ],
+      "size_pt": 9,
+      "first_column_bold": true
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "14 Sources"
+    },
+    {
+      "type": "paragraph",
+      "text": "Syllabus documents, reports, animations and textbooks used in these notes.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "link",
+      "text": "Alitubeera, P. H., Eyu, P., Kwesiga, B., Ario, A. R., & Zhu, B.-P. (2019). Outbreak of cyanide poisoning caused by consumption of cassava flour — Kasese District, Uganda, September 2017. Morbidity and Mortality Weekly Report, 68(13), 308–311.",
+      "url": "https://www.cdc.gov/mmwr/volumes/68/wr/mm6813a3.htm",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Børsheim, E., & Bahr, R. (2003). Effect of exercise intensity, duration and mode on post-exercise oxygen consumption. Sports Medicine, 33(14), 1037–1060.",
+      "url": "https://doi.org/10.2165/00007256-200333140-00002",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Cheung, K., Hume, P. A., & Maxwell, L. (2003). Delayed onset muscle soreness: Treatment strategies and performance factors. Sports Medicine, 33(2), 145–164.",
+      "url": "https://doi.org/10.2165/00007256-200333020-00005",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Clark, M. A., Douglas, M., & Choi, J. (2018). Biology 2e. OpenStax.",
+      "url": "https://openstax.org/books/biology-2e",
+      "size_pt": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Clegg, C. J., & Mackean, D. G. (2000). Advanced biology: Principles and applications (2nd ed.). John Murray.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "link",
+      "text": "Gastin, P. B. (2001). Energy system interaction and relative contribution during maximal exercise. Sports Medicine, 31(10), 725–741.",
+      "url": "https://doi.org/10.2165/00007256-200131100-00003",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (n.d.). Pyruvate dehydrogenase [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/pyruvate-dehydrogenase",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2020). Citric acid cycle [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/citric-acid-cycle",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2020). Electron transport chain [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/electron-transport-chain",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2020). ATP synthesis [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/atp-synthesis",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2021). Glycolysis [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/glycolysis",
+      "size_pt": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Jones, M., Fosbery, R., Taylor, D., & Gregory, J. (2020). Biology for Cambridge International AS & A Level: Coursebook (5th ed.). Cambridge University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Kent, M. (2000). Advanced biology (2nd ed.). Oxford University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2019). Lower secondary curriculum: Biology syllabus. NCDC.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2025). Biology syllabus: Advanced secondary curriculum. NCDC. (Topic 4, p. 17.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2026). Advanced secondary curriculum: Assessment guidelines, biology. NCDC. (pp. 9–10.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Roberts, M., Reiss, M., & Monger, G. (2000). Advanced biology. Nelson.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Taylor, D. J., Green, N. P. O., & Stout, G. W. (1997). Biological science 1 & 2 (R. Soper, Ed.; 3rd ed.). Cambridge University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Toole, G., & Toole, S. (1999). New understanding biology for advanced level (4th ed.). Stanley Thornes.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Urry, L. A., Cain, M. L., Wasserman, S. A., Minorsky, P. V., Orr, R. B., & Campbell, N. A. (2021). Campbell biology (12th ed.). Pearson.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    }
+  ]
+}

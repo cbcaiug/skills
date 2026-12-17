@@ -1,0 +1,880 @@
+{
+  "metadata": {
+    "title": "Biology S5 Topic 4 Respiration — Teacher resource, LO (b) (DRAFT v0.1)",
+    "footer_text": "Biology S5 | Topic 4 Respiration | Teacher resource, LO (b) | DRAFT v0.1",
+    "page_profile": "book_189x248"
+  },
+  "blocks": [
+    {
+      "type": "chapter_opener",
+      "eyebrow": "BIOLOGY · SENIOR FIVE · TERM THREE",
+      "topic_title": "Respiration",
+      "subtitle": "Teacher resource | Learning outcome (b)"
+    },
+    {
+      "type": "panel",
+      "kind": "competency",
+      "title": "COMPETENCY AND LEARNING OUTCOME",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Competency: The learner appreciates how living organisms generate cellular energy, by analysing respiratory processes and the chemical breakdown of food within cells, to make informed decisions that promote good health and wellbeing."
+        },
+        {
+          "type": "paragraph",
+          "text": "Learning outcome (b): analyse the biochemical processes leading to ATP production in living organisms, and how these processes are affected by physical activities and respiratory poisons (cyanide). (u, s, gs, v/a)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Depth note: (Details of biochemistry are not required). Complexity: High. Expected abilities: (a) analyse ATP production; (b) assess the alternative respiratory substrates and the implications of using them; (c) relate physical activities and respiratory poisons to ATP production. Mastery indicators: (i) identifies the common respiratory poisons; (ii) explains how physical activities and respiratory poisons affect ATP production; (iii) explains weight loss during starvation."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "1 Suggested lesson sequence"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is optional facilitation guidance, not a claim that one lesson sequence is mandatory. The 20 periods allocated to LO (b) are planned as ten 80-minute double lessons. Planning assumptions used for this project: one period is 40 minutes; a double lesson is two consecutive periods (80 minutes); four periods are taught per week, normally as two double lessons. Under these assumptions the whole topic (30 periods) is 1,200 minutes, or 15 double lessons, or 7.5 instructional weeks — LO (a) 8 periods, LO (b) 20 periods, Activity of Integration 2 periods. These are planning assumptions for this timetable, not universal NCDC requirements."
+    },
+    {
+      "type": "paragraph",
+      "text": "The ten formal 80-minute double-lesson plans, in the project’s UACE lesson-plan format, are a separate deliverable and are not included in this draft. The overview below shows how the learner notes fit the ten double lessons."
+    },
+    {
+      "type": "table",
+      "number": "T7",
+      "caption": "Suggested lesson sequence for LO (b): ten 80-minute double lessons",
+      "headers": [
+        "Double lesson",
+        "5E phase",
+        "Key content and activities",
+        "Learner evidence"
+      ],
+      "rows": [
+        [
+          "Double lesson 1 (periods 1–2)",
+          "Engage; Explain",
+          "Athletics day puzzle in pairs with the three questions (learner Section 1); retrieve the LO (a) stage map. If the stage map retrieval is weak, re-teach it before B2. Explain B1 controlled oxidation: oxidation as removal of hydrogen; NAD⁺ and FAD accept hydrogen; energy in small steps.",
+          "Opening answers; stage map redrawn."
+        ],
+        [
+          "Double lesson 2 (periods 3–4)",
+          "Explore; Explain",
+          "B2 glycolysis: phosphorylation with 2 ATP, split to 2 × 3C, oxidation to 2 NADH, 4 ATP made, net 2; no oxygen needed but NAD⁺ needed. Watch it: Glycolysis. Activity 4.2.1 bead ledger and investment–payoff write-up.",
+          "Completed ledger; two-sentence write-up; probing b(i)."
+        ],
+        [
+          "Double lesson 3 (periods 5–6)",
+          "Explain; Elaborate",
+          "B3 link reaction (decarboxylation, dehydrogenation, acetyl-CoA) and B4 Krebs cycle with Fig. 4.7; simplified carbon accounting. Watch it: Pyruvate dehydrogenase and Citric acid cycle. Activity 4.2.2 flowchart with tracker entries labelled ‘simplified accounting’.",
+          "Flowchart; tracker rows for the matrix stages; probing b(iii)."
+        ],
+        [
+          "Double lesson 4 (periods 7–8)",
+          "Explain; Elaborate",
+          "Retrieve Senior Five Term Two chemiosmosis. B5 electron transport chain and oxidative phosphorylation with Fig. 4.8; oxygen as final electron acceptor forming water. Watch it: Electron transport chain and ATP synthesis. Complete Table 4.3 tracker and Table 4.4 comparison.",
+          "Completed tracker; Table 4.4; corrected ‘Krebs makes most ATP’ claims."
+        ],
+        [
+          "Double lesson 5 (periods 9–10)",
+          "Explain; Evaluate",
+          "B6 NAD⁺ regeneration and fermentation with Fig. 4.9 and Table 4.5; net 2 ATP only; lactate does not cause cramp or soreness. Consolidate the tracker and re-check the three tracking questions.",
+          "Table 4.5; exit explanation of why NAD⁺ must be regenerated."
+        ],
+        [
+          "Double lesson 6 (periods 11–12)",
+          "Explain; Explore",
+          "B7 cyanide: cytochrome c oxidase (Complex IV) block and the chain of consequences with Fig. 4.10; cassava context. Activity 4.2.3 role-play, run 1 (normal) and run 2 (Complex IV frozen).",
+          "Two-column record normal vs inhibited; probing b(iv)."
+        ],
+        [
+          "Double lesson 7 (periods 13–14)",
+          "Elaborate; Evaluate",
+          "Activity 4.2.4 animation and pair presentations of the cyanide consequence chain and the cyanide-versus-carbon-monoxide contrast. Short table completion: name and place cyanide and carbon monoxide (mastery indicator i). Presentation criteria used.",
+          "Completed poison comparison; presentations; probing b(iv) re-check."
+        ],
+        [
+          "Double lesson 8 (periods 15–16)",
+          "Explore; Explain",
+          "B8 overlapping ATP-resynthesis contributions with Figs 4.11 and 4.12 (conceptual); phosphagen system; EPOC replaces the ‘oxygen debt’ idea. Activity 4.2.5 gallery walk stations.",
+          "Gallery write-ups; probing b(v); corrected sequence claims."
+        ],
+        [
+          "Double lesson 9 (periods 17–18)",
+          "Explain; Elaborate",
+          "B9 acetyl-CoA hub, alternative substrates and starvation with Fig. 4.13 and Table 4.6; deamination. Activity 4.2.6 acetyl-CoA jigsaw and hub chart; starvation explanation (mastery indicator iii).",
+          "Hub chart; starvation write-up; probing b(ii)."
+        ],
+        [
+          "Double lesson 10 (periods 19–20)",
+          "Evaluate; Elaborate",
+          "B10 four-case tracker challenge (learner Section 10). Check your understanding A–E, including Item 4.2 (about 18 minutes). Review E checklists and plan re-teaching before the Activity of Integration.",
+          "Item 4.2 responses; completed E checklists; four-case challenge answers."
+        ]
+      ],
+      "widths_mm": [
+        24.0,
+        20.0,
+        66.8,
+        36.0
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "2 Prior learning"
+    },
+    {
+      "type": "paragraph",
+      "text": "Syllabus coverage is not proof that learners were taught the content or remember it. Use the stage-map retrieval in double lesson 1 to decide what is revisited. Do not reteach Senior Three or Senior Five cell biology, and do not reteach learning outcome (a) in full.",
+      "size_pt": 10
+    },
+    {
+      "type": "table",
+      "number": "T8",
+      "caption": "Earlier learning and how LO (b) uses it",
+      "headers": [
+        "Earlier learning (NCDC)",
+        "Use in LO (b)",
+        "Status"
+      ],
+      "rows": [
+        [
+          "S1 T1 Topics 1.1–1.2",
+          "Respiration as a life process; the name mitochondrion and its link with energy.",
+          "Retrieve (weak)"
+        ],
+        [
+          "S2 T2 Topic 3.3 Nutrition in Mammals",
+          "Enzymes; digestion products — glucose, glycerol, fatty acids and amino acids — reach the cells (Section 9).",
+          "Retrieve"
+        ],
+        [
+          "S3 T1 Topic 5.1 Gaseous Exchange",
+          "Breathing and gas exchange; keeps breathing ≠ respiration clear in the athletics opening.",
+          "Retrieve"
+        ],
+        [
+          "S3 T1 Topic 5.2 Aerobic and Anaerobic Respiration",
+          "Word equations and fermentation in humans, plants and yeast. Section 6 adds the NAD⁺ reason; do not repeat the Senior Three practicals.",
+          "Retrieve + New explanation"
+        ],
+        [
+          "S3 T1 Topic 6.1 Excretion in Animals",
+          "Carbon dioxide as an excretory product; CO₂ comes from decarboxylation (Sections 4–5).",
+          "Reinforce"
+        ],
+        [
+          "S3 T3 Topic 8.1 Locomotion in Mammals",
+          "Muscle action and cramps; used only to correct the lactate/soreness claim (Sections 6 and 8).",
+          "Reinforce with correction"
+        ],
+        [
+          "S5 T1 Cell Biology",
+          "Ultrastructure, enzyme mechanisms, enzyme inhibition, lipids and proteins. Cyanide is treated as a real inhibitor with no competitive/non-competitive label; do not reteach cell biology.",
+          "Reinforce"
+        ],
+        [
+          "S5 T2 Nutrition in Plants",
+          "Chemiosmosis from the light-dependent stage is retrieved before Section 5; cristae versus thylakoids remains an extension.",
+          "Retrieve → Reinforce"
+        ],
+        [
+          "S5 T2 Transport in Humans",
+          "Oxygen and carbon dioxide transport; carbon monoxide and haemoglobin provide the contrast used in Section 7.",
+          "Retrieve"
+        ],
+        [
+          "Topic 4 learning outcome (a)",
+          "The stage map (Fig. 4.5), ATP as a short-term carrier, pyruvate crossing both membranes, and the folded inner membrane holding the proton gradient.",
+          "Retrieve"
+        ]
+      ],
+      "widths_mm": [
+        41.0,
+        73.8,
+        32.0
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "3 Expected responses to activities"
+    },
+    {
+      "type": "paragraph",
+      "text": "Expected responses are indicative. Accept any biologically correct wording that shows the same idea.",
+      "size_pt": 10
+    },
+    {
+      "type": "table",
+      "number": "T9",
+      "caption": "Expected responses to activities and teacher follow-up",
+      "headers": [
+        "Activity",
+        "Expected responses",
+        "Teacher follow-up"
+      ],
+      "rows": [
+        [
+          "4.2.1 Glycolysis bead ledger",
+          "Ledger: 2 ATP invested, 4 ATP made, net 2 per glucose; 2 NAD⁺ cups become 2 NADH; glucose 6C splits into 2 × 3C triose phosphate → 2 pyruvate. Write-up: glycolysis needs no oxygen because oxygen is not used in any step; it needs NAD⁺ to accept hydrogen, or it stops.",
+          "Check the net figure (2, not 4). Probe: ‘If NAD⁺ runs out, what stops?’ — keep this for Section 6. Watch for pairs recording ATP as if it were stored."
+        ],
+        [
+          "4.2.2 Krebs flowchart with tracker",
+          "Flowchart: 3C → 2C + CO₂ (blue) → acetyl-CoA; 2C + 4C → 6C → 5C → 4C with CO₂ (blue). Per turn: 2 CO₂, 3 NADH, 1 FADH₂, 1 ATP; per glucose (× 2): 4 CO₂, 6 NADH, 2 FADH₂, 2 ATP. Main role: handing hydrogen to carriers. Tracker labelled ‘simplified accounting’.",
+          "Check the × 2 per glucose. Correct ‘O₂ becomes CO₂’ if it appears. Probe: where do the NADH take their hydrogen?"
+        ],
+        [
+          "4.2.3 Electron transport role-play",
+          "Normal run: electrons pass along the chain, protons are pumped and return through ATP synthase, oxygen accepts electrons and forms water, ATP is made. Cyanide run, in order: electron transfer to oxygen stops → proton pumping stops → the gradient is not maintained → ATP synthase stops → oxidative phosphorylation stops → NADH accumulates → link reaction and Krebs slow → glycolysis continues briefly with lactate.",
+          "Check the order of the record — skipping a step means the causal chain is not yet understood. Correct ‘NADH = ATP’ and ‘oxygen makes ATP’. Rehearse run 2 once more for any group that cannot order the steps."
+        ],
+        [
+          "4.2.4 Animation and pair presentation",
+          "Consequence chain: cyanide → cytochrome c oxidase (Complex IV) blocked → terminal electron transfer to oxygen blocked → electron transport and proton pumping disrupted → oxidative phosphorylation impaired → ATP production falls. Contrast: carbon monoxide mainly reduces oxygen transport by haemoglobin; cyanide blocks the use of oxygen inside the cell.",
+          "Score with the presentation criteria below. Re-teach any pair that places cyanide on haemoglobin. Probing b(iv) after the presentations."
+        ],
+        [
+          "4.2.5 Exercise gallery walk",
+          "Write-ups: contributions overlap and shift with intensity and duration, no fixed sequence; oxygen uptake stays raised after exercise (EPOC, rapid and prolonged components); the sprinter’s breathing stays hard as the body recovers; fat is used during long, steady work because it yields more energy per gram and its oxidation needs oxygen.",
+          "Collect one write-up per station. Correct ‘systems switch on in order’ and any lactate/soreness claim. Do not accept invented numbers — displays and answers stay qualitative or sourced."
+        ],
+        [
+          "4.2.6 Acetyl-CoA jigsaw",
+          "Hub chart: carbohydrate → glucose → glycolysis → pyruvate → acetyl-CoA; fat → glycerol → triose phosphate and fatty acids → acetyl-CoA; protein → deamination (nitrogen → urea) → carbon skeletons entering at pyruvate, acetyl-CoA or the Krebs cycle. Starvation: fat and body protein are mobilised; loss of fat and muscle tissue explains weight loss and weakness. Implications: fat gives more energy per gram and needs oxygen; protein is used at the cost of functional tissue.",
+          "Check that all three substrates reach the hub and that no group converts everything to glucose first. Probe b(ii). For mastery indicator iii, require both weight loss and weakness."
+        ],
+        [
+          "B10 Four-case tracker challenge",
+          "No oxygen: link reaction, Krebs and oxidative phosphorylation stop; glycolysis continues via fermentation regenerating NAD⁺; net 2 ATP. Cyanide: Complex IV blocked, oxygen delivered but unused, ATP falls, glycolysis with lactate takes over briefly. Sprint: phosphagen and glycolysis with lactate serve the start, aerobic contributes throughout; breathing stays hard because oxygen uptake stays raised (EPOC). Very little food: fat and body protein are mobilised; weight loss and weakness follow from loss of fat and muscle tissue.",
+          "Use as the pre-Item 4.2 warm-up. Any missing case points to the section to revisit before double lesson 10 ends."
+        ]
+      ],
+      "widths_mm": [
+        24.0,
+        78.8,
+        44.0
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "panel",
+      "kind": "teacher_only",
+      "title": "Facilitating Activity 4.2.3 — role-play script and space safety",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Space: clear a chalk line (or a rope) 3–4 m long on a flat floor. Bottle caps are the protons. Role cards: hydrogen carriers (NADH, FADH₂), four protein complexes (Complex IV is cytochrome c oxidase), ATP synthase as a turnstile the protons pass through, oxygen at the end, plus ADP + Pi and ATP tokens.",
+            "Run 1 (normal): carriers deliver electrons to the complexes; complexes pump protons across the membrane; protons pass through the ATP synthase turnstile, which makes ATP; oxygen accepts the electrons and protons and forms water.",
+            "Run 2 (cyanide): freeze Complex IV. Learners record, in order: electron transfer to oxygen stops → proton pumping stops → the gradient is not maintained → ATP synthase stops → oxidative phosphorylation stops → NADH accumulates → the link reaction and Krebs cycle slow → glycolysis continues briefly with lactate.",
+            "Pairs then complete the two-column record ‘Normal flow’ and ‘With cyanide’, and add which stages can still continue in run 2.",
+            "Space safety: walking pace only, no running; agree a stop signal before starting; keep the line clear of furniture; offer recording roles for any learner who prefers not to act."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "teacher_only",
+      "title": "Facilitating Activities 4.2.1, 4.2.5 and 4.2.6 — materials and stations",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Activity 4.2.1 materials per pair: six joined beads plus loose beads; 2 phosphate tokens (invested) and 4 ATP tokens (payoff); 2 ‘NAD⁺ cups’; hydrogen tokens; the ledger drawn in books or on a half-sheet.",
+            "Activity 4.2.2: flowchart on A4 or in books, blue pencil for CO₂; tracker rows copied from Table 4.3.",
+            "Activity 4.2.5 stations: (1) Fig. 4.11 with the prompt ‘what changes, what stays?’; (2) Fig. 4.12 with the EPOC prompt; (3) a qualitative sprinter card (no invented performance data); (4) a fat-use card for long, steady work. Display only sourced or explicitly conceptual material.",
+            "Activity 4.2.6 expert cards: carbohydrate expert (entry through glucose and pyruvate), lipid expert (glycerol and fatty acids), protein expert (deamination and carbon skeletons) — each card gives the entry point and one implication from Table 4.6. Home groups build the hub chart on manila paper.",
+            "Activity 4.2.4: pairs draw their consequence chain on half a sheet; use the presentation criteria below when they present."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "observations",
+      "title": "Observation checklist — Activities 4.2.1, 4.2.3 and 4.2.6 (NCDC assessment a)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Observe learners building on others’ ideas and using visual or physical items to show the sequence and the key molecules. Tick what is observed.",
+          "size_pt": 10
+        },
+        {
+          "type": "list",
+          "style": "box",
+          "items": [
+            "Builds on a partner’s or group member’s idea by adding to it, or challenges it with a reason.",
+            "Uses beads, tokens or another physical model to show the sequence of glycolysis.",
+            "Uses the physical model to show key molecules (glucose, ATP, NAD⁺, NADH).",
+            "In the role-play, places carriers, complexes and ATP synthase correctly on the membrane line.",
+            "In the jigsaw, links all three substrate groups to the hub chart.",
+            "Explains the sequence to the group in the correct order.",
+            "Listens to another learner’s presentation and asks or answers one question."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Five probing sets, one for each NCDC assessment item b(i)–(v). Ask during or after the activity named; record what you hear. Score each probe as met or not yet met — there are no partial scores in the probing bank.",
+      "size_pt": 10
+    },
+    {
+      "type": "table",
+      "number": "T10",
+      "caption": "Probing bank for NCDC assessment items b(i)–(v)",
+      "headers": [
+        "NCDC item",
+        "Questions to ask",
+        "Look / listen for"
+      ],
+      "rows": [
+        [
+          "b(i) Sugar breakdown in the cytoplasm (double lessons 2 and 4)",
+          "Where does glycolysis happen? Does it need oxygen? What does it need instead? What is the net ATP?",
+          "Cytoplasm; no oxygen; needs a supply of NAD⁺; net 2 ATP per glucose."
+        ],
+        [
+          "b(ii) Central role of acetyl-CoA (double lesson 9)",
+          "Why is acetyl-CoA called a meeting point? Which three kinds of substrate reach respiration through it?",
+          "Carbohydrate through pyruvate; fatty acids as 2-carbon units; deaminated amino acids at several points; acetyl-CoA feeds the Krebs cycle."
+        ],
+        [
+          "b(iii) Fate of acetyl-CoA, NAD and FAD (double lesson 3)",
+          "What happens to the acetyl group? What do NAD⁺ and FAD become, and where do they take the hydrogen?",
+          "CO₂ released in the link reaction and the Krebs cycle; NAD⁺ → NADH, FAD → FADH₂; hydrogen carried to the inner membrane and the electron transport chain."
+        ],
+        [
+          "b(iv) Effect of cyanide on the ETS (double lessons 6 and 7)",
+          "Where does cyanide act? What stops next? Why does ATP fall even when the blood delivers oxygen?",
+          "Cytochrome c oxidase (Complex IV); final transfer to oxygen blocked; electron transport, proton pumping and oxidative phosphorylation stop; oxygen delivered but not used."
+        ],
+        [
+          "b(v) Exercise intensity and ATP (double lesson 8)",
+          "Which contributions serve a 100 m sprint? A 3000 m race? Why does breathing stay hard afterwards?",
+          "Overlapping contributions, not a sequence; phosphagen and glycolysis with lactate are fast, aerobic has the largest capacity; EPOC keeps oxygen uptake raised after exercise."
+        ]
+      ],
+      "widths_mm": [
+        34.0,
+        68.0,
+        44.8
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "panel",
+      "kind": "assessment",
+      "title": "Presentation criteria — Activity 4.2.4 (NCDC assessment c)",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "States the stages in the correct sequence.",
+            "Names the site of each stage.",
+            "Names the key molecules: pyruvate, acetyl-CoA, NAD⁺ and NADH, FAD and FADH₂, oxygen.",
+            "Gives the cyanide consequence chain in order, without skipping a step.",
+            "Distinguishes cyanide from carbon monoxide.",
+            "Answers one question from the class."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "4 Misconceptions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Check for these ideas during questioning, in learners’ records and in their answers. Each correction points back to the section of the learner notes that addresses it.",
+      "size_pt": 10
+    },
+    {
+      "type": "table",
+      "number": "T11",
+      "caption": "Diagnostic and corrective guidance",
+      "headers": [
+        "Candidate misconception",
+        "Check",
+        "Correction"
+      ],
+      "rows": [
+        [
+          "Oxygen becomes carbon dioxide.",
+          "Carbon versus hydrogen tracking in Table 4.3 and Activity 4.2.2.",
+          "Oxygen accepts electrons and forms water (Section 5). CO₂ carbon leaves during decarboxylation in the link reaction and the Krebs cycle (Section 4)."
+        ],
+        [
+          "Glycolysis needs oxygen, or happens in mitochondria.",
+          "Site column of Table 4.3; Activity 4.2.1.",
+          "Glycolysis is in the cytoplasm, uses no oxygen and needs NAD⁺ (Section 3)."
+        ],
+        [
+          "The Krebs cycle makes most of the ATP.",
+          "Tracker rows: 2 + 2 ATP made directly.",
+          "Most ATP is made by oxidative phosphorylation at the inner membrane (Sections 4–5, Table 4.3)."
+        ],
+        [
+          "NADH is ATP.",
+          "Role-play roles in Activity 4.2.3.",
+          "NADH carries hydrogen and electrons to the inner membrane; ATP is made at ATP synthase (Sections 2 and 5)."
+        ],
+        [
+          "Fermentation makes extra ATP.",
+          "Table 4.5 ATP column.",
+          "Fermentation regenerates NAD⁺ so glycolysis can continue; it adds no ATP beyond glycolysis — net 2 per glucose (Section 6)."
+        ],
+        [
+          "The acetyl carbons leave in the same turn they enter.",
+          "Simplified carbon accounting in Section 4.",
+          "The two acetyl carbons entering a turn are released in later turns; across the stages, carbon equivalent to all six glucose carbons leaves as CO₂."
+        ],
+        [
+          "Energy systems switch on one after another.",
+          "Fig. 4.11; gallery write-ups.",
+          "The three contributions are integrated and overlapping; the relative contribution shifts with intensity and duration (Section 8)."
+        ],
+        [
+          "Phosphocreatine is the immediate fuel for contraction (older wording in Simpkins & Williams, 1992, p. 85).",
+          "Question: what does the muscle use directly?",
+          "ATP is the immediate energy source; creatine phosphate regenerates ATP rapidly but has a small capacity (Section 8)."
+        ],
+        [
+          "Lactate causes cramp or next-day soreness (older wording in Toole & Toole, 1999, p. 326).",
+          "Section 6 and Section 8 corrections.",
+          "Lactate does not cause cramp or soreness; it can later be converted in the liver (Sections 6 and 8; Cheung et al., 2003)."
+        ],
+        [
+          "The extra oxygen after exercise only removes lactate.",
+          "EPOC paragraph in Section 8.",
+          "EPOC has rapid and prolonged components as the body recovers; the older ‘oxygen debt’ idea has been replaced (Section 8)."
+        ],
+        [
+          "Cyanide blocks haemoglobin, like carbon monoxide.",
+          "Contrast paragraph in Section 7.",
+          "Carbon monoxide mainly reduces oxygen transport by haemoglobin; cyanide blocks the use of oxygen at Complex IV inside the cell (Section 7)."
+        ],
+        [
+          "Fat can be respired without oxygen.",
+          "Hub chart in Activity 4.2.6.",
+          "Fatty acids form acetyl-CoA; their oxidation depends on the electron transport chain and on oxygen (Section 9)."
+        ],
+        [
+          "All food is converted to glucose first (older wording in Toole & Toole, 1999, p. 316).",
+          "Hub chart: entry points.",
+          "Glycerol, fatty acids and deaminated amino acids enter respiration at glycolysis, acetyl-CoA or the Krebs cycle without first becoming glucose (Section 9)."
+        ],
+        [
+          "There is a fixed queue of fuels (older wording in Jones et al., 2020, p. 322).",
+          "Starvation paragraph; gallery write-ups.",
+          "The contributions change gradually as stores fall; there is no rigid order or universal timeline (Sections 8–9)."
+        ],
+        [
+          "There is one exact ATP total per glucose.",
+          "Any answer stating a fixed total.",
+          "No fixed total is required: 2 + 2 ATP directly, most from oxidative phosphorylation; sources differ for documented reasons (Section 5; teacher notes below)."
+        ],
+        [
+          "Cassava is unsafe to eat.",
+          "Context paragraph in Section 7.",
+          "The risk lies in inadequate processing or wild cultivars; proper processing removes the cyanogenic glycosides (Alitubeera et al., 2019; Section 7)."
+        ]
+      ],
+      "widths_mm": [
+        42.0,
+        44.0,
+        60.8
+      ],
+      "size_pt": 8,
+      "first_column_bold": true
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "5 Inclusion and low-resource settings"
+    },
+    {
+      "type": "panel",
+      "kind": "support",
+      "title": "SUPPORT AND ACCESS",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Give a tracker with carbon boxes (6C, 3C, 2C, 4C) so learners complete the boxes rather than starting from a blank table.",
+            "Give a partly completed bead ledger: the investment column filled in, the payoff column to complete.",
+            "Provide cause–effect sentence starters: ‘Because cyanide blocks ___, the next thing that stops is ___’; ‘NAD⁺ must be regenerated so that ___ can continue’.",
+            "Pre-read the expert card with the learner who finds the jigsaw demanding, and let them present the entry point first.",
+            "Give presentation sentence stems: ‘The stages are…’, ‘The site of each stage is…’, ‘Cyanide acts by… whereas carbon monoxide…’.",
+            "Enlarge Figs 4.8, 4.10 and 4.13 (A3) for learners with low vision; read out the alt text of each figure.",
+            "Accept oral answers or drawings for Check your understanding D from learners who find extended writing difficult."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "low_cost_alternative",
+      "title": "LOW-COST ALTERNATIVE",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "All models are locally made: joined beads, paper or bottle-cap tokens, chalk line, manila paper hub charts. No microscope and no chemicals are needed for the core activities.",
+            "If videos cannot be watched, use the offline alternatives printed in each Watch it panel: Figs 4.6–4.8 plus the matching activity.",
+            "For the gallery walk without a printer, draw Figs 4.11 and 4.12 on manila paper as clearly labelled conceptual graphs, marked ‘general pattern — not measured data’.",
+            "In very large classes, run the role-play with two groups acting while the rest record, then swap."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "safety",
+      "title": "SAFETY",
+      "body": "No cyanide or any other respiratory poison is ever obtained, handled or used: all poison work is text, images and the role-play. In the role-play, walking pace only, a clear floor and an agreed stop signal. The optional fist-clenching observation (activity 4.2.7) is voluntary with opt-out, stops at discomfort, and excludes learners with relevant health conditions; it observes fatigue, not ATP or oxygen. The optional redox demonstration (activity 4.2.8) is teacher-only: methylene-blue concentration, eye protection and disposal must be checked against school chemical-safety guidance first [CHECK]. Discuss hunger and the Kasese outbreak respectfully — two people died."
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "6 Answers: Check your understanding"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "A Quick questions"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "size_pt": 10,
+      "items": [
+        "Order: glycolysis (cytoplasm) → link reaction (mitochondrial matrix) → Krebs cycle (mitochondrial matrix) → oxidative phosphorylation (inner mitochondrial membrane).",
+        "Glycolysis happens in the cytoplasm and uses no oxygen, so it can continue; but it needs NAD⁺. Without oxygen the electron transport chain stops, NADH cannot be reoxidised and NAD⁺ runs short, so the link reaction and Krebs cycle stop. Glycolysis continues only while NAD⁺ is regenerated by reducing pyruvate (fermentation).",
+        "Oxygen is the final electron acceptor at the end of the electron transport chain; it accepts electrons and protons and forms water (O₂ + 4H⁺ + 4e⁻ → 2H₂O).",
+        "Cyanide acts at the inner mitochondrial membrane, inhibiting cytochrome c oxidase (Complex IV). Carbon monoxide mainly reduces the oxygen that haemoglobin carries — oxygen transport rather than oxygen use inside the cell. Difference: different sites and different effects (use versus transport).",
+        "NAD⁺ must accept the hydrogen removed from the fuel in glycolysis; without it glycolysis stops. It is regenerated by reducing pyruvate: in mammalian muscle pyruvate becomes lactate; in yeast pyruvate becomes ethanol and carbon dioxide. In both, NADH → NAD⁺.",
+        "Table 4.3 shows the Krebs cycle makes 2 ATP directly per glucose, glycolysis makes 2 net, and oxidative phosphorylation makes most of the ATP through the proton gradient — so the Krebs cycle does not make most of the ATP."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "B Interpret the tracker"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "size_pt": 10,
+      "items": [
+        "The link reaction and the Krebs cycle: 2 + 4 = 6 CO₂ molecules per glucose.",
+        "Glycolysis (2 NADH), the link reaction (2 NADH) and the Krebs cycle (6 NADH and 2 FADH₂). The carriers take the hydrogen to the inner mitochondrial membrane, where the electron transport chain is.",
+        "Glycolysis and the Krebs cycle make ATP directly; oxidative phosphorylation makes most of the ATP.",
+        "Glycolysis. It needs a supply of NAD⁺ (its enzymes are in the cytoplasm, and no oxygen is used)."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "C Item 4.2 — scoring guide"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Item 4.2 — Scoring Guide"
+    },
+    {
+      "type": "paragraph",
+      "text": "Basis of Assessment: analysis of biochemical processes leading to ATP production, physical activity and respiratory poisons in a published Ugandan case (LO (b), (u, s, gs, v/a)).",
+      "size_pt": 9,
+      "space_after_pt": 4
+    },
+    {
+      "type": "table",
+      "number": "T12",
+      "caption": "Item 4.2 scoring guide",
+      "headers": [
+        "Task",
+        "Sample Response",
+        "Score",
+        "Guidance"
+      ],
+      "rows": [
+        [
+          "(a)",
+          "(1) The inner mitochondrial membrane (a mitochondrion).\n(2) Cytochrome c oxidase (Complex IV) is inhibited.",
+          "2",
+          "Award 1 score for the site; 1 score for naming cytochrome c oxidase (Complex IV).\nAccept: ‘the electron transport chain in the inner membrane’.\nReject: haemoglobin (that is carbon monoxide)."
+        ],
+        [
+          "(b)",
+          "Electrons cannot be passed finally to oxygen, so electron transport and proton pumping stop; the proton gradient is not maintained, so oxidative phosphorylation stops and ATP production falls — even though the blood still delivers oxygen.",
+          "3",
+          "Award 1 score for the blocked final transfer to oxygen; 1 score for electron transport and proton pumping stopping; 1 score for oxidative phosphorylation stopping so ATP falls while oxygen is delivered.\nIgnore: extra detail about NADH accumulation unless it is used in the explanation."
+        ],
+        [
+          "(c)",
+          "Glycolysis continues because it happens in the cytoplasm and needs no oxygen; pyruvate is reduced to lactate to regenerate NAD⁺, so only the net 2 ATP of glycolysis are made for a limited time.",
+          "2",
+          "Award 1 score for glycolysis continuing without oxygen; 1 score for pyruvate → lactate regenerating NAD⁺ (or ‘fermentation’), with ATP limited to glycolysis’s net 2.\nReject: ‘the Krebs cycle continues’."
+        ],
+        [
+          "(d)",
+          "Tissues with a high demand for ATP, such as active muscle, rely mainly on aerobic respiration; when oxidative phosphorylation stops they cannot meet demand, and glycolysis with lactate cannot supply enough ATP.",
+          "2",
+          "Award 1 score for linking high ATP demand to aerobic respiration; 1 score for explaining that glycolysis with lactate cannot meet the demand.\nAccept any named tissue with a correct reason."
+        ],
+        [
+          "(e)",
+          "Carbon monoxide reduces the oxygen that haemoglobin carries — a problem of oxygen transport. Cyanide blocks the use of oxygen inside the cell at Complex IV, even when oxygen is delivered.",
+          "2",
+          "Award 1 score for carbon monoxide acting on haemoglobin or oxygen transport; 1 score for cyanide blocking oxygen use at the electron transport chain.\nReject: placing cyanide on haemoglobin."
+        ],
+        [
+          "(f)",
+          "Process cassava properly before making flour — for example peel it, soak it in water for 4–6 days, sun-dry or roast it, and scrape the outer layer — because the report states that too-short soaking or drying leaves high levels.",
+          "1",
+          "Award 1 score for one food-safety action stated in the report (peeling, soaking, sun-drying or roasting, scraping; or using only properly processed flour; or avoiding wild cultivars).\nReject: advice the report does not state; any treatment content."
+        ]
+      ],
+      "widths_mm": [
+        19.0,
+        70.0,
+        16.0,
+        41.8
+      ],
+      "size_pt": 8
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "D Explain"
+    },
+    {
+      "type": "list",
+      "style": "num",
+      "size_pt": 10,
+      "items": [
+        "The phosphagen system (creatine phosphate) regenerates ATP very rapidly for the first seconds, and glycolysis with lactate supplies ATP fast; aerobic respiration contributes throughout and rises as the race continues. After the race, oxygen uptake stays raised (EPOC) as the body recovers — restoring ATP and creatine phosphate and processing lactate — so breathing stays hard for some minutes. Accept: the older ‘oxygen debt’ wording is replaced by EPOC with rapid and prolonged components.",
+        "During prolonged inadequate intake, stored carbohydrate becomes limited, fat stores are mobilised and used, and body protein (muscle) is also broken down when stores are low. The loss of fat and muscle tissue accounts for the weight loss, and the loss of muscle tissue accounts for the weakness. Do not accept a rigid fuel queue or a fixed timeline.",
+        "Fatty acids are broken into 2-carbon units that form acetyl-CoA; their hydrogen is carried by NADH and FADH₂ to the electron transport chain, which needs oxygen as the final electron acceptor. Without oxygen the hydrogen cannot be passed on, so fat cannot be fully oxidised. (Glycerol can enter glycolysis, but fatty-acid oxidation is aerobic only.)",
+        "Carbohydrate reaches respiration as glucose through glycolysis and pyruvate; fat enters as glycerol (triose phosphate) and as fatty acids forming acetyl-CoA; protein enters as deaminated amino acids whose carbon skeletons join at pyruvate, acetyl-CoA or the Krebs cycle. Acetyl-CoA feeds the Krebs cycle, so all three substrates meet there."
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "E How am I doing?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Use the checklist in learner section 12E. A learner who cannot tick a statement should revisit the section shown in brackets. Two items are most often left unticked: ‘explain why NAD⁺ must be regenerated’ (revisit Section 6) and ‘explain the chain of consequences of cyanide’ (revisit Section 7). Collect the ticked checklists to plan re-teaching before the Activity of Integration.",
+      "size_pt": 10
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "7 Editorial notes"
+    },
+    {
+      "type": "panel",
+      "kind": "teacher_only",
+      "title": "TEACHER NOTES — SCIENTIFIC ACCURACY",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "ATP per glucose. No fixed total in learner text (decision D3). Kent (2000, p. 107) gives about 38; Toole & Toole (1999) give 3 ATP per NAD pair (p. 320) but a total of 32 using 2.5/1.5 (Table 16.1, p. 326); Jones et al. (2020, Table 12.1, p. 318) give 32 and state the details are not needed; Urry et al. (Concept 9.4) give about 32, or about 30 with the less efficient shuttle. Reasons for the spread: non-integer proton/ATP ratios, NADH shuttles, and use of the proton-motive force for other work such as pyruvate uptake.",
+            "Energy values (Table 4.6). Jones et al. (2020, Table 12.2, p. 322) give energy released in respiration as carbohydrate 15.8, lipid 39.4 and protein 17.0 kJ g⁻¹. Roberts et al. (2000, Table 9.2, p. 153) give 17.2, 38.5 and 22.2 kJ g⁻¹ from calorimetry. Protein differs most because combustion oxidises its nitrogen, while in the body nitrogen leaves as urea, which still holds energy. [CHECK] the protein wording against a nutrition source before publication (open check 11).",
+            "Energy systems. Gastin (2001) reports an equal aerobic/anaerobic contribution at about 1–2 minutes (probably about 75 s) for maximal exercise — not a universal threshold. Fig. 4.11 therefore carries no contribution numbers and must not be plotted as data.",
+            "EPOC. Claims are kept at the level of the Børsheim & Bahr (2003) abstract: rapid and prolonged components; the older ‘oxygen debt’ idea that extra oxygen only removes lactate is replaced. Do not add mechanisms beyond the abstracts until the full texts are read (open check 8).",
+            "Respiratory quotient: teacher level only, not in learner text (decision D9). RQ > 1 does not automatically indicate anaerobic respiration (contra Kent, 2000, p. 109).",
+            "Textbook statements to correct when quoted: Toole & Toole (1999, p. 316) all food → glucose; Toole & Toole (p. 326) lactate and soreness; Simpkins & Williams (1992, p. 85) phosphocreatine as the immediate fuel; Taylor et al. (1997, p. 265) battery analogy; Kent (p. 107) a single ATP total; Jones et al. (p. 322) fuel-order wording.",
+            "Carbon accounting. The two acetyl carbons entering a turn are released in later turns (Clark et al., 2018, §7.3); the learner text gives the simplified accounting only: carbon equivalent to all six glucose carbons leaves as CO₂ across glycolysis, the link reaction and the cycle.",
+            "Cyanide. It inhibits cytochrome c oxidase (Complex IV) — the one enzyme name permitted beside ATP synthase. No competitive/non-competitive labels, no toxicology and no treatment (decision D5). Konzo is a chronic condition linked to repeated exposure, not an acute ETC block (Alitubeera et al., 2019); the cassava risk is inadequate processing or wild cultivars, not cassava itself.",
+            "Depth note. Details of biochemistry are not required: no structural formulae, no complete lists of intermediates, no regulation, and no named cytochromes."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "panel",
+      "kind": "teacher_only",
+      "title": "TEACHER NOTES — FIGURES, MEDIA, ACTIVITIES AND PENDING CHECKS",
+      "blocks": [
+        {
+          "type": "list",
+          "style": "bullet",
+          "items": [
+            "Figures in this draft. No images are embedded. Figure placeholders Fig. 4.6–Fig. 4.13 mark the approved positions (original vectors to be produced in production). The per-block ‘you are here’ strip (outline ID R4-B-F01, a crop of LO (a) Fig. 4.5) is added with block headers in production. Fig. 4.14 (cassava photograph, optional, with Item C) is not placed in this draft.",
+            "Figure numbering decision. The outline inserts the pyruvate-fate diagram at B6 and the cyanide diagram at B7 while numbering them 4.10 and 4.9, which would place 4.10 before 4.9 in the document. This draft numbers in document order: Fig. 4.9 = fate of pyruvate (Section 6), Fig. 4.10 = normal versus cyanide-inhibited electron transport (Section 7). Flag for editorial confirmation.",
+            "Fig. 4.14 cassava photograph (when used): a real photograph only, rights-cleared (search Wikimedia Commons or FAO for cassava sun-drying). No generated photorealistic people. The MMWR Figure 1 photo is credited to the Uganda Public Health Fellowship Program — do not reuse without permission. [CHECK] licence (open check 4).",
+            "HHMI videos (R4-B-V01–V05). Pages rechecked 14 Dec 2026; the videos were not played, so page-listed durations are omitted from the learner text. Guided prompts are printed in each Watch it panel. Linking and viewing are permitted; reproducing frames or embedding them in a commercial coursebook needs HHMI permission. Offline fallbacks are given in each panel. [CHECK] the Pyruvate dehydrogenase publication date (open check 6) and record timestamps when the videos are played (open check 5).",
+            "Kasese case (Item 4.2). Facts from Alitubeera et al. (2019), full HTML read 14 Dec 2026: 98 probable cases, two deaths, five samples averaging 88 ppm cyanide equivalent (range 85–90), safe level of 10 ppm cited in the report’s sources. Write ‘98 probable cases’, not ‘98 people poisoned’. No invented names, quotations or measurements; no treatment content; respectful framing. [CHECK] MMWR reuse terms and trace the WHO/Codex primary source for the 10 ppm level (open check 7); obtain teacher approval for the sensitive case.",
+            "Optional activities. 4.2.7 (fist-clenching observation) and 4.2.8 (redox indicator demonstration) are not NCDC-required and are not in the learner text; limits: 4.2.7 observes fatigue under different conditions, not ATP or oxygen delivery, with opt-out and health exclusions; 4.2.8 shows dehydrogenation, not ATP production or the pathway — boiled-yeast control, dye safety [CHECK] (open check 14).",
+            "Open checks carried from the outline: full texts of Gastin (2001), Børsheim & Bahr (2003) and Cheung et al. (2003) are abstracts only (8); contact-sheet pages of Toole & Toole pp. 318–319 and 322–325, Kent pp. 100–105 and 110–113, Roberts pp. 138–151 (9); glycerol → triose phosphate locator in Toole & Toole (13); Campbell year and Kent reprint details (D14); NCDC document URLs not reopened (16); the scenario register is unresolved, so the athletics opening stays a generic Ugandan school and Kasese is used only for the real case (15, D15).",
+            "Numbering in this draft: activities 4.2.1–4.2.6 core (4.2.7 and 4.2.8 optional, teacher only); learner tables 4.3–4.8; figures 4.6–4.14; teacher tables T7–T12; Item 4.2 scoring guide (12 scores, whole numbers only).",
+            "Next deliverables not part of this draft: the ten 80-minute double-lesson plans for LO (b) and the one Activity of Integration plan, in the project’s UACE lesson-plan and scheme-of-work formats."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Sources"
+    },
+    {
+      "type": "paragraph",
+      "text": "Syllabus documents, reports, animations, research papers and textbooks used in the LO (b) drafts.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "link",
+      "text": "Alitubeera, P. H., Eyu, P., Kwesiga, B., Ario, A. R., & Zhu, B.-P. (2019). Outbreak of cyanide poisoning caused by consumption of cassava flour — Kasese District, Uganda, September 2017. Morbidity and Mortality Weekly Report, 68(13), 308–311.",
+      "url": "https://www.cdc.gov/mmwr/volumes/68/wr/mm6813a3.htm",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Børsheim, E., & Bahr, R. (2003). Effect of exercise intensity, duration and mode on post-exercise oxygen consumption. Sports Medicine, 33(14), 1037–1060.",
+      "url": "https://doi.org/10.2165/00007256-200333140-00002",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Cheung, K., Hume, P. A., & Maxwell, L. (2003). Delayed onset muscle soreness: Treatment strategies and performance factors. Sports Medicine, 33(2), 145–164.",
+      "url": "https://doi.org/10.2165/00007256-200333020-00005",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Clark, M. A., Douglas, M., & Choi, J. (2018). Biology 2e. OpenStax.",
+      "url": "https://openstax.org/books/biology-2e",
+      "size_pt": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Clegg, C. J., & Mackean, D. G. (2000). Advanced biology: Principles and applications (2nd ed.). John Murray.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "link",
+      "text": "Gastin, P. B. (2001). Energy system interaction and relative contribution during maximal exercise. Sports Medicine, 31(10), 725–741.",
+      "url": "https://doi.org/10.2165/00007256-200131100-00003",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (n.d.). Pyruvate dehydrogenase [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/pyruvate-dehydrogenase",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2020). Citric acid cycle [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/citric-acid-cycle",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2020). Electron transport chain [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/electron-transport-chain",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2020). ATP synthesis [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/atp-synthesis",
+      "size_pt": 9
+    },
+    {
+      "type": "link",
+      "text": "Howard Hughes Medical Institute. (2021). Glycolysis [Animation]. BioInteractive.",
+      "url": "https://www.biointeractive.org/classroom-resources/glycolysis",
+      "size_pt": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Jones, M., Fosbery, R., Taylor, D., & Gregory, J. (2020). Biology for Cambridge International AS & A Level: Coursebook (5th ed.). Cambridge University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Kent, M. (2000). Advanced biology (2nd ed.). Oxford University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2019). Lower secondary curriculum: Biology syllabus. NCDC.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2025). Biology syllabus: Advanced secondary curriculum. NCDC. (Topic 4, p. 17.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "National Curriculum Development Centre. (2026). Advanced secondary curriculum: Assessment guidelines, biology. NCDC. (pp. 9–10.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Roberts, M., Reiss, M., & Monger, G. (2000). Advanced biology. Nelson.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Simpkins, J., & Williams, J. I. (1992). Advanced biology (3rd ed.). Collins Educational. (Teacher note only — older wording.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Taylor, D. J., Green, N. P. O., & Stout, G. W. (1997). Biological science 1 & 2 (R. Soper, Ed.; 3rd ed.). Cambridge University Press.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Toole, G., & Toole, S. (1999). New understanding biology for advanced level (4th ed.). Stanley Thornes.",
+      "size_pt": 9,
+      "space_after_pt": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Urry, L. A., Cain, M. L., Wasserman, S. A., Minorsky, P. V., Orr, R. B., & Campbell, N. A. (2021). Campbell biology (12th ed.). Pearson. (Reference details pending; see editorial notes.)",
+      "size_pt": 9,
+      "space_after_pt": 3
+    }
+  ]
+}
